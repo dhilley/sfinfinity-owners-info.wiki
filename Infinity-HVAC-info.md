@@ -15,7 +15,7 @@ The Infinity HVAC units use hot water to generate heat (hydronic heating) and tr
 
 There are a few common failure modes:
 
-* **Valve / actuator problems:** actuators open and close valves.  The actuators wear out over time and may fail suddenly.  It's simple and inexpensive to replace the actuators.
+* **Valve / actuator problems:** actuators open and close valves.  The actuators wear out over time and may fail suddenly.  It's simple and inexpensive (besides labor) to replace the actuators.
 * **Capacitor problems:** capacitors help provide a "kick" to get the compressor or fan motor started.  They tend to fail with age and are easy to replace.  Richard Kuo made a [detailed video tutorial](https://www.youtube.com/watch?v=1L2E9q29W0g). 
 * **Compressor problems:** if the compressor fails, it will be very expensive to fix.  If it is a Mammoth unit it might be worth replacing it instead.
 * **Control board problems:** if the control board fails, the unit won't start up properly.
