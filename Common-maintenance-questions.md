@@ -8,7 +8,7 @@ Many people simply replace the sprayer and faucet.
 
 ### My HVAC isn't cooling.
 
-See the [HVAC info](Infinity-HVAC-info) page.
+See the [HVAC info](HVAC-info) page.
 
 ### How do I remove the vanity drawers in the master bathroom?
 
