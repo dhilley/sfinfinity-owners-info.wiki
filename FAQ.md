@@ -1,0 +1,12 @@
+## Frequently Asked Questions
+
+### What are good vendors for window treatments?
+
+The HOA has a recommended list, but National Blinds has the most positive feedback.
+
+Some owners have used Blinds and Designs in the past.
+
+### Who is a recommended general contractor for large renovations?
+
+Nick Firth from Firth Construction does a lot of work in the building and has for many years.
+
