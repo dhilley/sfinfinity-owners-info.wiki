@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+## Frequently Asked Questions: vendors and contractors
 
 ### What are good vendors for window treatments?
 
@@ -10,3 +10,10 @@ Some owners have used Blinds and Designs in the past.
 
 Nick Firth from Firth Construction does a lot of work in the building and has for many years.
 
+### Who are some recommended electricians?
+
+TODO
+
+### Who are some recommended plumbers?
+
+TODO
