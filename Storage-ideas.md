@@ -2,13 +2,26 @@
 
 ### Kitchen upper cabinets.
 
-In some units, the upper row of kitchen cabinets are facades.  They look like the cabinet finish but don't have operable storage.
+In some units, the upper row of kitchen cabinets are facades.  They have the cabinet finish panels but don't have operable storage.
 
 You can get a carpenter to convert them into real cabinets to open up storage space.
 
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/upper_cabinet_converted_2.jpg|alt=upper cabinets example 1]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/upper_cabinet_converted_1.jpg|alt=upper cabinets example 2]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/open_cabinet_conversion.jpg|alt=upper cabinets example 2 open]]
+
+Nick Firth from Firth construction has done many of these conversions "in place".  Other owners open up the cabinets when doing more extensive kitchen remodel work.
+
+Note that some kitchens have a lower ceiling that makes this impractical.
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/kitchen_low_ceiling.jpg|alt=low ceiling]]
+
 ### Wall niche for "dead space".
 
-TODO
+Some units have triangular areas of "dead space" that the developer didn't open.
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/dead_space.png|alt=dead space]]
+
+B25B turned this into a wall niche with lower storage cabinets and an upper display area.
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B25B_wall_niche.jpg|alt=wall niche]]
 
 ### Closets
 
