@@ -10,6 +10,12 @@ Many people simply replace the sprayer and faucet.
 
 See the [HVAC info](HVAC-info) page.
 
+### How do I replace the Thermador refrigerator water filter?
+
+You can buy new filters from the HOA management office.
+
+Richard Kuo has a [detailed video tutorial](https://www.youtube.com/watch?v=syq0a7ZpQCM) showing how to replace them.
+
 ### How do I remove the vanity drawers in the master bathroom?
 
 TODO
