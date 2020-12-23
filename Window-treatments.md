@@ -2,18 +2,18 @@
 
 ### What are some brands for motorized roller shades?
 
-* Somfy makes motors / automation.  You pair them with shade fabrics from many manufacturers.  
+* Somfy makes motors / automation. You pair them with shade fabrics from many manufacturers. 
 * Hunter Douglas, Lutron and QMotion sell motors with shade fabric.
 
 ### Owner feedback on Somfy automation
 
-David Hilley: _"The Somfy MyLink automation has poor integration with Google Assistant.  The app is unreliable.  ... The MyLink app tells me I need to update firmware for the device but it fails every time I try it and I gave up entirely.  I asked for support and no one can figure out why the IFTTT integration just doesn't work for days at a time and then starts working again.  "_
+David Hilley: _"The Somfy MyLink automation has poor integration with Google Assistant. The app is unreliable. […] The MyLink app tells me I need to update firmware for the device but it fails every time I try it and I gave up entirely. I asked for support and no one can figure out why the IFTTT integration just doesn't work for days at a time and then starts working again."_
 
 ### What are options for powering motorized shades?
 
 There are a few options:
 
-1. Line-voltage (i.e. 120V AC) wired: you need an electrician to run the shade wiring.
+1. Line-voltage (i.e., 120V AC) wired: you need an electrician to run the shade wiring.
 2. Low voltage wired: non-electrician shade installers can run the shade wiring.
 3. Batteries: you will have to replace the batteries every so often.
 
@@ -36,4 +36,4 @@ There are two basic options:
 
 ### How do you affix window shades without drilling into the window frame?
 
-Typically the installers glue / affix something to the building frame and then attach the shades to that.  If they drill into the window frames it can cause water leaks.
+Typically the installers glue / affix something to the building frame and then attach the shades to that. If they drill into the window frames, it can cause water leaks.
