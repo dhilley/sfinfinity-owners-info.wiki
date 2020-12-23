@@ -4,7 +4,7 @@ The HVAC units are a frequent topic of discussion on the owners' list. The origi
 
 ### How does the HVAC work?
 
-The Infinity HVAC units use hot water to generate heat (hydronic heating) and traditional mechanical compressor-based air conditioning (AC) to cool. The AC compressor gets hot while running and is cooled by a building water loop (to prevent overheating). (Note that it does not use water to cool directly, a.k.a. hydronic cooling, though.)
+The Infinity HVAC units use hot water to generate heat (hydronic heating) and traditional mechanical compressor-based air conditioning (AC) to cool. The AC compressor gets hot while running and is cooled by a building water loop to prevent overheating. (Note that it does not use water to cool directly, a.k.a. hydronic cooling, though.)
 
 ### Which HVAC units are in use at The Infinity?
 
@@ -51,7 +51,7 @@ If the compressor is not running, the AC will not cool.
 
 ### My unit gets quite hot during the day and the AC seems to run a lot. Is it underpowered?
 
-If you are in a "signature" curved floor plan unit, you have a lot of windows. The view is a double-edged sword because the sunlight coming in is a huge source of heat. Heat added by the sun is called "solar gain."
+If you are in a "signature" curved floor plan unit, you have a lot of windows. The view is a double-edged sword because the sunlight coming in is a huge source of heat. Heat added by the sun is called _solar gain_.
 
 You can let the sun heat up your unit and then have the AC run to remove the heat, but it's more efficient to block the sunlight. Putting shades down or drawing curtains during the day can reduce the heating effects of the sun.
 
@@ -59,4 +59,4 @@ Window treatments are inside your condo. That means when the sunlight hits them,
 
 ### Why won't my AC cool down my unit fast? Is it malfunctioning?
 
-Not necessarily. If you set your thermostat high (e.g., 80ºF) and then come home and set it much lower, it may take a long time to reach your desired temperature because the AC has to "catch up" and bring the temperature down many degrees. It will take longer to catch up during the day as heat is still being added.
+Not necessarily. If you set your thermostat high (e.g., 80ºF) and then come home and set it much lower, it may take a long time to reach your desired temperature because the AC has to catch up and bring the temperature down many degrees. It will take longer to catch up during the day as heat is still being added.
