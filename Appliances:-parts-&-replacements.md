@@ -4,7 +4,7 @@ This page contains some info about the developer-installed appliances and drop-i
 
 ### Oven
 
-Buildings A, B and C have a Bosch branded oven, but many newer Bosch ovens won't fit without modifying the cabinets.  Multiple owners report that the Fulgo Milano oven is a drop-in replacement.
+Buildings A, B and C have a Bosch branded oven, but many newer Bosch ovens won't fit the old model's dimensions without modifying the cabinets.  Multiple owners report that the Fulgo Milano oven is a drop-in replacement.
 
 Tower D has a different Bosch oven.
 
