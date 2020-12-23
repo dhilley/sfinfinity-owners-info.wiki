@@ -11,6 +11,10 @@ The Infinity HVAC units use hot water to generate heat (hydronic heating) and tr
 * Mammoth made the original HVAC units, but they stopped making new units several years ago.
 * Bulldog makes HVAC units that can be installed new today.
 
+### Do these units work with Nest thermostats?
+
+Yes, both Bulldog and Mammoth units work with Nest.
+
 ### What are some common reasons why the AC wouldn't cool?
 
 There are a few common failure modes:
