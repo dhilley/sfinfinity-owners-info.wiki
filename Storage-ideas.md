@@ -1,5 +1,7 @@
 ## Storage ideas
 
+Some ideas for enhancing the amount of in-unit storage.
+
 ### Kitchen upper cabinets.
 
 In some units, the upper row of kitchen cabinets are facades.  They have the cabinet finish panels but don't have operable storage.
@@ -29,7 +31,9 @@ Many owners recommend having California Closets or the Container Store add close
 
 ### Built-ins
 
-TODO
+Some owners have added custom, ceiling-height built-ins in the bedrooms (particularly in the recessed areas).  Using extra vertical space can add much more usable storage space than traditional furniture like dressers.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B20D_built_ins.jpg|alt=B20D bedroom built-ins]]
 
 ### In-building storage units
 
