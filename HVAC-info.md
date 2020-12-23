@@ -23,9 +23,9 @@ There are a few common failure modes:
 * **Fan:** if the fan fails, the AC compressor will run but the cool air won't blow into the unit properly. 
 * **Building water loop problems:** water prevents the AC compressor from overheating.  The water is a loop where one side is hotter than the other.  If the water temperatures are not balanced (too hot on the cold side or not enough difference), the compressor will overheat and shut off to prevent damage.
 
-An HVAC repair company like Cooper Hawkins or United Mechanical can fix parts like actuators, capacitors, control boards, etc.
+An HVAC repair company like Cooper Hawkins or United Mechanical can fix parts like actuators, capacitors, control boards, etc. or replace the entire unit.
 
-Note that if there is a problem with the building water loop, it may cause your HVAC to not cool properly, but they cannot fix it.
+Note that if there is a problem with the building water loop, those companies cannot fix it; only Infinity building engineering can fix water loop problems.  But you _may_ have to call external HVAC repair companies first to diagnose and prove that it's not some other problem specific to your unit.  The only time this isn't the case is if many residents are having trouble (perhaps all in a specific part of building) and it's quite obvious they can't all be unrelated local failures.
 
 ### What are some examples of building water loop problems?
 
