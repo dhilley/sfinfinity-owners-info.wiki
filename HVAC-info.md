@@ -44,3 +44,15 @@ Here's a YouTube video of a [Mammoth unit starting up](https://youtu.be/2UM7DIbA
 Sometimes when an actuator or capacitor has failed, you will not hear the compressor start up at all, or it will start and then stop after a minute (or sometimes faster if it's run recently and overheated).  
 
 If the compressor is not running the AC will not cool.
+
+### My unit gets quite hot during the day and the AC seems to run a lot.  Is it underpowered?
+
+If you are in a "signature" curved floorplan unit, you have a lot of windows.  The view is a double-edged sword because the sunlight coming in is a huge source of heat.  Heat added by the sun is called "solar gain".
+
+You can let the sun heat up your unit and then have the AC run to remove the heat, but it's more efficient to block the sunlight.  Putting shades down or drawing curtains during the day can reduce the heating effects of the sun.
+
+Window treatments are inside your condo.  That means when the sunlight hits them, the solar energy may be absorbed and then radiated back into your unit anyway.  Shade fabrics have a reflectivity rating from 0 - 1.0.  The closer it is to 1.0 the better it will reflect sunlight back out of your unit's window instead of absorbing it.
+
+### Why won't my AC cool down my unit fast?  Is it malfunctioning?
+
+Not necessarily.  If you set your thermostat high (e.g. 80F) and then come home and set it much lower, it may take a long time to reach your desired temperature because the AC has to "catch up" and bring the temperature down many degrees.  It will take longer to catch up during the day as heat is still being added.
