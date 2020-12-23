@@ -34,6 +34,7 @@ Many owners recommend having California Closets or the Container Store add close
 Some owners have added custom, ceiling-height built-ins in the bedrooms (particularly in the recessed areas). Using extra vertical space can add much more usable storage space than traditional furniture like dressers.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B20D_built_ins.jpg|alt=B20D bedroom built-ins]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/lizette_bedroom_built_ins.jpg|alt=Lizette Marie built ins]]
 
 ### In-building storage units
 
