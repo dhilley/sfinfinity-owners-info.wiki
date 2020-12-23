@@ -1,12 +1,12 @@
 ## Upgrades & improvements
 
-This page covers some targeted improvements that owners have done, like changing the island or upgrading a room.  This page is mostly focused on upgrades and improvements that don't involve gutting the entire unit.
+This page covers some targeted improvements that owners have done, like changing the island or upgrading a room. This page is mostly focused on upgrades and improvements that don't involve gutting the entire unit.
 
 ## Examples
 
 ### D17B kitchen island
 
-Defauw Design & Fabrication created a [custom sliding 10 foot island countertop that can be used for dining](http://www.defauwdesign.com/kinematics#/cookston-kitchen-island-1/).
+Defauw Design & Fabrication created a [custom sliding 10-foot island countertop that can be used for dining](http://www.defauwdesign.com/kinematics#/cookston-kitchen-island-1/).
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D17B_island_1.jpg|alt=Flexible D17B kitchen island]]
 
@@ -16,15 +16,15 @@ Nick Firth did a complete remodel of the kitchen in B16H.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B16H_kitchen_remodel.jpg|alt=B16H kitchen remodel]]
 
-### C7F vanity countertop
+### C7F bathroom vanity
 
-Nick Firth replaced the brown marble vanity countertop with a waterfall edge green quartzite.
+Nick Firth and True Stone replaced the brown marble vanity countertop with a waterfall edge Cielo polished quartzite slab from All Natural Stone. The sink is the larger size of the [Kohler Ladena, model K-2215](https://www.us.kohler.com/us/Ladena-23-1-4-x-16-1-4-x-8-1-8-undermount-bathroom-sink/productDetail/bathroom-sinks/417491.htm?skuId=363138&brandId=429839) (in white). The faucet is a [Delta Trinsic 559LF-SSLPU](https://www.deltafaucet.com/bathroom/product/559lf-sslpu).
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/C7F_vanity_replacement_waterfall_edge.jpg|alt=C7F vanity countertop]]
 
 ### B26B second bathroom
 
-B26B remodeled the second bathroom by adding a modern floating vanity and expanding the trapezoidal small shower into a larger rectangular shower stall.  I could not find who did this remodel work.
+B26B remodeled the second bathroom by adding a modern floating vanity and expanding the trapezoidal small shower into a larger rectangular shower stall. I could not find who did this remodel work.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B26B_second_bathroom.png|alt=B26B second bathroom]]
 

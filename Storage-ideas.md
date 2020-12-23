@@ -2,9 +2,9 @@
 
 Some ideas for enhancing the amount of in-unit storage.
 
-### Kitchen upper cabinets.
+### Kitchen upper cabinets
 
-In some units, the upper row of kitchen cabinets are facades.  They have the cabinet finish panels but don't have operable storage.
+In some units, the upper row of kitchen cabinets are facades. They have the cabinet finish panels but don't have operable storage.
 
 You can get a carpenter to convert them into real cabinets to open up storage space.
 
@@ -12,12 +12,12 @@ You can get a carpenter to convert them into real cabinets to open up storage sp
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/upper_cabinet_converted_1.jpg|alt=upper cabinets example 2]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/open_cabinet_conversion.jpg|alt=upper cabinets example 2 open]]
 
-Nick Firth from Firth construction has done many of these conversions "in place".  Other owners open up the cabinets when doing more extensive kitchen remodel work.
+Nick Firth from Firth Construction has done many of these conversions "in place." Other owners open up the cabinets when doing more extensive kitchen remodel work.
 
 Note that some kitchens have a lower ceiling that makes this impractical.
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/kitchen_low_ceiling.jpg|alt=low ceiling]]
 
-### Wall niche for "dead space".
+### Wall niche for "dead space"
 
 Some units have triangular areas of "dead space" that the developer didn't open.
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/dead_space.png|alt=dead space]]
@@ -31,10 +31,10 @@ Many owners recommend having California Closets or the Container Store add close
 
 ### Built-ins
 
-Some owners have added custom, ceiling-height built-ins in the bedrooms (particularly in the recessed areas).  Using extra vertical space can add much more usable storage space than traditional furniture like dressers.
+Some owners have added custom, ceiling-height built-ins in the bedrooms (particularly in the recessed areas). Using extra vertical space can add much more usable storage space than traditional furniture like dressers.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B20D_built_ins.jpg|alt=B20D bedroom built-ins]]
 
 ### In-building storage units
 
-Some owners have storage units inside the building.  You can ask on the owners list if there are any available for rent.
+Some owners have storage units inside the building. You can ask on the owners' list if there are any available for rent.

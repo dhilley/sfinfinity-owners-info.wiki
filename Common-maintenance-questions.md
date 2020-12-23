@@ -2,9 +2,9 @@
 
 ### My Watermark builder-installed sink sprayer is leaking.
 
-The sink sprayer has a spring that loses tension over time.  Richard Kuo has a [detailed video tutorial](https://www.youtube.com/watch?v=OP11X5ByDnQ) to temporarily revive / improve the sprayer.
+The sink sprayer has a spring that loses tension over time. Richard Kuo has a [detailed video tutorial](https://www.youtube.com/watch?v=OP11X5ByDnQ) to temporarily revive / improve the sprayer.
 
-Since the builder-installed fixtures are 10 years old, many people opt to replace the sprayer and faucet.
+Since the builder-installed fixtures are ten years old, many people opt to replace the sprayer and faucet.
 
 ### My HVAC isn't cooling.
 
