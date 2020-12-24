@@ -1,5 +1,9 @@
 ## Common maintenance questions
 
+### Where do I get new smoke or CO2 detectors?
+
+The HOA management office sells them.
+
 ### My Watermark builder-installed sink sprayer is leaking.
 
 The sink sprayer has a spring that loses tension over time. Richard Kuo has a [detailed video tutorial](https://www.youtube.com/watch?v=OP11X5ByDnQ) to temporarily revive / improve the sprayer.
