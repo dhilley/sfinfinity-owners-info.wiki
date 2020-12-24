@@ -2,7 +2,10 @@
 
 ### Where do I get new smoke or CO2 detectors?
 
-The HOA management office sells them.
+The HOA management office sells them.  You can also order them on Amazon or many other online stores.
+
+* [USI Electric USI-1204 Hardwired smoke detector](https://www.universalsecurity.com/smoke-fire-alarms/ionization/USI-1204)
+* [Kidde KN-COB-LP2 CO2 detector](https://www.kidde.com/home-safety/en/us/products/fire-safety/co-alarms/kn-cob-lp2/)
 
 ### My Watermark builder-installed sink sprayer is leaking.
 
