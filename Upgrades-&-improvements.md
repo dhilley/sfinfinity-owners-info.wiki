@@ -10,7 +10,7 @@ The living room column is a challenge for customization.  It's structural and th
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/bayon_painted_column.jpg|alt=painted column]]
 
-## Kitchen improvement examples
+## Kitchen enhancement examples
 
 #### D17B kitchen island
 
@@ -24,7 +24,7 @@ Nick Firth did a complete remodel of the kitchen in B16H.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B16H_kitchen_remodel.jpg|alt=B16H kitchen remodel]]
 
-### Bathroom improvement examples
+## Bathroom enhancement examples
 
 #### C7F bathroom vanity
 
@@ -38,6 +38,12 @@ B26B remodeled the second bathroom by adding a modern floating vanity and expand
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B26B_second_bathroom.png|alt=B26B second bathroom]]
 
+#### B21B second bathroom
+
+B21B completely changed the look of the second bathroom and expanded the shower.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B21B_second_bathroom.jpg|alt=B21B second bathroom]]
+
 #### B36B second bathroom
 
 Nick Firth and Isolina Mallon remodeled the second bathroom by adding a new vanity, lit mirror, rain shower, new tile and a washlet toilet.
@@ -49,3 +55,9 @@ Nick Firth and Isolina Mallon remodeled the second bathroom by adding a new vani
 B6F changed the tile, added a floating vanity and a lit mirror.  There's also a new wall niche in the back wall of the shower / tub combo.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B6F_bathroom.png|alt=B6F bathroom]]
+
+#### B31A master bathroom
+
+B31A completely changed the style of the master bathroom to a more traditional style with white marble and a freestanding tub.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B31A_master_bathroom.jpg|alt=B31A master bathroom]]
