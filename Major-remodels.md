@@ -4,11 +4,11 @@ This page covers major remodels that include removing walls, re-configuring the 
 
 ### FAQ
 
-#### In a gut renovation, what things aren't possible to move?
+#### In a gut renovation, what things aren't possible to change?
 
-* The HVAC location cannot be moved because there is a cooling circulation loop that runs between floors.
-* The toilet locations cannot be moved.
+* The HVAC location cannot be moved because there is a water circulation loop that runs between floors.
 * There are some columns and structural elements that cannot be moved.
+* The toilet locations cannot be moved, and it doesn't seem like it is possible to use wall-hung toilets either.  [If you know of someone who has accomplished this, I'd like to hear!]
 
 ### Examples
 
