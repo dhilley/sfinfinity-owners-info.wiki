@@ -19,3 +19,8 @@ TODO
 ### Who are some recommended plumbers?
 
 TODO
+
+### Who are some recommended painters?
+
+* Several owners have used and recommend [John Molloy Painting](https://johnmolloypainting.com/).  [Although recently some owners have noted that John Molloy is not happy with Infinity's strict loading dock and parking restrictions.]
+* Mary B. recommends [Love Painting](https://lovepainting.net/).
