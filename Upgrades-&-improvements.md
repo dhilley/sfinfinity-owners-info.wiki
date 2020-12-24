@@ -18,6 +18,14 @@ Defauw Design & Fabrication created a [custom sliding 10-foot island countertop 
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D17B_island_1.jpg|alt=Flexible D17B kitchen island]]
 
+#### B27H cabinet front replacement
+
+B27H kept their existing Studio Becker cabinet boxes but swapped the finishes.  
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B27H_cabinet_fronts.jpg|alt=B27H cabinet fronts]]
+
+Data point: in 2016, Studio Becker told me swapping the finishes on existing Studio Becker cabinets would cost $17k for just the kitchen wall, and the island would cost an additional $12k.  They have many finish options in their catalog, but only their laminate finishes can be added to existing Infinity cabinets (not metallic or other special finishes).  _"For a custom finish, we’d have produce all new cabinets using our line of hand-made bespoke cabinetry. That would be entirely new kitchen cabinetry, ripping out what you currently have."_
+
 #### B16H kitchen remodel
 
 Nick Firth did a complete remodel of the kitchen in B16H.
