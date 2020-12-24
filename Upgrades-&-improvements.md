@@ -6,7 +6,7 @@ This page covers some targeted improvements that owners have done, like changing
 
 ### What can you do with the living room column?
 
-The living room column is a challenge for customization.  It's structural and the architectural guidelines state, _"Columns when visible from outside of the must also appear as solid white or neutral color."_  The following is a painted example from designer Cindy Bayon:
+The living room column is a challenge for customization.  It's structural and the architectural guidelines state, _"Columns when visible from outside of the must also appear as solid white or neutral color."_  The following is a painted example from designer [Cindy Bayon](https://bayondesignstudio.com/):
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/bayon_painted_column.jpg|alt=painted column]]
 
@@ -48,13 +48,13 @@ B26B remodeled the second bathroom by adding a modern floating vanity and expand
 
 #### B21B second bathroom
 
-B21B completely changed the look of the second bathroom and expanded the shower.
+B21B completely changed the look of the second bathroom and expanded the shower.  The designer was [Tina Voight at Design Innovation, Ltd](https://www.designinnovationltd.com/).
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B21B_second_bathroom.jpg|alt=B21B second bathroom]]
 
 #### B36B second bathroom
 
-Nick Firth and Isolina Mallon remodeled the second bathroom by adding a new vanity, lit mirror, rain shower, new tile and a washlet toilet.
+Nick Firth and designer [Isolina Mallon](https://www.isolinamallon.com/) remodeled the second bathroom by adding a new vanity, lit mirror, rain shower, new tile and a washlet toilet.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/second_bathroom_rain_shower.png|alt=second bathroom remodel]]
 
