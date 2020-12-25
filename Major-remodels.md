@@ -23,7 +23,7 @@ Units B15C and 15D were merged into a ~2170 sq ft. single large unit with a inte
 
 #### B33B
 
-B33B was featured on [HGTV's "Million Dollar Rooms"](https://youtu.be/-GLeBrWOzcM) for its custom high-tech kitchen.  The entire unit has been redone with a different design aesthetic integrated seamlessly across the entire unit.
+B33B was featured on [HGTV's "Million Dollar Rooms"](https://youtu.be/-GLeBrWOzcM) for its custom high-tech kitchen.  B33B has been redone with a different design aesthetic integrated seamlessly across the entire unit.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B33B_kitchen.jpg|alt=B33B kitchen]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B33B_master_bath.jpg|alt=B33B master bath]]
