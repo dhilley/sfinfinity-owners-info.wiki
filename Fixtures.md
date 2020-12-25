@@ -23,7 +23,7 @@ The developer-installed toilets are Kohler.  Replaceable parts:
 
 #### Recessed fluorescent fixtures
 
-Some bathroom lightbulb fixtures are GX24q fluorescent bulbs.  Note that the fixture has an internal fluorescent ballast, and while you can find non-fluorescent bulbs that will fit in the socket, some require that you modified the fixture to disconnect / bypass the ballast.  Put another way, they will fit in the socket but aren't electrically compatible.  There are some non-fluorescent bulbs that are explicitly made to work without disconnecting the ballast, so please double check.
+Some bathroom lightbulb fixtures are GX24q fluorescent bulbs.  Note that the fixture has an internal fluorescent ballast, and while you can find non-fluorescent bulbs that will fit in the socket, some require that you modified the fixture to disconnect / bypass the ballast.  Put another way, they will fit in the socket but aren't electrically compatible.  There are some non-fluorescent bulbs that are explicitly made to work without disconnecting the ballast, so please double check these details.  [Also, a previous owner may have disconnected the ballast.]
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/recessed_bathroom_lights_small.jpg|alt=recessed GX24q lights]]
 
