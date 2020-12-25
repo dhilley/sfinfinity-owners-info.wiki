@@ -12,6 +12,13 @@ Note that the textured white cabinet finish used in buildings B and C is no long
 
 Most plumbing fixtures are made by Watermark.
 
+### Toilets
+
+The developer-installed toilets are Kohler.  Replaceable parts:
+
+* [Kohler GP1138930 Silent Fill Toilet Fill Valve Kit](https://www.us.kohler.com/us//productDetail/toilet-valves/637931.htm)
+* [Kohler GP1078440 Flapper](https://www.us.kohler.com/us//productDetail/toilet-flappers/637921.htm)
+
 ### Lightbulb replacements
 
 #### Recessed fluorescent fixtures
