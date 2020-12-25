@@ -60,3 +60,13 @@ Window treatments are inside your condo. That means when the sunlight hits them,
 ### Why won't my AC cool down my unit fast? Is it malfunctioning?
 
 Not necessarily. If you set your thermostat high (e.g., 80ºF) and then come home and set it much lower, it may take a long time to reach your desired temperature because the AC has to catch up and bring the temperature down many degrees. It will take longer to catch up during the day as heat is still being added.
+
+### Is it possible to put in a higher-capacity HVAC unit?  Is it a good idea?
+
+The developer outfitted the common 2br "signature" curved floorplan layout with two 1.5 ton capacity Mammoth units.  Depending on the size of the HVAC closet, it may be possible to fit a 2 ton Bulldog unit in the same space (since the Bulldog units are smaller, apples-to-apples).  If you are willing to have a contractor change the size of the HVAC wall sleeve, you can replace with any kind of unit that's compatible with Infinity's water loop.
+
+On the hottest days, you may be wishing your AC had a bit more "oomph".  While it may be possible to replace some Mammoth units with higher capacity Bulldog units, increasing the cooling capacity of the HVAC can have practical downsides.  
+
+Most AC units have a one-stage compressor, which means they are either running at full cooling power or completely off.  Modern AC units are made to run longer and cool more slowly to increase energy efficiency and extend the lifetime of the compressor.  While a higher-capacity unit may give more power on the hottest days, on typical days it will cool very fast, meaning the unit will run for a very short amount of time and then shut off.  Then when the temperature goes back up above the set point, it'll run again for a short amount of time.  Compressor lifetime is reduced by starting and stopping more frequently.  [While San Francisco's hottest days are in a dry time of year, short AC run time has an additional downside in humid climates: it won't run long enough to remove humidity from the air, and you'll end up with rooms that are cold but damp.]  The other possible downside of increasing the HVAC size is air pressure imbalances within the unit (e.g. doors slamming).
+
+HVAC units with two (or more) stage compressors provide intermediate power levels between full power and off, and may provide the best of both worlds, because the compressor will be running at a lower power on moderate days and the highest power on the hottest days.  The product data sheet suggests that Bulldog's 2 ton (and larger) HVAC units can be ordered with two-stage compressors, although I'm not aware of any homeowner who has done this.
