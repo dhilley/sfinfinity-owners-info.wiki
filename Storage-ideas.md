@@ -38,4 +38,8 @@ Some owners have added custom, ceiling-height built-ins in the bedrooms (particu
 
 ### In-building storage units
 
-Some owners have storage units inside the building. You can ask on the owners' list if there are any available for rent.
+Some owners have storage units inside the building. You can ask on the owners' list if there are any available for rent. 
+
+[This PDF document](https://github.com/dhilley/sfinfinity-owners-info/raw/main/docs/Infinity_Storage_Units_List.pdf) contains diagrams showing the locations of all units.  There are 3 storage units on level 1 in building B and all of the rest are on B1-B5 levels in buildings B, C and D.  
+
+There are three kinds of units: partitioned cages inside private rooms, cabinets in a hallway, and a few full private rooms (like the recycling rooms).
