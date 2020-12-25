@@ -23,6 +23,10 @@ You can buy new filters from the HOA management office.
 
 Richard Kuo has a [detailed video tutorial](https://www.youtube.com/watch?v=syq0a7ZpQCM) showing how to replace the filters.
 
+### How do I replace various lightbulbs?
+
+Please see the [fixtures](Fixtures) page.
+
 ### How do I remove the vanity drawers in the master bathroom?
 
 TODO
