@@ -27,6 +27,14 @@ Richard Kuo has a [detailed video tutorial](https://www.youtube.com/watch?v=syq0
 
 Please see the [fixtures](Fixtures) page.
 
+### My toilet is running.  How do I replace the fill valve or flapper?
+
+Please see the [fixtures](Fixtures) page.
+
+### My toilet makes a screeching noise when refilling.
+
+Try adjusting the position of the toilet supply line valve slowly (on the wall behind the toilet) to adjust the incoming water pressure.
+
 ### How do I remove the vanity drawers in the master bathroom?
 
 TODO
