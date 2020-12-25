@@ -14,6 +14,14 @@ Most plumbing fixtures are made by Watermark.
 
 ### Lightbulb replacements
 
-Some bathroom lightbulb fixtures are GX24q fluorescent bulbs.
+#### Recessed fluorescent fixtures
 
-The frosted glass tube fixtures over the bathroom vanities that stick to the side have an E26 base (screw).  You want to get a bulb shape that fits in the frosted glass tube, so it's not too wide at the widest part.  I've found B11 or T10 works.  I've been replacing mine with [GE Lighting 79368 LED Bright Stik 10-watt T10 LED bulbs](https://www.amazon.com/gp/product/B00R7DGIL8).
+Some bathroom lightbulb fixtures are GX24q fluorescent bulbs.  Note that the fixture has an internal fluorescent ballast, and while you can find non-fluorescent bulbs that will fit in the socket, some require that you modified the fixture to disconnect / bypass the ballast.  Put another way, they will fit in the socket but aren't electrically compatible.  There are some non-fluorescent bulbs that are explicitly made to work without disconnecting the ballast, so please double check.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/recessed_bathroom_lights_small.jpg|alt=recessed GX24q lights]]
+
+#### Vanity horizontal fixtures
+
+The frosted glass tube fixtures over the bathroom vanities that extend horizontally have an E26 base (screw).  You want to get a bulb shape that fits in the frosted glass tube, so it's not too wide at the widest part.  I've found B11 or T10 works.  I've been replacing mine with [GE Lighting 79368 LED Bright Stik 10-watt T10 LED bulbs](https://www.amazon.com/gp/product/B00R7DGIL8).
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/vanity_lights_small.jpg|alt=vanity lights]]
