@@ -43,3 +43,9 @@ B27C removed the wall in a one bedroom unit to create a large studio suite, and 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B27C_remodel.jpg|alt=B27C remodel 1]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B27C_remodel_2.jpg|alt=B27C remodel 2]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B27C_remodel_3.jpg|alt=B27C remodel 3]]
+
+#### B37B
+
+[THE INFINITY PENTHOUSE](https://www.joelgoodrich.com/property/infinity-penthouse)
+[Another Million Dollar Cut for G’s Infamous Infinity Penthouse](https://socketsite.com/archives/2016/02/another-million-dollar-cut-for-gs-infamous-infinity-penthouse.html)
+[CNBC Interview on High Net Worth with Gurbaksh Chahal](https://www.youtube.com/watch?v=1v36O-w7p3Q)
