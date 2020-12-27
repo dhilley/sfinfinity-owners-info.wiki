@@ -46,6 +46,8 @@ B27C removed the wall in a one bedroom unit to create a large studio suite, and 
 
 #### B37B
 
+[Inside G’s Infinity Penthouse](https://web.archive.org/web/20080528071632/http://sfluxe.com/2008/05/19/inside-gs-infinity-penthouse/)
+
 [THE INFINITY PENTHOUSE](https://www.joelgoodrich.com/property/infinity-penthouse)
 
 [Another Million Dollar Cut for G’s Infamous Infinity Penthouse](https://socketsite.com/archives/2016/02/another-million-dollar-cut-for-gs-infamous-infinity-penthouse.html)
