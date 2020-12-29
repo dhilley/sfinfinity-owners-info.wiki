@@ -2,7 +2,7 @@
 
 Ever wonder how Infinity's monthly carrying costs compare to other condos?
 
-Did you know that some nearby condo buildings (e.g. Mira, The Avery), etc. have Transbay Mello-Roos additionally property taxes of >= $8 / square foot per year (for 30 years) in addition to regular property taxes and HOA dues?
+Did you know that some nearby condo buildings (e.g. Mira, The Avery), etc. have Transbay Mello-Roos add-on property taxes of >= $8 / square foot per year (for 30 years) in addition to regular property taxes and HOA dues?
 
 This data is compiled from publicly available SF MLS listing data.  The HOA ranges are approximate and may exclude atypical units (e.g. a large penthouse at the Harrison has $1836.00 / month, but the typical range is far below that).
 
