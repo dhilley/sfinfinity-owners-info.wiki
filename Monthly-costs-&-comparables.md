@@ -15,7 +15,7 @@ This data is compiled from publicly available SF MLS listing data.  The HOA rang
 | The Harrison | $1250 - $1400 | Valet included | No |
 | MIRA | $1100 - $1300 | Valet included | $8.19 / sq. ft per year for 30 years |
 | The Avery | $1750 - $1900 | Valet included | > $8 / sq. ft per year for 30 years |
-| Millennium Residences | $1500 - $1600 | ? | No |
+| Millennium Residences | $1500 - $2000 (?) | ? | No |
 | Millennium City Residences | $2540.00  (2br) | $250 / month assigned | No |
 | Millennium Grand Residences | $2700 - $2800 | $265 / month valet | No |
 | 181 Fremont | $2540 (1br) - $2700 (2br) - $3000 (large) | $500 / month valet | >$8 / sq. ft per year for 30 years |
