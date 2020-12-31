@@ -10,6 +10,11 @@ The living room column is a challenge for customization.  It's structural and th
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/bayon_painted_column.jpg|alt=painted column]]
 
+D42E created a custom table that has a circular cutout to fit against the column:
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_column_table_1.jpg|alt=D42E column table #1]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_column_table_2.jpg|alt=D42E column table #2]]
+
+
 ## Kitchen enhancement examples
 
 #### D17B kitchen island
@@ -69,3 +74,9 @@ B6F changed the tile, added a floating vanity and a lit mirror.  There's also a 
 B31A completely changed the style of the master bathroom to a more traditional style with white marble and a freestanding tub.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B31A_master_bathroom.jpg|alt=B31A master bathroom]]
+
+#### D42E master bathroom
+
+D42E completely changed the tile, vanity, mirror and finishes of the master bathroom, also adding a freestanding tub.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_master_bathroom.jpg|alt=D42E master bathroom]]
