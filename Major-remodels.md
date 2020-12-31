@@ -29,11 +29,19 @@ B33B was featured on [HGTV's "Million Dollar Rooms"](https://youtu.be/-GLeBrWOzc
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B33B_master_bath.jpg|alt=B33B master bath]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B33B_hallway.jpg|alt=B33B hallway]]
 
+### D42E
+
+D42E added a door between the master bedroom and 2nd bedroom and turned the 2nd bedroom into a giant walk-in closet with a view.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D40E_floorplan_before.png|alt=D42E floorplan before]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_walk_in_closet_1.jpg|alt=D42E walk-in closet 1]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_walk_in_closet_2.jpg|alt=D42E walk-in closet 2]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_walk_in_closet_3.jpg|alt=D42E walk-in closet 3]]
+
 #### D40E
 
-D40E converted a two bedroom + den into a two bedroom with a very large master suite and a larger walk-in closet.  They also added a closet in the foyer corridor.
+D40E has the same "before" floorplan as D42E above.  Instead of converting the 2nd bedroom into a walk-in closet, they demolished the walls between both bedrooms and merged the master and 2nd bedroom into a very large single master suite.  They also reclaimed parts of the hallway into the previous master bedroom into a larger walk-in closet and added a closet in the foyer corridor.
 
-[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D40E_floorplan_before.png|alt=D40E floorplan before]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D40E_floorplan_after.jpg|alt=D40E floorplan after]]
 
 #### B27C
