@@ -43,6 +43,8 @@ D42E added a door between the master bedroom and 2nd bedroom and turned the 2nd 
 D40E has the same "before" floorplan as D42E above.  Instead of converting the 2nd bedroom into a walk-in closet, they demolished the walls between both bedrooms and merged the master and 2nd bedroom into a very large single master suite.  They also reclaimed parts of the hallway into the previous master bedroom into a larger walk-in closet and added a closet in the foyer corridor.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D40E_floorplan_after.jpg|alt=D40E floorplan after]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D40E_merged_master_suite_1.jpg|alt=D40E master suite 1]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D40E_merged_master_suite_2.jpg|alt=D40E master suite 1]]
 
 #### B27C
 
