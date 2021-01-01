@@ -10,7 +10,7 @@ The living room column is a challenge for customization.  It's structural and th
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/bayon_painted_column.jpg|alt=painted column]]
 
-D42E created a custom table that has a circular cutout to fit against the column:
+D42E added table that has a circular cutout to fit against the column:
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_column_table_1.jpg|alt=D42E column table #1]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_column_table_2.jpg|alt=D42E column table #2]]
 
