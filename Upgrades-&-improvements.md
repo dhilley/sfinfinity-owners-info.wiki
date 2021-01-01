@@ -10,10 +10,12 @@ The living room column is a challenge for customization.  It's structural and th
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/bayon_painted_column.jpg|alt=painted column]]
 
+B21B is an example of the architectural guideline limitation on colors.  You can see it is painted black, but the back of the column that faces outside is white:
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B21B_painted_column.jpg|alt=B21B column]]
+
 D42E added table that has a circular cutout to fit against the column:
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_column_table_1.jpg|alt=D42E column table #1]]
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_column_table_2.jpg|alt=D42E column table #2]]
-
 
 ## Kitchen enhancement examples
 
@@ -80,3 +82,10 @@ B31A completely changed the style of the master bathroom to a more traditional s
 D42E completely changed the tile, vanity, mirror and finishes of the master bathroom, also adding a freestanding tub.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D42E_master_bathroom.jpg|alt=D42E master bathroom]]
+
+## Miscellaneous enhancement examples
+
+#### B21B interior doors
+
+B21B replaced the developer-installed doors with wooden doors.  In this picture, you can see the bedroom walk-in closet door as well as the bedroom door:
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B21B_interior_doors.jpg|alt=B21B doors]]
