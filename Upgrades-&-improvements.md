@@ -89,3 +89,9 @@ D42E completely changed the tile, vanity, mirror and finishes of the master bath
 
 B21B replaced the developer-installed doors with wooden doors.  In this picture, you can see the bedroom walk-in closet door as well as the bedroom door:
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B21B_interior_doors.jpg|alt=B21B doors]]
+
+#### DIY master bedroom closet
+
+Owner installed closet retrofit ... about 2200 dollars in 2016.
+
+[[https://rkuo.com/2016/11/20/easyclosets-review-and-experiences/]]
