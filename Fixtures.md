@@ -27,6 +27,10 @@ Some bathroom lightbulb fixtures are GX24q fluorescent bulbs.  Note that the fix
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/recessed_bathroom_lights_small.jpg|alt=recessed GX24q lights]]
 
+The following GE LED bulb (3000K, other color temperatures avialable) was found by Pierre and is compatible with the existing ballast and socket. Pierre and Richard have been using it for a while without problems. Recommended. 
+
+[[https://www.lampline.com/ge-led19gx24q-v-830-39277]]
+
 #### Vanity horizontal fixtures
 
 The frosted glass tube fixtures over the bathroom vanities that extend horizontally have an E26 base (screw).  You want to get a bulb shape that fits in the frosted glass tube, so it's not too wide at the widest part.  I've found B11 or T10 works.  I've been replacing mine with [GE Lighting 79368 LED Bright Stik 10-watt T10 LED bulbs](https://www.amazon.com/gp/product/B00R7DGIL8).
