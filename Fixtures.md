@@ -27,7 +27,7 @@ Some bathroom lightbulb fixtures are GX24q fluorescent bulbs.  Note that the fix
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/recessed_bathroom_lights_small.jpg|alt=recessed GX24q lights]]
 
-The following GE LED bulb (3000K, other color temperatures avialable) was found by Pierre and is compatible with the existing ballast and socket. Pierre and Richard have been using it for a while without problems. Recommended. 
+The following GE LED bulb (3000K, other color temperatures available) was found by Pierre and is compatible with the existing ballast and socket. Pierre and Richard have been using it for a while without problems. Recommended. 
 
 [[https://www.lampline.com/ge-led19gx24q-v-830-39277]]
 
