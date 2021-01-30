@@ -8,13 +8,13 @@ My preferred solution is a portable battery powered outlet and trickle charger c
 
 [RYOBI 150-Watt Powered Inverter](https://www.amazon.com/150-Watt-Inverter-Generator-Lightweight-Convenient/dp/B07TGJ7WWQ) - $70
 
-[RYOBI18-Volt ONE+ 4.0 Ah Lithium-Ion Battery (2-Pack)](https://www.homedepot.com/p/RYOBI-18-Volt-ONE-4-0-Ah-Lithium-Ion-Battery-2-Pack-P145/306703572) - $79 (best deal as of this writing, prices vary)
+[RYOBI 18-Volt ONE+ 4.0 Ah Lithium-Ion Battery (2-Pack)](https://www.homedepot.com/p/RYOBI-18-Volt-ONE-4-0-Ah-Lithium-Ion-Battery-2-Pack-P145/306703572) - $79 (best deal as of this writing, prices vary)
 
-[CTEK - 40-206 MXS 5.0 Fully Automatic 4.3 amp Battery Charger and Maintainer 12V (40-206)](https://www.amazon.com/CTEK-40-206-5-0-12-Battery-Charger/dp/B00CD44RQO/ref=sr_1_1_sspa?dchild=1&keywords=ctek+charger&qid=1611976462&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyWEs5RUNXR0RHWjNHJmVuY3J5cHRlZElkPUEwNzg3NTAzM0U2MjNDV0U0TUZCUiZlbmNyeXB0ZWRBZElkPUEwNTI1Njk0Mk5EQjUwVklGRVZLVSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
+[CTEK - 40-206 MXS 5.0 Fully Automatic 4.3 amp Battery Charger and Maintainer 12V (40-206)](https://www.amazon.com/CTEK-40-206-5-0-12-Battery-Charger/dp/B00CD44RQO/ref=sr_1_1_sspa?dchild=1&keywords=ctek+charger&qid=1611976462&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyWEs5RUNXR0RHWjNHJmVuY3J5cHRlZElkPUEwNzg3NTAzM0U2MjNDV0U0TUZCUiZlbmNyeXB0ZWRBZElkPUEwNTI1Njk0Mk5EQjUwVklGRVZLVSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) - $80
 
 Once a month, do the following with the car off and not running:
 1. Make sure the CTek charger is not plugged in.
-2. Open the hood and attach the positive and negative clamps on the CTek charger to the appropriate car battery terminals.
+2. Open the hood and attach the positive and negative clamps on the CTek charger to the appropriate car battery terminals. Note that some cars can also be trickle charged through the cigarette lighter adapter with the CTek Comfort Connect Cigarette Lighter Plug.
 3. Turn the inverter on (with a charged Ryobi battery inserted to power it, obviously)
 4. Plug the charger into the inverter.
 5. Set the charging mode to the car symbol.
@@ -24,3 +24,4 @@ Once a month, do the following with the car off and not running:
 
 If you have a multimeter, a battery with good charge should read above 12.4V.  Below that and you start to risk the car not being able to start.  Ideally you'd want it to be somewhere above 12.9 after charging.
 
+Ironically, although I have an electric car charger installed at my parking spot, there does not seem to be an official way to convert this power to a standard NEMA 5-15R receptacle to plug my CTek charger into.
