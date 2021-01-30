@@ -1,4 +1,4 @@
-Car battery maintenance
+# Car battery maintenance
 
 If you are living your best city life and not driving your car very much, your car battery will slowly drain over time to the point where your car may not start. I've had cars that go dead in about 3-4 weeks, and our current car seems to die off around 2 months.
 
@@ -22,5 +22,5 @@ Once a month, do the following with the car off and not running:
 7. Remove the clamps from the car battery in reverse order (aka remove black first, then red).
 8. Close the hood. You're all done.
 
-If you have a multimeter, a battery with sufficient charge should read above 12.4V.  Ideally you'd want it to be somewhere above 12.9 after charging.
+If you have a multimeter, a battery with good charge should read above 12.4V.  Below that and you start to risk the car not being able to start.  Ideally you'd want it to be somewhere above 12.9 after charging.
 
