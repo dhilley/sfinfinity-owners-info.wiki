@@ -24,4 +24,6 @@ Once a month (or really however often you need to do it), do the following with 
 
 If you have a multimeter, a battery with good charge should read above 12.4V.  Below that and you start to risk the car not being able to start.  Ideally you'd want it to be somewhere above 12.9 after charging.
 
+With the CTek charger alone, you can remove the car battery and charge it up in your unit. This is what I did prior to having the Ryobi inverter. The Ryobi inverter is a lot less work!
+
 Ironically, although I have an electric car charger installed at my parking spot, there does not seem to be an official way to convert this power to a standard NEMA 5-15R receptacle to plug my CTek charger into.
