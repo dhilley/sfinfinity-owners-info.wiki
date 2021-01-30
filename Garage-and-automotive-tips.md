@@ -12,7 +12,7 @@ My preferred solution is a portable battery powered outlet and trickle charger c
 
 [CTEK - 40-206 MXS 5.0 Fully Automatic 4.3 amp Battery Charger and Maintainer 12V (40-206)](https://www.amazon.com/CTEK-40-206-5-0-12-Battery-Charger/dp/B00CD44RQO/ref=sr_1_1_sspa?dchild=1&keywords=ctek+charger&qid=1611976462&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyWEs5RUNXR0RHWjNHJmVuY3J5cHRlZElkPUEwNzg3NTAzM0U2MjNDV0U0TUZCUiZlbmNyeXB0ZWRBZElkPUEwNTI1Njk0Mk5EQjUwVklGRVZLVSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) - $80
 
-Once a month, do the following with the car off and not running:
+Once a month (or really however often you need to do it), do the following with the car off and not running:
 1. Make sure the CTek charger is not plugged in.
 2. Open the hood and attach the positive and negative clamps on the CTek charger to the appropriate car battery terminals. Note that some cars can also be trickle charged through the cigarette lighter adapter with the CTek Comfort Connect Cigarette Lighter Plug.
 3. Turn the inverter on (with a charged Ryobi battery inserted to power it, obviously)
