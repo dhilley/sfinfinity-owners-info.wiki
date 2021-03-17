@@ -45,4 +45,4 @@ You have two choices here.  Normal side opening cabinet hinges or lift hinges.
 
 ## Pulls
 
-Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.
+Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.  The closest pulls I could find were the Top Knobs TK503BSN Mercer Collection 6" Europa Tab Pull, Brushed Satin Nickel ([Amazon link](https://www.amazon.com/gp/product/B00KNRDJRG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)).  These match sufficiently for our tastes and are made of actual steel, not aluminum.
