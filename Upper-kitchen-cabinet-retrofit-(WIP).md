@@ -12,10 +12,10 @@ You will probably need a 3 step ladder handy in the unit to access the cabinets.
 
 This is one of the trickier things to figure out since the panels are seamlessly attached.  Here's how they are attached and how to remove them.
 
-1. The panels are joined tongue and groove style to the inner space.  The front panels have a small groove running horizontally across the bottom, and there is a baseboard inside the space with a tongue that fits directly into that groove.  These panels are lightly glued together.
+1. The panels are joined tongue and groove style to the inner space.  The front panels have a small groove running horizontally across the bottom, and there is a baseboard inside the space with a tongue that fits directly into that groove.  The tongue and groove is lightly glued together.
 2. There are also paired z-clips on both sides of the panel holding the panels in place.  However, the upward facing clip is on the panel itself ... meaning the weight of the panels is not being supported by the clip.  It's just there to hold the panel in place horizontally.
 
-To remove an existing panel, you need to carefully pry the bottom of the front panel outward to separate the tongue and groove joint. Then angle the bottom of the panel out slightly and pull the panel downwards and out of the Z-clip.
+To remove an existing panel, you need to carefully pry the bottom of the front panel outward to separate the tongue and groove joint. Since you will most likely be reusing each panel for each cabinet door, you want to do this as cleanly as possible.  Then angle the bottom of the panel out slightly and pull the panel downwards and out of the Z-clip.
 
 The paneling above the refrigerator is trickier.  The front panels are attached to each other and to the vertical paneling with corner braces.  In order to remove these cleanly, you will need to either:
 
@@ -27,9 +27,9 @@ Cabinet layout
 ## Edge banding
 
 ### Shelf/cabinet front banding
-Studio Becker no longer has the matching off-white / cream colored edge banding that was used in our original cabinets.  Instead, they now have a high gloss and much whiter version.  If you pay close attention, this banding covers the interior fronts of all the shelves and cabinets. The upshot of this is that the color will not match the original cabinets exactly.
+If you pay close attention, this banding covers the interior fronts of all the shelves and cabinets. Studio Becker no longer has the matching off-white / cream colored edge banding that was used in our original cabinets.  Instead, they now have a high gloss and much whiter version.  The upshot of this is that the color will not match the original cabinets exactly.
 
-We went with their existing high gloss white banding.  You could search harder for a closer match, but considering you'd have to open both the top and bottom cabinets to even notice a difference, we decided this wasn't even remotely an issue for us.
+We went with their existing high gloss white banding.  You could search harder for a closer match, but considering you'd have to open both the top and bottom cabinets to even notice the difference, we decided this wasn't even remotely an issue for us.
 
 ### Front panel side banding
 The front panels of all the cabinets have a silvery edge banding.  Studio Becker does have this in stock as of this writing.
@@ -37,3 +37,7 @@ The front panels of all the cabinets have a silvery edge banding.  Studio Becker
 ## Hinges
 
 You have two choices here.  Normal side opening cabinet hinges or lift hinges. 
+
+## Pulls
+
+Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.
