@@ -43,7 +43,17 @@ The front panels of all the cabinets have a silvery edge banding.  Studio Becker
 
 ## Hinges
 
-You have two choices here.  Normal side opening cabinet hinges or lift hinges. 
+You have two choices here.  Normal side opening cabinet hinges or lift hinges.
+
+### Side opening hinges
+
+I did not go this route, so this is left as an exercise for the reader.  Simply examining your existing hinges and soft close attachments (typically Blum) and buying the same should be the way forward here.
+
+### Lift Hinges
+
+Previous cabinet retrofits here have used Blum Aventos HK lift hinges.
+
+It turns out that the Blum Aventos HK line is end of life now and that the Blum Aventos HK Top is the replacement.
 
 ## Pulls
 
