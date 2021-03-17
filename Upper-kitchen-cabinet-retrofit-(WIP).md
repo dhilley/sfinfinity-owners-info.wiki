@@ -1,0 +1,39 @@
+Many units have unused space above the existing kitchen cabinets that can be converted into functioning extra cabinets.
+
+Pros
+
+Extra space!
+
+Cons
+
+You will probably need a 3 step ladder handy in the unit to access the cabinets.
+
+## Removing the existing panels
+
+This is one of the trickier things to figure out since the panels are seamlessly attached.  Here's how they are attached and how to remove them.
+
+1. The panels are joined tongue and groove style to the inner space.  The front panels have a small groove running horizontally across the bottom, and there is a baseboard inside the space with a tongue that fits directly into that groove.  These panels are lightly glued together.
+2. There are also paired z-clips on both sides of the panel holding the panels in place.  However, the upward facing clip is on the panel itself ... meaning the weight of the panels is not being supported by the clip.  It's just there to hold the panel in place horizontally.
+
+To remove an existing panel, you need to carefully pry the bottom of the front panel outward to separate the tongue and groove joint. Then angle the bottom of the panel out slightly and pull the panel downwards and out of the Z-clip.
+
+The paneling above the refrigerator is trickier.  The front panels are attached to each other and to the vertical paneling with corner braces.  In order to remove these cleanly, you will need to either:
+
+1. Pull the refrigerator below out completely (there is no bottom shelf blocking access to the space above, so you will have clear access from below)
+2. Open up the front panel next to it first and saw out a rear portion of the vertical paneling to access the braces and screws from the side. This should be OK because you'll never see that hole anyway. You will need some long screwdrivers and/or some sort of flexible screwdriver extension.
+
+Cabinet layout
+
+## Edge banding
+
+### Shelf/cabinet front banding
+Studio Becker no longer has the matching off-white / cream colored edge banding that was used in our original cabinets.  Instead, they now have a high gloss and much whiter version.  If you pay close attention, this banding covers the interior fronts of all the shelves and cabinets. The upshot of this is that the color will not match the original cabinets exactly.
+
+We went with their existing high gloss white banding.  You could search harder for a closer match, but considering you'd have to open both the top and bottom cabinets to even notice a difference, we decided this wasn't even remotely an issue for us.
+
+### Front panel side banding
+The front panels of all the cabinets have a silvery edge banding.  Studio Becker does have this in stock as of this writing.
+
+## Hinges
+
+You have two choices here.  Normal side opening cabinet hinges or lift hinges. 
