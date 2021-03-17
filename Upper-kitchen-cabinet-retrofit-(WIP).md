@@ -27,7 +27,9 @@ The paneling above the refrigerator is trickier.  The front panels are attached 
 1. Pull the refrigerator below out completely (there is no bottom shelf blocking access to the space above, so you will have clear access from below)
 2. Open up the front panel next to it first and saw out a rear portion of the vertical paneling to access the braces and screws from the side. This should be OK because you'll never see that hole anyway. You will need some long screwdrivers and/or some sort of flexible screwdriver extension.
 
-Cabinet layout
+## Cabinet layout
+
+You'll have to decide how you want the cabinets to be aligned.  You can align the doors directly with the cabinet doors below that open to the side, or do larger front panels that lift upwards.  In addition, venting from the range hood must be measured and built around if a cabinet is installed there.
 
 ## Edge banding
 
@@ -46,3 +48,7 @@ You have two choices here.  Normal side opening cabinet hinges or lift hinges.
 ## Pulls
 
 Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.  The closest pulls I could find were the Top Knobs TK503BSN Mercer Collection 6" Europa Tab Pull, Brushed Satin Nickel ([Amazon link](https://www.amazon.com/gp/product/B00KNRDJRG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)).  These match sufficiently for our tastes and are made of actual steel, not aluminum.
+
+## Architectural Review
+
+Review is required by the HOA. The approval should be straight forward ... there is nothing particularly difficult about this type of project.
