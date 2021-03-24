@@ -1,6 +1,6 @@
 ## Fixtures
 
-This page contains some info about the developer-installed fixtures, like plumbing, lighting, sinks, cabinets, etc. The [Appliances page](./Appliances:-parts-&-replacements) contains info about kitchen appliances.
+This page contains some info about the developer-installed fixtures, like plumbing, lighting, sinks, cabinets, etc. The [Appliances page](./Appliances:-parts,-replacements-&-adjustments) contains info about kitchen appliances.
 
 ### Cabinets
 
