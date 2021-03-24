@@ -1,4 +1,4 @@
-## Appliances: parts & replacements
+## Appliances: parts, replacements & adjustments
 
 This page contains some info about the developer-installed appliances and drop-in replacement info.  There's another page with info about the [developer-installed fixtures, like plumbing, lighting, sinks, cabinets, etc.](Fixtures)
 
