@@ -12,7 +12,7 @@ Tower D has a different Bosch oven.
 
 If your oven seems to be too hot or too cold for the set temperature, buy a [metal oven thermometer from Amazon](https://www.amazon.com/gp/product/B000095RC5/) and find out the difference between the displayed temperature and actual measured temperature.  
 
-You can then adjust the oven's controls using the following instructions (for buildings A-C developer-installed Bosch oven):
+You can then adjust the oven's controls using the following instructions for buildings A-C developer-installed Bosch ovens (h/t to Pierre for originally sending these instructions to the owners list):
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/Bosch_oven_temperature_calibration.gif|alt=bosch instructions]]
 
 
