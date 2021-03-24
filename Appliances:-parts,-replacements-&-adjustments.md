@@ -19,7 +19,9 @@ You can then adjust the oven's controls using the following instructions (for bu
 
 ### Microwave
 
-Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave.
+Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave.  Update: this has only been confirmed to work in Building D where the mounting holes are a different height.
+
+In a recent thread on the owners list (March 2021), Gerard Noorthoek noted that HMV3053U does not work in building A because the height is taller than the original and would require drilling mounting holes through the glass backsplash.  Bruce Bales indicated that Building B has the same problem with HMV8052U and HMV5053U and HMV3053U.
 
 ### Washer & Dryer
 
