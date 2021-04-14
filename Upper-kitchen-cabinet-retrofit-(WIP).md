@@ -23,7 +23,8 @@ This is one of the trickier things to figure out since the panels are seamlessly
 
 2. There are also paired z-clips on both sides of the panel holding the panels in place.  However, the upward facing clip is on the panel itself ... meaning the weight of the panels is not being supported by the clip.  It's just there to hold the panel in place horizontally.
 
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Panel_showing_groove_and_z_clips.jpg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Panel_showing_groove_and_z_clips.jpg" width="512">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Other_half_of_the_z_clip.jpg" width="512">
 
 To remove an existing panel, you need to carefully pry the bottom of the front panel outward to separate the tongue and groove joint. Since you will most likely be reusing each panel for each cabinet door, you want to do this as cleanly as possible.  Then angle the bottom of the panel out slightly and pull the panel downwards and out of the Z-clip.
 
@@ -31,14 +32,14 @@ To remove an existing panel, you need to carefully pry the bottom of the front p
 
 The paneling above the refrigerator is trickier.  The front panels are attached to each other and are ultimately supported by the vertical paneling with corner braces.
 
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Space_above_refrigerator.jpeg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Space_above_refrigerator.jpeg" width="512">
 
 In order to remove these cleanly, you will need to either:
 
 1. Pull the refrigerator below out completely (there is no bottom shelf blocking access to the space above, so you will have clear access from below)
 2. Open up the front panel next to it first and saw out a rear portion of the vertical paneling to access the braces and screws from the side. This should be OK because you'll never see that hole anyway. You will need some long screwdrivers and/or some sort of flexible screwdriver extension.
 
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Divider_between_kitchen_space_and_refrigerator_space.jpeg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Divider_between_kitchen_space_and_refrigerator_space.jpeg" width="512">
 
 ## Cabinet and door layout
 
@@ -46,16 +47,20 @@ You'll have to decide how you want the individual cabinets and corresponding doo
 
 You can align the doors directly with the cabinet doors below that open to the side.
 
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/upper_cabinet_converted_2.jpg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/upper_cabinet_converted_2.jpg" width="512">
 
 Or you can do larger front panels that lift upwards.
 
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/upper_cabinet_converted_1.jpg" width="256">
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/open_cabinet_conversion.jpg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/upper_cabinet_converted_1.jpg" width="512">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/open_cabinet_conversion.jpg" width="512">
 
 Lift style doors have the advantage of being pretty close to the original panel configuration, requiring less work overall.
 
 In addition, the cabinet above the range hood requires special treatment. Venting from the range hood must be measured and built around if a cabinet is installed there, which obviously reduces much of the usable space. You can also opt to simply put a dummy panel or door back in that space.
+
+## Shelves
+
+You have the option of putting in no shelves, or having shelf pins and holes installed so that shelves can be placed in the cabinets.  This is straightforward.  The only thing to note is that since the cabinets are high on the wall, accessing items on a shelf in the these cabinets will be more difficult that usual.
 
 ## Edge banding
 
@@ -102,12 +107,22 @@ The mounting plates are attached to the doors. The hinges then attach to these m
 
 Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.
 
-<img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/cabinet_retrofit/Original_Studio_Becker_Finger_Pull_D_Tower.jpeg" width="256">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/cabinet_retrofit/Original_Studio_Becker_Finger_Pull_D_Tower.jpeg" width="512">
 
 The closest pulls I could find were the Top Knobs TK503BSN Mercer Collection 6" Europa Tab Pull, Brushed Satin Nickel ([Amazon link](https://www.amazon.com/gp/product/B00KNRDJRG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)).  These match sufficiently for our tastes and are made of actual steel, not aluminum.
 
-<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Top_Knobs_Mercer_Collection_Europa_Tab_Pull_6_inches.jpg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Top_Knobs_Mercer_Collection_Europa_Tab_Pull_6_inches.jpg" width="512">
+
+## Mounting
+
+These cabinets will have support from below, so most of them won't need to go into the studs ... just drywall  The deeper cabinet above the fridge might need the extra support. However, if you have the time or the inclination, mounting to the studs doesn't hurt.
+
+As always, I recommend [Toggler SnapToggle bolts](https://www.amazon.com/12-TOGGLER-SNAPTOGGLE-included-Fastener/dp/B01IU6HG48) for this.  They are the strongest bolts on the market in drywall, and also happen to work uniquely well with the metal studs used at the Infinity.
 
 ## Architectural Review
 
-Review is required by the HOA. The approval should be straight forward ... there is nothing particularly difficult about this type of project.
+Review is required by the HOA. The approval should be straight forward ... there is nothing particularly difficult about this type of project.  Expect your cabinets to be built off site and installation to take about 2 days.
+
+## Conclusion
+
+I hope this has given you a pretty good idea of how a retrofit would go in your unit.  Extra space in San Francisco is always at a premium, so being able to open up storage space is something virtually every Infinity resident is interested in!
