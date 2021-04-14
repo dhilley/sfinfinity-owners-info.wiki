@@ -123,7 +123,7 @@ As always, I recommend [Toggler SnapToggle bolts](https://www.amazon.com/12-TOGG
 
 ## Architectural Review
 
-Review is required by the HOA. The approval should be straight forward ... there is nothing particularly difficult about this type of project.  Expect your cabinets to be built off site and installation to take about 2 days.
+Review is required by the HOA. The approval should be straight forward ... there is nothing particularly difficult about this type of project.  Expect your cabinets to be built off site and installation to take about 2 days. You can use the loading dock if you want. However, if you prefer, you can also inform the HOA that you do not need the loading dock and just have your guy park in your spot and bring the cabinets up by hand.  They are small enough to fit on a cart individually and are not a problem.
 
 ## Conclusion
 
