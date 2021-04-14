@@ -53,9 +53,9 @@ I did not go this route, so this is left as an exercise for the reader.  Simply 
 
 ### Lift Hinges
 
-Previous cabinet retrofits here have used Blum Aventos HK lift hinges.
+Previous cabinet retrofits here have used [Blum Aventos HK](https://www.blum.com/su/en/products/liftsystems/aventos-hk/programme/) lift hinges. Based on that fact, I ended up purchasing from that line to do my retrofit.
 
-While I ended up purchasing  Blum Aventos HK line to do my retrofit, it is end of life now. The Blum Aventos HK Top is the replacement. I would recommend going with the HK Top if I had to do it again, since the HK Top is smaller, mounts against the top of the cabinet (so it's less in the way) and has built in angle restrictors.
+Subsequently, I realized that line is end of life now. The [Blum Aventos HK Top](https://www.blum.com/us/en/products/liftsystems/aventos-hk-top/programme/) is the replacement. I would recommend going with the HK Top if I had to do it again, since the HK Top is smaller, mounts against the top of the cabinet (so it's less in the way) and has built in angle restrictors.
 
 For posterity's sake, I will link to the Blum Aventos HK parts I purchased.
 
