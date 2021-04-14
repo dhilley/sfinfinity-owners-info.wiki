@@ -1,5 +1,7 @@
 Many units have unused space above the existing kitchen cabinets that can be converted into functioning extra cabinets. The following is a fairly comprehensive guide on what is needed to do the retrofit.
 
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/kitchen_cabinets_after.jpeg" width="512">
+
 **Pros**
 
 * Extra space!
