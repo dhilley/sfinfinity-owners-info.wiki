@@ -38,9 +38,22 @@ In order to remove these cleanly, you will need to either:
 1. Pull the refrigerator below out completely (there is no bottom shelf blocking access to the space above, so you will have clear access from below)
 2. Open up the front panel next to it first and saw out a rear portion of the vertical paneling to access the braces and screws from the side. This should be OK because you'll never see that hole anyway. You will need some long screwdrivers and/or some sort of flexible screwdriver extension.
 
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Divider_between_kitchen_space_and_refrigerator_space.jpeg" width="256">
+
 ## Cabinet and door layout
 
-You'll have to decide how you want the individual cabinets and corresponding doors to be aligned.  You can align the doors directly with the cabinet doors below that open to the side, or do larger front panels that lift upwards.  Lift style doors have the advantage of being pretty close to the original panel configuration, requiring less work overall.
+You'll have to decide how you want the individual cabinets and corresponding doors to be aligned.
+
+You can align the doors directly with the cabinet doors below that open to the side.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/upper_cabinet_converted_2.jpg" width="256">
+
+Or you can do larger front panels that lift upwards.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/upper_cabinet_converted_1.jpg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/open_cabinet_conversion.jpg" width="256">
+
+Lift style doors have the advantage of being pretty close to the original panel configuration, requiring less work overall.
 
 In addition, the cabinet above the range hood requires special treatment. Venting from the range hood must be measured and built around if a cabinet is installed there, which obviously reduces much of the usable space. You can also opt to simply put a dummy panel or door back in that space.
 
