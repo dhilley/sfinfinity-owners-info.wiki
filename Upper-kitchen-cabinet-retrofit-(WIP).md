@@ -27,9 +27,11 @@ The paneling above the refrigerator is trickier.  The front panels are attached 
 1. Pull the refrigerator below out completely (there is no bottom shelf blocking access to the space above, so you will have clear access from below)
 2. Open up the front panel next to it first and saw out a rear portion of the vertical paneling to access the braces and screws from the side. This should be OK because you'll never see that hole anyway. You will need some long screwdrivers and/or some sort of flexible screwdriver extension.
 
-## Cabinet layout
+## Cabinet and door layout
 
-You'll have to decide how you want the cabinets to be aligned.  You can align the doors directly with the cabinet doors below that open to the side, or do larger front panels that lift upwards.  In addition, venting from the range hood must be measured and built around if a cabinet is installed there.
+You'll have to decide how you want the individual cabinets and corresponding doors to be aligned.  You can align the doors directly with the cabinet doors below that open to the side, or do larger front panels that lift upwards.  Lift style doors have the advantage of being pretty close to the original panel configuration, requiring less work overall.
+
+In addition, the cabinet above the range hood requires special treatment. Venting from the range hood must be measured and built around if a cabinet is installed there, which obviously reduces much of the usable space. You can also opt to simply put a dummy panel or door back in that space.
 
 ## Edge banding
 
@@ -53,7 +55,20 @@ I did not go this route, so this is left as an exercise for the reader.  Simply 
 
 Previous cabinet retrofits here have used Blum Aventos HK lift hinges.
 
-It turns out that the Blum Aventos HK line is end of life now and that the Blum Aventos HK Top is the replacement.
+While I ended up purchasing  Blum Aventos HK line to do my retrofit, it is end of life now. The Blum Aventos HK Top is the replacement. I would recommend going with the HK Top if I had to do it again, since the HK Top is smaller, mounts against the top of the cabinet (so it's less in the way) and has built in angle restrictors.
+
+For posterity's sake, I will link to the Blum Aventos HK parts I purchased.
+
+* [ Blum AVENTOS HK Face Frame Cabinet Lift Mechanism Set with Power Factor of 100 - 174](https://www.build.com/blum-20k2500-n5/s116110?uid=1672963&cvo_campaign=tracking_number&utm_campaign=tracking_number&utm_medium=email&cvosrc=email.trm.tracking_number&source=trm_tracking_number_Build.com&utm_source=transactional)
+* [Blum AVENTOS HK Face Frame Cabinet Lift Mechanism Set with Power Factor of 175 - 349](https://www.build.com/blum-20k2700-n5/s117477?uid=1672964&cvo_campaign=tracking_number&utm_campaign=tracking_number&utm_medium=email&cvosrc=email.trm.tracking_number&source=trm_tracking_number_Build.com&utm_source=transactional)
+* [Blum AVENTOS HK Angle Restriction Clip 75 Degree Restriction](https://www.build.com/blum-20k7011/s120964?uid=1672968&cvo_campaign=tracking_number&utm_campaign=tracking_number&utm_medium=email&cvosrc=email.trm.tracking_number&source=trm_tracking_number_Build.com&utm_source=transactional)
+* [ Blum AVENTOS Wood or Wide Aluminum Door Mounting Plate Set](https://www.build.com/blum-20s4200/s115531?uid=1672894&cvo_campaign=tracking_number&utm_campaign=tracking_number&utm_medium=email&cvosrc=email.trm.tracking_number&source=trm_tracking_number_Build.com&utm_source=transactional)
+* [Blum Inc. 20K8000.NA Aventos HK Cover Set, Gray](https://www.amazon.com/Blum-Inc-20K8000-NA-Aventos-Cover/dp/B01GWEMYFQ/ref=sr_1_1?dchild=1&keywords=aventos+hk+cover&qid=1618400163&sr=8-1)
+
+There were two different hinges I needed to purchase because the weight of each cabinet door must be matched to a lift hinge with a specific power factor range.
+The angle restriction clips were necessary to prevent the doors from hitting the ceiling.
+The covers are there to aesthetically hide away all the moving hinge parts.
+The mounting plates are attached to the doors. The hinges then attach to these mounting plates easily.
 
 ## Pulls
 
