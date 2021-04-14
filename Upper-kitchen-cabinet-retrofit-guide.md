@@ -97,11 +97,13 @@ For posterity's sake, I will link to the Blum Aventos HK parts I purchased.
 * [Blum AVENTOS HK Angle Restriction Clip 75 Degree Restriction](https://www.build.com/blum-20k7011/s120964?uid=1672968&cvo_campaign=tracking_number&utm_campaign=tracking_number&utm_medium=email&cvosrc=email.trm.tracking_number&source=trm_tracking_number_Build.com&utm_source=transactional)
 * [ Blum AVENTOS Wood or Wide Aluminum Door Mounting Plate Set](https://www.build.com/blum-20s4200/s115531?uid=1672894&cvo_campaign=tracking_number&utm_campaign=tracking_number&utm_medium=email&cvosrc=email.trm.tracking_number&source=trm_tracking_number_Build.com&utm_source=transactional)
 * [Blum Inc. 20K8000.NA Aventos HK Cover Set, Gray](https://www.amazon.com/Blum-Inc-20K8000-NA-Aventos-Cover/dp/B01GWEMYFQ/ref=sr_1_1?dchild=1&keywords=aventos+hk+cover&qid=1618400163&sr=8-1)
+* [DEWALT DW2069 1-Inch Pozi-Drive Bit Tip Set, 3-Piece](https://www.amazon.com/DEWALT-DW2069-1-Inch-Pozi-Drive-3-Piece/dp/B000BPF0G8/ref=sr_1_3?dchild=1&keywords=pozi+bit&qid=1618403590&sr=8-3)
 
 * There were two different hinges I needed to purchase because the weight of each cabinet door must be matched to a lift hinge with a specific power factor range. For reference, my 36w x 18h panel weighed 14.1 lbs.  ([Power Factor calculation](https://www.wwhardware.com/media/installation/aventos_hkinstall.pdf))
 * The angle restriction clips were necessary to prevent the doors from hitting the ceiling.
 * The covers are there to aesthetically hide away all the moving hinge parts.
-* The mounting plates are attached to the doors. The hinges then attach to these mounting plates easily.
+* The mounting plates are attached to the doors. The hinges then attach to these mounting plates easily. The mounting plates have a range of adjustability built into them so that the doors can be perfectly aligned with the existing doors and with each other.
+* The No. 2 Pozi-Drive bit is necessary to adjust the power factor of each hinge within its range so that the doors stay open and shut smoothly. It's somewhat awkward to get the bit to engage with each hinge and results in a bit of metal grinding off the bit and the gear in the hinge, but, at the end of the day, that's how it's done, and it does work.  You shouldn't have to adjust the hinges more than once anyway.
 
 ## Pulls
 
