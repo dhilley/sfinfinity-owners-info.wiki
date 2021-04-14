@@ -1,15 +1,15 @@
-Many units have unused space above the existing kitchen cabinets that can be converted into functioning extra cabinets.
+Many units have unused space above the existing kitchen cabinets that can be converted into functioning extra cabinets. The following is a fairly comprehensive guide on what is needed to do the retrofit.
 
-Pros
+**Pros**
 
-Extra space!
+* Extra space!
 
-Cons
+**Cons**
 
-You will probably need a 3 step ladder handy in the unit to access the cabinets.
+* You will probably need a 3 step ladder handy in the unit to access the cabinets.
+* The project is sufficiently complicated that it isn't really a DIY project.
 
 ## Removing the existing panels
-
 
 This is one of the trickier things to figure out since the panels are seamlessly attached.  Here's how they are attached and how to remove them.
 
@@ -60,12 +60,16 @@ In addition, the cabinet above the range hood requires special treatment. Ventin
 ## Edge banding
 
 ### Shelf/cabinet front banding
-If you pay close attention, this banding covers the interior fronts of all the shelves and cabinets. Studio Becker no longer has the matching off-white / cream colored edge banding that was used in our original cabinets.  Instead, they now have a high gloss and much whiter version.  The upshot of this is that the color will not match the original cabinets exactly.
+If you pay close attention, this banding covers the interior fronts of all the shelves and cabinets. Studio Becker no longer has the matching off-white / cream colored edge banding that was used in our original cabinets.  Instead, they now have a high gloss and much whiter version.  The upshot of this is that the new color will not match the original cabinet front banding exactly.
 
-We went with their existing high gloss white banding.  You could search harder for a closer match, but considering you'd have to open both the top and bottom cabinets to even notice the difference, we decided this wasn't even remotely an issue for us.
+We went with their current high gloss white banding.  You could search harder for a closer match, but considering you'd have to open both the top and bottom cabinets to even notice the difference, we decided this wasn't even remotely an issue for us.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/All_edge_band_colors.jpeg" width="512">
 
 ### Front panel side banding
 The front panels of all the cabinets have a silvery edge banding.  Studio Becker does have this in stock as of this writing.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/cabinet_retrofit/Original_Studio_Becker_Finger_Pull_D_Tower.jpeg" width="512">
 
 ## Hinges
 
