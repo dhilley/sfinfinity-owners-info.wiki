@@ -16,13 +16,24 @@ This is one of the trickier things to figure out since the panels are seamlessly
 ### Above the countertop
 
 1. The panels are joined tongue and groove style to the inner space.  The front panels have a small groove running horizontally across the bottom, and there is a baseboard inside the space with a tongue that fits directly into that groove.  The tongue and groove is lightly glued together.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Baseboard_tongue.jpeg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Baseboard_tongue_2.jpeg" width="256">
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Panel_showing_groove.jpeg" width="256">
+
 2. There are also paired z-clips on both sides of the panel holding the panels in place.  However, the upward facing clip is on the panel itself ... meaning the weight of the panels is not being supported by the clip.  It's just there to hold the panel in place horizontally.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Panel_showing_groove_and_z_clips.jpg" width="256">
 
 To remove an existing panel, you need to carefully pry the bottom of the front panel outward to separate the tongue and groove joint. Since you will most likely be reusing each panel for each cabinet door, you want to do this as cleanly as possible.  Then angle the bottom of the panel out slightly and pull the panel downwards and out of the Z-clip.
 
 ### Above the refigerator
 
-The paneling above the refrigerator is trickier.  The front panels are attached to each other and are ultimately supported by the vertical paneling with corner braces.  In order to remove these cleanly, you will need to either:
+The paneling above the refrigerator is trickier.  The front panels are attached to each other and are ultimately supported by the vertical paneling with corner braces.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Space_above_refrigerator.jpeg" width="256">
+
+In order to remove these cleanly, you will need to either:
 
 1. Pull the refrigerator below out completely (there is no bottom shelf blocking access to the space above, so you will have clear access from below)
 2. Open up the front panel next to it first and saw out a rear portion of the vertical paneling to access the braces and screws from the side. This should be OK because you'll never see that hole anyway. You will need some long screwdrivers and/or some sort of flexible screwdriver extension.
@@ -72,7 +83,13 @@ The mounting plates are attached to the doors. The hinges then attach to these m
 
 ## Pulls
 
-Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.  The closest pulls I could find were the Top Knobs TK503BSN Mercer Collection 6" Europa Tab Pull, Brushed Satin Nickel ([Amazon link](https://www.amazon.com/gp/product/B00KNRDJRG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)).  These match sufficiently for our tastes and are made of actual steel, not aluminum.
+Different pulls were used in different Infinity Buildings. In the D tower, edge pulls / finger pulls were used for the upper countertop kitchen cabinets.  Unfortunately, these pulls are no longer stocked by Studio Becker.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/cabinet_retrofit/Original_Studio_Becker_Finger_Pull_D_Tower.jpeg" width="256">
+
+The closest pulls I could find were the Top Knobs TK503BSN Mercer Collection 6" Europa Tab Pull, Brushed Satin Nickel ([Amazon link](https://www.amazon.com/gp/product/B00KNRDJRG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)).  These match sufficiently for our tastes and are made of actual steel, not aluminum.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/Top_Knobs_Mercer_Collection_Europa_Tab_Pull_6_inches.jpg" width="256">
 
 ## Architectural Review
 
