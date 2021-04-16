@@ -9,7 +9,7 @@ Many units have unused space above the existing kitchen cabinets that can be con
 **Cons**
 
 * You will probably need a 3 step ladder handy in the unit to access the cabinets.
-* The project is sufficiently complicated that it isn't really a DIY project.
+* The project is sufficiently complicated that it isn't DIY.
 
 ## Removing the existing panels
 
@@ -101,7 +101,7 @@ For posterity's sake, I will link to the Blum Aventos HK parts I purchased.
 * [Blum Inc. 20K8000.NA Aventos HK Cover Set, Gray](https://www.amazon.com/Blum-Inc-20K8000-NA-Aventos-Cover/dp/B01GWEMYFQ/ref=sr_1_1?dchild=1&keywords=aventos+hk+cover&qid=1618400163&sr=8-1)
 * [DEWALT DW2069 1-Inch Pozi-Drive Bit Tip Set, 3-Piece](https://www.amazon.com/DEWALT-DW2069-1-Inch-Pozi-Drive-3-Piece/dp/B000BPF0G8/ref=sr_1_3?dchild=1&keywords=pozi+bit&qid=1618403590&sr=8-3)
 
-* There were two different hinges I needed to purchase because the weight of each cabinet door must be matched to a lift hinge with a specific power factor range. For reference, my 36w x 18h panel weighed 14.1 lbs.  ([Power Factor calculation](https://www.wwhardware.com/media/installation/aventos_hkinstall.pdf))
+* There were two different hinges I needed to purchase because the weight of each cabinet door must be matched to a lift hinge with a specific power factor range. For reference, my 36w x 18h panel weighed 14.1 lbs. 18 x 14 = 252 Power Factor  ([Power Factor calculation](https://www.wwhardware.com/media/installation/aventos_hkinstall.pdf)) So most of the hinges were the 175 - 349 power factor range, with the small end cabinet using the 100 - 174 range.
 * The angle restriction clips were necessary to prevent the doors from hitting the ceiling.
 * The covers are there to aesthetically hide away all the moving hinge parts.
 * The mounting plates are attached to the doors. The hinges then attach to these mounting plates easily. The mounting plates have a range of adjustability built into them so that the doors can be perfectly aligned with the existing doors and with each other.
@@ -119,7 +119,7 @@ The closest pulls I could find were the Top Knobs TK503BSN Mercer Collection 6" 
 
 ## Mounting
 
-These cabinets will have support from below, so most of them won't need to go into the studs ... just drywall  The deeper cabinet above the fridge might need the extra support. However, if you have the time or the inclination, mounting to the studs doesn't hurt.
+These cabinets will have support from below, so most of them won't need to go into the studs ... just drywall. The deeper cabinet above the fridge might benefit from the extra support. However, if you have the time or the inclination, mounting to the studs doesn't hurt.
 
 As always, I recommend [Toggler SnapToggle bolts](https://www.amazon.com/12-TOGGLER-SNAPTOGGLE-included-Fastener/dp/B01IU6HG48) for this.  They are the strongest bolts on the market in drywall, and also happen to work uniquely well with the metal studs used at the Infinity.
 
