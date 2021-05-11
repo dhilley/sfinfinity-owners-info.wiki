@@ -1,5 +1,7 @@
 Many units have unused space above the existing kitchen cabinets that can be converted into functioning extra cabinets. The following is a fairly comprehensive guide on what is needed to do the retrofit.
 
+The contractor I used was genshuosho [at] gmail.com.  He is open to doing more of these, so reach out to him if you are interested! 
+
 <img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/cabinet_retrofit/kitchen_cabinets_after.jpeg" width="512">
 
 **Pros**
@@ -9,7 +11,7 @@ Many units have unused space above the existing kitchen cabinets that can be con
 **Cons**
 
 * You will probably need a 3 step ladder handy in the unit to access the cabinets.
-* The project is sufficiently complicated that it isn't DIY.
+* The project is sufficiently complicated that it isn't DIY unless you just happen to be a very experienced carpenter.
 
 ## Removing the existing panels
 
