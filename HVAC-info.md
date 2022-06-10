@@ -19,12 +19,12 @@ Yes, both Bulldog and Mammoth units work with Nest.
 
 There are a few common failure modes:
 
-* **Valve / actuator problems:** Actuators open and close valves. The actuators wear out over time and may fail suddenly. It's simple and inexpensive (besides labor) to replace the actuators.
-* **Capacitor problems:** Capacitors help provide a "kick" to get the compressor or fan motor started. They tend to fail with age and are easy to replace. Richard Kuo made a [detailed video tutorial](https://www.youtube.com/watch?v=1L2E9q29W0g). 
+* **Valve / actuator problems:** Actuators open and close valves. The actuators wear out over time and may fail suddenly. It's simple (for a technician) and relatively inexpensive (besides labor) to replace the actuators.
+* **Capacitor problems:** Capacitors help provide a "kick" to get the compressor or fan motor started. They tend to fail with age and are easy to replace. This can be a DIY job if you are inclined enough as it does not require much specialized equipment. Richard Kuo made a [detailed video tutorial](https://www.youtube.com/watch?v=1L2E9q29W0g). 
 * **Compressor problems:** If the compressor fails, it will be very expensive to fix. If it is a Mammoth unit, it might be worth replacing it instead.
 * **Control board problems:** If the control board fails, the unit won't start up properly (or it may behave erratically).
 * **Coolant leaks:** If the coolant leaks out, the unit won't cool well. I've heard conflicting info over whether it's possible to refill coolant if it's leaking. (It'll probably leak out again over time, but maybe this is okay for slow leaks?)  Also note that the Mammoth units use R-22 refrigerant, which is being phased out in the US.   
-* **Fan:** If the fan fails, the AC compressor will run but the cool air won't blow into the room properly. 
+* **Fan:** If the fan fails, the AC compressor will run but the cool air won't blow into the room properly.  If cooling, this should result in the HVAC unit shutting down the compressor to prevent the coils from freezing. If heating, there isn't anything important to trip in terms of safety since hot water will be flowing through the coils (which isn't a problem on its own) but no air will be blown through the coils to heat the unit.
 * **Building water loop problems:** Water prevents the AC compressor from overheating. The water is a loop where one side is hotter than the other. If the water temperatures are not balanced (too hot on the cold side or not enough difference), the compressor will overheat and shut off to prevent damage.
 
 An HVAC repair company like Cooper Hawkins or United Mechanical can fix parts like actuators, capacitors, control boards, etc. or replace the entire unit.
