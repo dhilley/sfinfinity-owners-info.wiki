@@ -20,7 +20,7 @@ The middle section contains the air intake.  Air is pulled through both the cool
 
 ***
 
-At the bottom is the compressor and valve actuators, etc.  Notably, the compressor seems to be an off the shelf LG model, which likely makes repairs far easier.
+At the bottom are the compressor and valve actuators, etc.  Notably, the compressor seems to be an off the shelf LG model, which likely makes repairs far easier.
 
 <img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/hvac_bulldog/compressor.jpeg" width="512">
 
