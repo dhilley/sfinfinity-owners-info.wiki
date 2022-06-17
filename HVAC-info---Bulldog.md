@@ -41,4 +41,4 @@ Another simple AmRad replacement got the HVAC back up and running in a jiffy.  A
 
 ***
 
-Notably, the design for this HVAC does not use a start capacitor for the fan.  So you can cross that off your list of things to check.
+Notably, the design for this HVAC does not use a start or run capacitor for the fan.  So you can cross that off your list of things to check.
