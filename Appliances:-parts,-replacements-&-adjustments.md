@@ -27,6 +27,16 @@ In a recent thread on the owners list (March 2021), Gerard Noorthoek noted that 
 
 The size of the laundry closet varies considerably between different floorplans, so always measure carefully.
 
+The following are the original Bosch washers and dryers installed by the developer:
+
+* The Infinity Phase I (Buildings A, B and C):
+  * [Bosch WFL2060UC/30 washer](https://www.bosch-home.com/us/productslist/home-appliances/WFL2060UC)
+  * [Bosch WTE86300US/02 dryer](https://www.bosch-home.com/us/supportdetail/product/WTE86300US/02)
+
+* The Infinity Phase II (Building D):
+  * [Bosch WAS20160UC/18 washer](https://www.bosch-home.com/us/supportdetail/product/WAS20160UC/18)
+  * [Bosch WTE86300US/05 dryer](https://www.bosch-home.com/us/supportdetail/product/WTE86300US/05)
+
 C7F installed _"the Miele TWI180WP heat pump dryer, the Miele WWF060WCS washer, and the Miele WTV512 pull-out drawer — an optional add-on that gets stacked between the washer and the dryer."_  For the detail-oriented, the owner notes the following appliance coordination caveat: _"the TWI180WP dryer has a satin silver door frame whereas the WWF060WCS washer has a chrome door frame."_
 
 B16H installed the Miele TWI180WP dryer and the Miele WWH660WCS washer.
