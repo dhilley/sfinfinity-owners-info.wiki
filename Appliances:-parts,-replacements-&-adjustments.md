@@ -15,13 +15,13 @@ If your oven seems to be too hot or too cold for the set temperature, buy a [met
 You can then adjust the oven's controls using the following instructions for buildings A-C developer-installed Bosch ovens (h/t to Pierre for originally sending these instructions to the owners list):
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/Bosch_oven_temperature_calibration.gif|alt=bosch instructions]]
 
-
-
 ### Microwave
 
-Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave.  Update: this has only been confirmed to work in Building D where the mounting holes are a different height.
+In buildings B and A, replacing the microwave is a challenge.  Most modern Bosch microwaves are taller than the model installed by the developer and installing would require drilling mounting holes through the glass backsplash (which would break it).  
 
-In a recent thread on the owners list (March 2021), Gerard Noorthoek noted that HMV3053U does not work in building A because the height is taller than the original and would require drilling mounting holes through the glass backsplash.  Bruce Bales indicated that Building B has the same problem with HMV8052U and HMV5053U and HMV3053U.
+In Sept 2022, Mae Braña Reyes reported that the GE Cafe Convection Over-the-Range Microwave with Air Fry Model:CVM517P2RS1 (SKU:6497207) fits the existing mounting holes in Building B.  Soon after Pauline Seeto reported the same model will fit in Building C.
+
+In building D, where the mounting holes are a different height, Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave. 
 
 ### Washer & Dryer
 
