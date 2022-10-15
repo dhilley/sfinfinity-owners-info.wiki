@@ -17,11 +17,11 @@ You can then adjust the oven's controls using the following instructions for bui
 
 ### Microwave
 
-In buildings A, B and C, replacing the microwave is a challenge.  Bosch microwaves sold today are taller than the model installed by the developer and installing would require drilling mounting holes through the glass backsplash (with a high risk of destroying it).  
+In buildings A, B and C, replacing the microwave is a challenge.  Bosch microwaves sold today are taller than the model installed by the developer and installing would require drilling new mounting holes through the glass backsplash (with a high risk of destroying it).  
 
 In Sept 2022, Mae Braña Reyes reported that the GE Cafe Convection Over-the-Range Microwave with Air Fry Model:CVM517P2RS1 (SKU:6497207) fits the existing backsplash clearance in Building B.  Soon after Pauline Seeto reported the same model will fit in Building C.
 
-In building D, the mounting holes are a different height. Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave. 
+In building D, reportedly the mounting holes match the height of Bosch's new microwave models sold today. Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave. 
 
 ### Washer & Dryer
 
