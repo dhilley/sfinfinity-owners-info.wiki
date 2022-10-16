@@ -14,8 +14,16 @@ You can get a carpenter to convert them into real cabinets to open up storage sp
 
 Nick Firth from Firth Construction has done many of these conversions "in place." Other owners open up the cabinets when doing more extensive kitchen remodel work.
 
-Note that some kitchens have a lower ceiling that makes this impractical.
+Note that some kitchens have a lower ceiling that makes this impossible.
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/kitchen_low_ceiling.jpg|alt=low ceiling]]
+
+### Cabinets in unusable areas
+
+Many units have small hard-to-use corners near doors, areas of wasted space that can't fit typical storage furniture
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/2br_floor_plan_small_corners.jpg|alt=floor plan]]
+
+D21F created a wall-attached storage cabinet:
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D21F_corner_cabinet.jpg|alt=corner cabinet example 1]]
 
 ### Wall niche for "dead space"
 
