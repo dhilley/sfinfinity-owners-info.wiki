@@ -17,13 +17,17 @@ Nick Firth from Firth Construction has done many of these conversions "in place.
 Note that some kitchens have a lower ceiling that makes this impossible.
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/kitchen_low_ceiling.jpg|alt=low ceiling]]
 
-### Cabinets in unusable areas
+### Cabinets and closets in "unusable" corner areas
 
 Many units have small hard-to-use corners near doors, areas of wasted space that can't fit typical storage furniture
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/2br_floor_plan_small_corners.jpg|alt=floor plan]]
 
 D21F created a wall-attached storage cabinet:
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D21F_corner_cabinet.jpg|alt=corner cabinet example 1]]
+
+B28E created a closet / built-in in a hard-to-use corner near a door in the lower level "study" / small bedroom.  They continued the paneling veneer along the adjacent wall.
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B28E_downstairs_closet_builtin.jpg|alt=closet in corner near door]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/split_level_downstairs_den_builtin.jpg|alt=floor plan example]]
 
 ### Wall niche for "dead space"
 
