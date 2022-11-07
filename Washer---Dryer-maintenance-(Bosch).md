@@ -59,9 +59,9 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 8. Now you can remove the motor completely and replace the brushes. As you remove the old brushes, be sure to observe and remember the angle of the brush as it comes out.  You'll want to put the new brush in with the same angle.
 9. In case you missed it, these links show most of what you need to here on video.\
 9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)\
-Washing machine motor test and repair, bearing, brushes, a motor protector and thermal cut–out Bosch - [YouTube Link](https://www.youtube.com/watch?v=YmXQsJTcQyQ)
-10. Put everything back together!
-10.1. Note that to make up for the ziptie I had to clip in step 7, I wrapped that section of the wire harness with self amalgamating tape and then ziptied that section to the mounting hole where the harness was previously secured.
+9.2. Washing machine motor test and repair, bearing, brushes, a motor protector and thermal cut–out Bosch - [YouTube Link](https://www.youtube.com/watch?v=YmXQsJTcQyQ)
+10. Put everything back together!\
+10.1. Note that to make up for the ziptie I had to clip in step 7, I wrapped that section of the wire harness with self amalgamating tape and then ziptied that section to the mounting hole where the harness was previously secured.\
 10.2. The advice for reconnecting washer hoses is to hand tighten, then give an extra 1/4 turn with a wrench.
 
 ### Testing
