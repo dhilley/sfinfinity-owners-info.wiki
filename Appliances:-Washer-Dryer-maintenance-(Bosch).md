@@ -42,7 +42,7 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 8.3. Headlamp\
 8.4. Self amalgamating tape - [Amazon Link](https://www.amazon.com/XFasten-Silicone-Fusing-1-Inch-36-Foot/dp/B01N7KC62D/ref=sr_1_3?crid=JHLLGTD1K90&keywords=self+amalgamating+tape&qid=1667805083&sprefix=self+amalg%2Caps%2C110&sr=8-3)\
 8.5. New steel braided hoses (if you're overdue for a hose change) - [Amazon Link](https://www.amazon.com/gp/product/B077XXYWPQ/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)\
-8.6. Snips / Wire cutters
+8.6. Snips / Wire cutters\
 8.7. Zipties
 9. Watch the following YouTube videos for context. They will help you understand the steps in the next section.\
 9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)\
