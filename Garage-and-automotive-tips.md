@@ -20,7 +20,7 @@ Once a month (or really however often you need to do it), do the following with 
 3. Turn the inverter on (with a charged Ryobi battery inserted to power it, obviously)
 4. Plug the charger into the inverter.
 5. Set the charging mode to the car symbol.
-6. Wait! A single fully charged Ryobi 18V 4Ah battery, used with the inverter, should get you about 70 minutes of charge time.  You can use higher capacity 18V batteries or the 40V line of batteries and inverters for even more continuous charge time. Note that the CTek charger draws an extremely minimal amount of power from the car battery if it doesn't have power itself, so it's OK to just let the charger do its thing and run out of juice unattended.
+6. Wait for charging to finish! A single fully charged Ryobi 18V 4Ah battery, used with the inverter, should get you about 70 minutes of charge time.  You can use higher capacity 18V batteries or the 40V line of batteries and inverters for even more continuous charge time. Note that the CTek charger draws an extremely minimal amount of power from the car battery if it doesn't have power itself, so it's OK to just let the charger do its thing and run out of juice unattended.
 7. Remove the clamps from the car battery in reverse order (aka remove black first, then red).
 8. Close the hood. You're all done.
 
