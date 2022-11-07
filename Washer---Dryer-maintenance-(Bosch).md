@@ -36,15 +36,15 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 5. Unscrew the hot and cold water hoses from the rear of the washer/dryer. Be sure to have a bucket handy to drain the hoses into immediately after you unscrew them.
 6. Now would be a good time to change out your water lines with new steel braided hoses if it's been over five years!
 7. Purchase one pair of carbon brushes from Amazon (about 11 dollars) - [Link](https://www.amazon.com/gp/product/B087LZNT8L/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
-8. Have the following items handy.
-8.1. Screwdriver set and torx bit set
-8.2. 10mm socket and wrench
-8.3. Headlamp
-8.4. Self amalgamating tape [Amazon Link](https://www.amazon.com/XFasten-Silicone-Fusing-1-Inch-36-Foot/dp/B01N7KC62D/ref=sr_1_3?crid=JHLLGTD1K90&keywords=self+amalgamating+tape&qid=1667805083&sprefix=self+amalg%2Caps%2C110&sr=8-3)
-8.5. New steel braided hoses (if you're overdue for a hose change) [Amazon Link](https://www.amazon.com/gp/product/B077XXYWPQ/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+8. Have the following items handy.\
+8.1. Screwdriver set and torx bit set\
+8.2. 10mm socket and wrench\
+8.3. Headlamp\
+8.4. Self amalgamating tape - [Amazon Link](https://www.amazon.com/XFasten-Silicone-Fusing-1-Inch-36-Foot/dp/B01N7KC62D/ref=sr_1_3?crid=JHLLGTD1K90&keywords=self+amalgamating+tape&qid=1667805083&sprefix=self+amalg%2Caps%2C110&sr=8-3)\
+8.5. New steel braided hoses (if you're overdue for a hose change) - [Amazon Link](https://www.amazon.com/gp/product/B077XXYWPQ/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)\
 8.6. Snips / Wire cutters
-9. Watch the following YouTube videos for context. They will help you understand the steps in the next section.
-9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)
+9. Watch the following YouTube videos for context. They will help you understand the steps in the next section.\
+9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)\
 9.2. Washing machine motor test and repair, bearing, brushes, a motor protector and thermal cut–out Bosch - [YouTube Link](https://www.youtube.com/watch?v=YmXQsJTcQyQ)
 
 ### Steps
@@ -57,7 +57,8 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 6. Slide the motor towards you to remove it from the drum. It can be hard to get it to budge even with the screws removed. What worked for me was to use a flat head screw driver by prying the head into the gap where the right screw was inserted (between the motor and drum).  Then I levered the screwdriver off the right hand shock to break it loose.
 7. Remove the wire harness plug and the spade style ground connector on the left side of the motor. It's difficult to get the plug out, but it can be done with some pulling and prying. The wire harness is also secured to the motor with a zip tie that is attached to a push pin going into a hole mount on the motor.  I found this impossible to remove with the angles I had, and I ended up just clipping the damn push pin off to get it out.
 8. Now you can remove the motor completely and replace the brushes. As you remove the old brushes, be sure to observe and remember the angle of the brush as it comes out.  You'll want to put the new brush in with the same angle.
-9. In case you missed it, these links show most of what you need to here on video. YouTube Link: [How to Replace Washing Machine Carbon Brushes on a Bosch Washer](https://www.youtube.com/watch?v=N_r8d93xPYw)
+9. In case you missed it, these links show most of what you need to here on video.\
+9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)\
 Washing machine motor test and repair, bearing, brushes, a motor protector and thermal cut–out Bosch - [YouTube Link](https://www.youtube.com/watch?v=YmXQsJTcQyQ)
 10. Put everything back together!
 10.1. Note that to make up for the ziptie I had to clip in step 7, I wrapped that section of the wire harness with self amalgamating tape and then ziptied that section to the mounting hole where the harness was previously secured.
