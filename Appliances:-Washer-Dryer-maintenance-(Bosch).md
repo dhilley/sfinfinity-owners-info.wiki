@@ -3,7 +3,7 @@ Washer
 
 ## Replacing carbon brushes
 
-My washer [Bosch WAS20160UC](https://www.bosch-home.com/us/productslist/WAS20160UC) failed recently with what turned out to be worn carbon brushes. The symptoms were:
+My washer ([Bosch WAS20160UC](https://www.bosch-home.com/us/productslist/WAS20160UC)) failed recently with what turned out to be worn carbon brushes. The symptoms were:
 
 1. A light sparking / clicking sound while the drum was turning
 2. Failure of the drum to start spinning with a heavy load. The motor could be heard humming.
