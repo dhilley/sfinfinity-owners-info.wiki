@@ -1,5 +1,7 @@
 
-Washer
+# Washer
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/Bosch_WAS20160UC_front.jpeg" width="512">
 
 ## Replacing carbon brushes
 
@@ -11,7 +13,13 @@ My washer ([Bosch WAS20160UC](https://www.bosch-home.com/us/productslist/WAS2016
 
 It only took about 4 loads of laundry to progress from my noticing the clicking sound to getting a drenched load of laundry that wasn't spun properly and the drum having trouble with spinning up.
 
-From the research I did, the root cause of the issue was likely to be worn carbon brushes.  There are two of these in the motor and they conduct electricity into the motor as it spins.  Due to the brushes conducting into a spinning motor, they are designed to wear over time and will eventually fail.
+From the research I did, the root cause of the issue was likely to be worn carbon brushes.  There are two of these in the motor and they conduct electricity into the motor as it spins.  Due to the brushes conducting into a spinning motor, they are designed to wear over time and will eventually fail. In reality, although the observed failure appeared to happen fairly quickly, the problem was probably impending for a few months due to the amount of wear observed on the brushes after removing them (specifically, one was worn down to the point where metal was poking through, which is not great).
+
+Here's what worn/old and new brushes look like.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/carbon_brushes_worn.jpeg" width="256">
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/carbon_brushes_new.jpg" width="256">
 
 The diagnosis I reached was based on the following evidence:
 
