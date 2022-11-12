@@ -86,7 +86,7 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 10. Put everything back together!\
 10.1. Note that to make up for the ziptie I had to clip in step 7, I wrapped that section of the wire harness with self amalgamating tape and then ziptied that section to the mounting hole where the harness was previously secured.\
 10.2. Getting the drive belt back on the motor and drum can be a bit tricky.  What I did was fit the right hand side (short side) of the belt and then spin the drum counter counter-clockwise while applying some tension by hand to keep the belt on the drum. This will eventually work., althought it may take a few revolutions to get the belt back on completely straight.\
-10.2. The advice for reconnecting washer hoses is to hand tighten, then give an extra 1/4 turn with a wrench.
+10.3. The advice for reconnecting washer hoses is to hand tighten, then give an extra 1/4 turn with a wrench.
 
 ### Testing
 
