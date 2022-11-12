@@ -61,8 +61,8 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 1. Remove the front fascia between the washer and dryer. It's just a plastic piece that clips in. You should be able to pry it out a bit from both the left and right sides and work it out. It helps to lift the dryer up just slightly on the side you are prying the fascia out on.  Note that this is one of the pieces that is likely to have some bits falling off.
 2. Pry the two plastic locking pieces out from the left and right. You can use a small flathead screwdriver to disengage the clip inside each piece that locks it into the stacking kit.
 
-<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/stacking_kit_left_clip.jpeg" width="512">
-<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/stacking_kit_right_clip.jpeg" width="512">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/stacking_kit_left_clip.jpeg" width="384">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/stacking_kit_right_clip.jpeg" width="384">
 
 
 3. Unstack the dryer now. This is a two person job.  Slide the dryer forward about 2-3 inches so that the feet of the dryer are no longer held in place by the stacking kit.  Then lift the dryer about 3 inches and carry it out the rest of the way. Set it somewhere that is out of the way.
@@ -74,6 +74,12 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_push_pin_ziptie.jpeg" width="512">
 
 8. Now you can remove the motor completely and replace the brushes. As you remove the old brushes, be sure to observe and remember the angle of the brush as it comes out. You'll want to put the new brush in with the same angle.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_1_side.jpeg" width="512">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_1_worn.jpeg" width="512">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_2_side.jpeg" width="512">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_2_worn.jpeg" width="512">
+
 9. In case you missed it, these links show most of what you need to here on video.\
 9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)\
 9.2. Washing machine motor test and repair, bearing, brushes, a motor protector and thermal cut–out Bosch - [YouTube Link](https://www.youtube.com/watch?v=YmXQsJTcQyQ)
