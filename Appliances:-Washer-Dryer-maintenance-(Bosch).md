@@ -11,9 +11,9 @@ My washer ([Bosch WAS20160UC](https://www.bosch-home.com/us/productslist/WAS2016
 2. Failure of the drum to start spinning with a heavy load. The motor could be heard humming.
 3. Slow spinning of the drum with a light load. The cycle would end and the clothes would still be soaked with water.
 
-It only took about 4 loads of laundry to progress from my noticing the clicking sound to getting a drenched load of laundry that wasn't spun properly and the drum having trouble with spinning up.
+It only took about 4 loads of laundry to progress from my noticing the clicking sound to getting a drenched load of laundry that wasn't spun properly and the drum having trouble with spinning up.  In reality, although the observed failure appeared to happen fairly quickly, the problem was probably impending for several months due to the amount of wear observed on the brushes after removing them. Specifically, one was worn down to the point where metal was poking through, which is not great.
 
-From the research I did, the root cause of the issue was likely to be worn carbon brushes.  There are two of these in the motor and they conduct electricity into the motor as it spins.  Due to the brushes conducting into a spinning motor, they are designed to wear over time and will eventually fail. In reality, although the observed failure appeared to happen fairly quickly, the problem was probably impending for a few months due to the amount of wear observed on the brushes after removing them (specifically, one was worn down to the point where metal was poking through, which is not great).
+From the research I did, the root cause of the issue was likely to be worn carbon brushes.  There are two of these in the motor and they conduct electricity into the motor as it spins.  Due to the brushes conducting into a spinning motor, they are designed to wear over time and will eventually fail.
 
 Here's what worn/old and new brushes look like.
 
@@ -85,7 +85,7 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 9.2. Washing machine motor test and repair, bearing, brushes, a motor protector and thermal cut–out Bosch - [YouTube Link](https://www.youtube.com/watch?v=YmXQsJTcQyQ)
 10. Put everything back together!\
 10.1. Note that to make up for the ziptie I had to clip in step 7, I wrapped that section of the wire harness with self amalgamating tape and then ziptied that section to the mounting hole where the harness was previously secured.\
-10.2. Getting the drive belt back on the motor and drum can be a bit tricky.  What I did was fit the right hand side (short side) of the belt and then spin the drum counter counter-clockwise while applying some tension by hand to keep the belt on the drum. This will eventually work., althought it may take a few revolutions to get the belt back on completely straight.
+10.2. Getting the drive belt back on the motor and drum can be a bit tricky.  What I did was fit the right hand side (short side) of the belt and then spin the drum counter counter-clockwise while applying some tension by hand to keep the belt on the drum. This will eventually work., althought it may take a few revolutions to get the belt back on completely straight.\
 10.2. The advice for reconnecting washer hoses is to hand tighten, then give an extra 1/4 turn with a wrench.
 
 ### Testing
