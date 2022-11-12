@@ -75,10 +75,10 @@ So if you're having similar symptoms and want to attempt this fix, read on!
 
 8. Now you can remove the motor completely and replace the brushes. As you remove the old brushes, be sure to observe and remember the angle of the brush as it comes out. You'll want to put the new brush in with the same angle.
 
-<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_1_side.jpeg" width="512">
-<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_1_worn.jpeg" width="512">
-<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_2_side.jpeg" width="512">
-<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_2_worn.jpeg" width="512">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_1_side.jpeg" width="384">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_1_worn.jpeg" width="384">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_2_side.jpeg" width="384">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/motor_brush_2_worn.jpeg" width="384">
 
 9. In case you missed it, these links show most of what you need to here on video.\
 9.1. How to Replace Washing Machine Carbon Brushes on a Bosch Washer - [YouTube Link](https://www.youtube.com/watch?v=N_r8d93xPYw)\
