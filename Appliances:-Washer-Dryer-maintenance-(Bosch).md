@@ -3,6 +3,12 @@
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/appliances_washer_dryer/bosch_carbon_brush_replacement/Bosch_WAS20160UC_front.jpeg" width="512">
 
+## General tips
+
+1. It's recommended to use Affresh Washing Machine Cleaning Tablets ([Amazon Link](https://www.amazon.com/Affresh-Washer-Machine-Cleaner-6-Tablets/dp/B00C91Q86I)) once a month using the Sanitary cycle.
+2. Leave the washing machine door open after usage to allow the moisture inside the machine to evaporate off. Keeping the door closed accelerates the accumulation of grime and biofilm in the door seal.
+3. Wipe the door seal down occasionally to reduce the buildup of grime. Windex Multipurpose cleaner or a very light bleach based cleaning solution like Scrubbing Bubbles should work.
+
 ## Replacing carbon brushes
 
 My washer ([Bosch WAS20160UC](https://www.bosch-home.com/us/productslist/WAS20160UC)) failed recently with what turned out to be worn carbon brushes. The symptoms were:
