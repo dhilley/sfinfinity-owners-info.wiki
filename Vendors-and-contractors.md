@@ -19,6 +19,12 @@ The HOA has a list of suggestions for most categories here (except general contr
   * (415) 504-5953
   * dc.plumbing@yahoo.com
   * cristmandan@yahoo.com
+* Aaron and Phillip both had some faucets replaced by [S&G Plumbing](https://www.yelp.com/biz/s-and-g-plumbing-san-carlos):
+  * main number: (415) 359-4350
+  * plumber Nestor: (415) 299-4277
+* [San Francisco Plumbing Company](https://www.yelp.com/biz/san-francisco-plumbing-company-brisbane) has been on the HOA's Preferred Vendor List for years:
+  * ‭(415) 664-2345‬
+* O'Grady Plumbing caused problems and was removed from the Preferred Vendor List.
 
 ### Who are some recommended painters?
 
