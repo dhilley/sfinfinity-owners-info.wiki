@@ -10,8 +10,8 @@ The HOA has a list of suggestions for most categories here (except general contr
 ### Who are some recommended electricians?
 
 * Richard K has had good experiences with Pauric Electric.
-* Pierre L had a good experience with BV Electric.
-* David H and Celeste C have had good experiences with DiLuzio Inc.
+* Pierre had a good experience with BV Electric.
+* David H, Celeste C, and Pierre have had good experiences with Diluzio Inc.
 
 ### Who are some recommended plumbers?
 
