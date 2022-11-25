@@ -15,7 +15,7 @@ The HOA has a list of suggestions for most categories here (except general contr
 
 ### Who are some recommended plumbers?
 
-* Several owners have recommended Dan Cristman (dc.plumbing@yahoo.com):
+* Several owners have recommended Dan Cristman:
   * (415) 504-5953
   * dc.plumbing@yahoo.com
   * cristmandan@yahoo.com
