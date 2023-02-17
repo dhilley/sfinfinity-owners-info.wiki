@@ -32,15 +32,17 @@ Ironically, although I have an electric car charger installed at my parking spot
 
 # Evercharge and Tesla charging
 
-The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  These are capable of charging at up to 240V/30A, which is, as of this writing, good for about 22 miles of range per hour on a Tesla Model Y.  Keep in mind that Evercharge centrally manages the total charging capacity across all vehicles. Therefor, there isn't any guarantee you'll always be able to charge at full speed. Overall, this is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine with this charging speed.
+The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  These are capable of charging at up to 240V/30A, which is, as of this writing, good for about 22 miles of range per hour on a Tesla Model Y.  Keep in mind that Evercharge centrally manages the total charging capacity across all vehicles. Therefor, there isn't any guarantee you'll always be able to charge at full speed.
+
+For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine with this charging speed.
 
 The J1772 standard used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. But a J1772 plug is somewhat less than seamless to use with Tesla vehicles, which have their own proprietary Tesla connector. The J1772 plug requires you to attach an adapter to it to charge a Tesla. But, with this adapter attached, it won't dock to the charger. And, as you can imagine, constantly removing and reattaching the adapter gets old fast.
 
-The solution to this is creating a makeshift adapter to use along with a wall mounted holster designed for use with the Tesla J1772 adapter. It turns out that the J1772 nozzle holster on the EverCharge station is simply a plastic piece mounted to the charger with 4 M4 screws with a hex drive on top.  So it's completely safe to remove and no electricity is involved.
+The solution to this is creating a makeshift adapter plate to use along with a wall mounted holster designed to hold the J1772 to Tesla adapter. It turns out that the J1772 nozzle holster on the EverCharge station is simply a plastic piece externally mounted to the charger with 4 M4 screws with a hex drive on top.  So it's completely safe to remove and no electricity is involved.
 
-The adapter we make will mount to the charger just like the original J1772 nozzle holster. But then we'll put some holes in the adapter so that we can mount a Tesla compatible holster to that. That should solve our docking problem.
+The adapter plate we make will mount to the charger with 4 M4 screws exactly like the original J1772 nozzle holster. But then we'll put some holes in the adapter so that we can mount a Tesla compatible holster to that. That should solve our docking problem.
 
-All I had to do was:
+Steps are as follows:
 
 1. Remove the J1772 nozzle holster plate from the EverCharge dock by unscrewing 4 M4 screws.
 2. Trace the plate on a piece of wood, including screw holes. I used 1/2" thick wood.  Cut the template out with about 2mm extra on each side. Then drill the screw holes out with a 3/16" drill bit. 
