@@ -44,6 +44,20 @@ Keep in mind that the entire point of Evercharge is that the system centrally ma
 
 For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
 
+## Charging cost
+
+The current rate from Evercharge as of Jan 2023 is 24 cents per kWh.
+
+Rough math comparing cost with a gas powered car.
+
+Average compact suv MPG - 30 mpg
+Dollars per gallon = 4.5
+Cents per mile = 15
+
+Tesla Model Y - 3.5 miles per kWh
+Dollars per kWh = 0.24
+Cents per mile = 6.9
+
 ## Charging connector
 The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the charging near the charging port in order to open it.
 
