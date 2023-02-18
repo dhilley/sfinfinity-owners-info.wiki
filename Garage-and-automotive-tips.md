@@ -49,7 +49,7 @@ A J1772 connector is somewhat less than seamless to use with Tesla vehicles, whi
 
 However, with this adapter attached, it obviously won't dock to the charger. And, as you can imagine, constantly removing and reattaching the adapter gets old fast. You could let the connector just hang off the hook, but this looks sloppier and potentially allows grime to build up on the connector.
 
-The solution to this is creating a makeshift adapter plate to use along with a wall mounted holster designed to hold the J1772 to Tesla adapter. We'll mount the plate to the charger, and the new Tesla compatible holster to the plate. Problem solved!
+The solution to this is creating a makeshift adapter plate to use along with a wall mounted holster designed to hold the J1772 to Tesla adapter. I chose to use a piece of wood ... although a 3d printed version of this would be very cool! Anyway, we'll mount the plate to the charger, and the new Tesla compatible holster to the plate. Problem solved!
 
 It turns out that the J1772 holster on the EverCharge station is simply a plastic piece externally mounted to the charger with 4 M4 screws with a Torx drive on top.  So it's completely safe to remove and no electricity is involved.
 
