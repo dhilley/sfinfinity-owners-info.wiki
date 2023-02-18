@@ -38,7 +38,7 @@ The first generation EverCharge charging stations appear to be white label or cu
 ## Charging speed
 The charger itself capable of charging at up to 240V/30A and it's connected to a 40A breaker.
 
-Tesla has a useful charging speed chart on their [Wall Connector page](https://www.tesla.com/support/home-charging-installation/wall-connector). For a Model Y, full speed should be 28 miles of range per hour.  Evercharge quoted me some numbers referencing a 24 amp charging rate, which is 22 miles of range per hour.
+Tesla has a useful charging speed chart on their [Wall Connector page](https://www.tesla.com/support/home-charging-installation/wall-connector). For a Model Y, a 240V/30A charger should be able to give you 28 miles of range per hour.  Evercharge quoted me some numbers referencing a 24 amp charging rate, which is 22 miles of range per hour.
 
 Keep in mind that the entire point of Evercharge is that the system centrally manages the total charging capacity across all vehicles. It's likely that you'll hit max charging speed, but there isn't any guarantee of it.
 
@@ -52,7 +52,7 @@ Rough math comparing cost with a gas powered car.
 
 Average compact suv MPG = 30 mpg, Dollars per gallon = 4.5, Cents per mile = 15
 
-Tesla Model Y - 3.5 miles per kWh, Dollars per kWh = 0.24, Cents per mile = 6.9
+Tesla Model Y = 3.5 miles per kWh, Dollars per kWh = 0.24, Cents per mile = 6.9
 
 ## Charging connector
 The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the charging near the charging port in order to open it).
