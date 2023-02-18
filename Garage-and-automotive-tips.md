@@ -56,10 +56,22 @@ It turns out that the J1772 holster on the EverCharge station is simply a plasti
 Steps are as follows:
 
 1. Remove the J1772 nozzle holster plate from the EverCharge dock by unscrewing 4 M4 screws.
-2. Trace the plate on a piece of wood, including screw holes. I used 1/2" thick wood.  Cut the template out with about 2mm extra on each side. Then drill the screw holes out with a 3/16" drill bit. 
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/tesla_adapter_plate/evercharge_oem_j1772_holster_front.jpeg" width="512">
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/tesla_adapter_plate/evercharge_oem_j1772_holster_back.jpeg" width="512">
+
+2. Trace the plate on a piece of wood, including screw holes. I used 1/2" thick wood.  Cut the template out with about 2mm extra on each side. Then drill the screw holes out with a 3/16" drill bit.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/tesla_adapter_plate/J1772_wood_adapter_plate.jpeg" width="512">
+
 3. Purchase the [Grizzl-E Heavy Duty Easy EV Plug (J1772)](https://www.amazon.com/Grizzl-Heavy-Duty-Easy-J1772/dp/B09BSJ42SF/ref=sr_1_2?crid=2MGCXARJN9989&keywords=grizzl-e+dock&qid=1676624546&sprefix=grizzl-e+dock%2Caps%2C133&sr=8-2)
 4. Mark two points on the wooden template for mounting the Grizzl-E holster with some wood screws.  I believe I ended up with two mounting points about 3/4" from the top and 1" apart centered horizontally.  But you should double check this yourself. Note that I deliberately did not vertically center the mounting holes on the adapter plate because the rear of the Grizzl-E holster didn't quite fit into the recessed area of the Evercharge charger in that position.
 5. Drill pilot holes for the wood screws.
 6. Mount the wood adapter to the EverCharge charger. I purchased a [M4 screw kit](https://www.amazon.com/gp/product/B0B6HZ7CCF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) and used the 20mm screws with the included lock washers and washers to do this.
 6. Use two flat head #8 1-1/2" wood screws to mount the Grizzl-E holster to the wood adapter plate. For your information, the Grizzl-E holster has about 1" of depth internally for the screws, and since the wood adapter itself is about 1/2" thick, you want to use 1 1/2" length screws.  Note that there is a significant recess behind the mounting area where our wood screw pilot holes should be, so even if our screws poke thru the wood a little bit, we're totally fine.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/tesla_adapter_plate/evercharge_mounting_area.jpeg" width="512">
+
 7. You should be all done!  Try docking your J1772 cable with Tesla adapter to the mounted Grizzl-E holster.  It should have a decent amount of wiggle side to side by design (I don't love this but it seems to be a purely aesthetic problem). Gravity and the hook in the holster should keep the charging nozzle in place quite securely until you lift it out.
+
+<img src="https://raw.githubusercontent.com/dhilley/sfinfinity-owners-info/main/images/evercharge/tesla_adapter_plate/evercharge_with_grizzle_installed.jpeg" width="512">
