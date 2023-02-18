@@ -32,23 +32,34 @@ Ironically, although I have an electric car charger installed at my parking spot
 
 # Evercharge and Tesla charging
 
-The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  These are capable of charging at up to 240V/30A, which is, as of this writing, good for about 22 miles of range per hour on a Tesla Model Y.  Keep in mind that Evercharge centrally manages the total charging capacity across all vehicles. Therefor, there isn't any guarantee you'll always be able to charge at full speed.
+## Charging hardware
+The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
 
-For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine with this charging speed.
+## Charging speed
+These are capable of charging at up to 240V/30A, which is, as of this writing, good for about 22 miles of range per hour on a Tesla Model Y.  Keep in mind that Evercharge centrally manages the total charging capacity across all vehicles. It's likely that you'll hit max charging speed, but there isn't any guarantee of it.
 
-The J1772 standard used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. But a J1772 plug is somewhat less than seamless to use with Tesla vehicles, which have their own proprietary Tesla connector. The J1772 plug requires you to attach an adapter to it to charge a Tesla. But, with this adapter attached, it won't dock to the charger. And, as you can imagine, constantly removing and reattaching the adapter gets old fast.
+For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
 
-The solution to this is creating a makeshift adapter plate to use along with a wall mounted holster designed to hold the J1772 to Tesla adapter. It turns out that the J1772 nozzle holster on the EverCharge station is simply a plastic piece externally mounted to the charger with 4 M4 screws with a hex drive on top.  So it's completely safe to remove and no electricity is involved.
+## Charging connector
+The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the charging near the charging port in order to open it.
 
-The adapter plate we make will mount to the charger with 4 M4 screws exactly like the original J1772 nozzle holster. But then we'll put some holes in the adapter so that we can mount a Tesla compatible holster to that. That should solve our docking problem.
+## Using the J1772 charging connector with a Tesla
+
+A J1772 connector is somewhat less than seamless to use with Tesla vehicles, which have their own proprietary Tesla charging port. A J1772 connector will require that you attach the [SAE J1772 Charging Adapter](https://shop.tesla.com/product/sae-j1772-charging-adapter) from Tesla to it ... then you'll be able to charge your Tesla.
+
+However, with this adapter attached, it obviously won't dock to the charger. And, as you can imagine, constantly removing and reattaching the adapter gets old fast. You could let the connector just hang off the hook, but this looks sloppier and potentially allows grime to build up on the connector.
+
+The solution to this is creating a makeshift adapter plate to use along with a wall mounted holster designed to hold the J1772 to Tesla adapter. We'll mount the plate to the charger, and the new Tesla compatible holster to the plate. Problem solved!
+
+It turns out that the J1772 holster on the EverCharge station is simply a plastic piece externally mounted to the charger with 4 M4 screws with a Torx drive on top.  So it's completely safe to remove and no electricity is involved.
 
 Steps are as follows:
 
 1. Remove the J1772 nozzle holster plate from the EverCharge dock by unscrewing 4 M4 screws.
 2. Trace the plate on a piece of wood, including screw holes. I used 1/2" thick wood.  Cut the template out with about 2mm extra on each side. Then drill the screw holes out with a 3/16" drill bit. 
 3. Purchase the [Grizzl-E Heavy Duty Easy EV Plug (J1772)](https://www.amazon.com/Grizzl-Heavy-Duty-Easy-J1772/dp/B09BSJ42SF/ref=sr_1_2?crid=2MGCXARJN9989&keywords=grizzl-e+dock&qid=1676624546&sprefix=grizzl-e+dock%2Caps%2C133&sr=8-2)
-4. Mark two points on the wooden template for mounting the Grizzl-E holster with some wood screws.  I believe I ended up with two mounting points about 3/4" from the top and 1" apart centered horizontally.  But you should double check this yourself.
+4. Mark two points on the wooden template for mounting the Grizzl-E holster with some wood screws.  I believe I ended up with two mounting points about 3/4" from the top and 1" apart centered horizontally.  But you should double check this yourself. Note that I deliberately did not vertically center the mounting holes on the adapter plate because the rear of the Grizzl-E holster didn't quite fit into the recessed area of the Evercharge charger in that position.
 5. Drill pilot holes for the wood screws.
 6. Mount the wood adapter to the EverCharge charger. I purchased a [M4 screw kit](https://www.amazon.com/gp/product/B0B6HZ7CCF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) and used the 20mm screws with the included lock washers and washers to do this.
-6. Use two flat head #8 1-1/2" wood screws to mount the Grizzl-E holster to the wood adapter plate. For your information, the Grizzl-E holster has about 1" of depth internally for the screws, and since the wood adapter itself is about 1/2" thick, you want to use 1 1/2" length screws.  Note that there is a significant recess behind the mounting area where our screw mounting points are, so even if our screws poke thru the wood a little bit, we're totally fine.
+6. Use two flat head #8 1-1/2" wood screws to mount the Grizzl-E holster to the wood adapter plate. For your information, the Grizzl-E holster has about 1" of depth internally for the screws, and since the wood adapter itself is about 1/2" thick, you want to use 1 1/2" length screws.  Note that there is a significant recess behind the mounting area where our wood screw pilot holes should be, so even if our screws poke thru the wood a little bit, we're totally fine.
 7. You should be all done!  Try docking your J1772 cable with Tesla adapter to the mounted Grizzl-E holster.  It should have a decent amount of wiggle side to side by design (I don't love this but it seems to be a purely aesthetic problem). Gravity and the hook in the holster should keep the charging nozzle in place quite securely until you lift it out.
