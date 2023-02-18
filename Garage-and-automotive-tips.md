@@ -40,7 +40,7 @@ The charger itself capable of charging at up to 240V/30A and it's connected to a
 
 Tesla has a useful charging speed chart on their [Wall Connector page](https://www.tesla.com/support/home-charging-installation/wall-connector). For a Model Y, a 240V/30A charger should be able to give you 28 miles of range per hour.  Evercharge quoted me some numbers referencing a 24 amp charging rate, which is 22 miles of range per hour.
 
-Keep in mind that the entire point of Evercharge is that the system centrally manages the total charging capacity across all vehicles. It's likely that you'll hit max charging speed, but there isn't any guarantee of it.
+Keep in mind that the entire point of Evercharge is to centrally manage the total charging capacity across all vehicles. If too many EV's try to charge at the same time, it will limit the power going to each EV to avoid exceeding the total available power. Therefore, at any particular time, it's likely that you'll hit max charging speed, but there isn't any guarantee of it.
 
 For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
 
