@@ -61,7 +61,7 @@ The J1772 standard connector used by Evercharge is the universal charging standa
 
 A J1772 connector is somewhat less than seamless to use with Tesla vehicles, which have their own proprietary Tesla charging port. A J1772 connector will require that you attach the [SAE J1772 Charging Adapter](https://shop.tesla.com/product/sae-j1772-charging-adapter) from Tesla to it ... then you'll be able to charge your Tesla.
 
-However, with this adapter attached, it obviously won't dock to the charger. And, as you can imagine, constantly removing and reattaching the adapter gets old fast. You could let the connector just hang off the hook, but this looks sloppier and potentially allows grime to build up on the connector.
+However, with this adapter attached, it obviously won't dock to the charger. And, as you can imagine, constantly removing and reattaching the adapter gets old fast. You could let the connector + adapter just hang off the cable management hook, but this looks sloppy and potentially allows grime to build up on the connector.
 
 The solution to this is creating a makeshift adapter plate to use along with a wall mounted holster designed to hold the J1772 to Tesla adapter. I chose to use a piece of wood ... although a 3d printed version of this would be very cool! Anyway, we'll mount the plate to the charger, and the new Tesla compatible holster to the plate. Problem solved!
 
