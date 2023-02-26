@@ -35,11 +35,41 @@ Ironically, although I have an electric car charger installed at my parking spot
 ## Charging hardware
 The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
 
-## Charging speed
-The charger itself capable of charging at up to 240V/30A and it's connected to a 40A breaker.
+## Theoretical charging speed
+The charger itself is capable of charging at 240V/30A. It's connected to a 40A breaker.
 
-Tesla has a useful charging speed chart on their [Wall Connector page](https://www.tesla.com/support/home-charging-installation/wall-connector). For a Model Y, a 240V/30A charger should be able to give you 28 miles of range per hour.  Evercharge quoted me some numbers referencing a 24 amp charging rate, which is 22 miles of range per hour.
+Evercharge has referenced a 24A charging rate in some communications to me.
 
+Tesla has a useful charging speed chart on their [Wall Connector page](https://www.tesla.com/support/home-charging-installation/wall-connector). 
+
+Putting together all of that, we can work out some theoretical charging rates in miles of range per hour for the Tesla Model Y as follows.
+
+| Voltage | Amps | Miles of range per hour |
+| ------- | ---- | ----------------------- |
+| 240 | 30 | 28 |
+| 240 | 24 | 22.5 |
+
+## Empirical charging speed
+Of course, theory doesn't always match reality, so here's what I'm actually seeing with Evercharge. The following data comes from observed behavior while charging my 2023 Model Y.
+
+First, it appears the charging voltage seen by my car is only 200V, not 240V.  This cuts our maximum charging speed as follows.
+
+| Voltage | Amps | Miles of range per hour |
+| ------- | ---- | ----------------------- |
+| 200 | 30 | 23.5 |
+| 200 | 24 | 18.75 |
+
+Second, supplied amps also varies. This is what Evercharge's system load manages.  I've seen it vary from 22-29A.
+
+The maximum and also typical amperage negotiated by my car is 29A.
+Starting around 5PM, I see the negotiated amps drop from the typical 29A to around 23A.
+
+| Voltage | Amps | Miles of range per hour |
+| ------- | ---- | ----------------------- |
+| 200 | 29 | 22.7 |
+| 200 | 22 | 17.2 |
+
+## Putting Evercharge charging speed in context
 Keep in mind that the entire point of Evercharge is to centrally manage the total charging capacity across all vehicles. If too many EV's try to charge at the same time, it will limit the power going to each EV to avoid exceeding the total available power. Therefore, at any particular time, it's likely that you'll hit max charging speed, but there isn't any guarantee of it.
 
 For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
