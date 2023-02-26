@@ -64,15 +64,17 @@ First, it appears the charging voltage seen by my car is only 200V, not 240V.  T
 | 200 | 30 | 23.5 |
 | 200 | 24 | 18.75 |
 
-Second, supplied amps also varies. This is what Evercharge's system load manages.  I've seen it vary from 22-29A.
+Second, supplied amps also varies. This is what Evercharge's system load manages.  I've seen it vary from 15-29A.
 
 The maximum and also typical amperage negotiated by my car is 29A.
 Starting around 5PM, I see the negotiated amps drop from the typical 29A to around 23A.
+I've seen the negotiated amps drop as low as 15A for brief periods.
 
 | Voltage | Amps | Miles of range per hour |
 | ------- | ---- | ----------------------- |
 | 200 | 29 | 22.7 |
 | 200 | 22 | 17.2 |
+| 200 | 15 | 11.7 |
 
 ## Putting Evercharge charging speed in context
 200V/30A is on the lower end of what you would see in a garage. However, as far as EV charging goes, it's perfectly convenient for the vast majority of drivers, allowing you to recover 180 miles of range in an 8 hour charging stint. Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
