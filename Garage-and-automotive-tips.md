@@ -32,17 +32,22 @@ Ironically, although I have an electric car charger installed at my parking spot
 
 # Evercharge and Tesla charging
 
+
+## Why Evercharge?
+
+The entire point of Evercharge is to centrally manage the total charging capacity across all vehicles and also balance that load with the rest of the building's power consumption.  If too many EV's try to charge at the same time, it will limit the power going to each EV to avoid exceeding the programmed limits.
+
+Without these controls in place, the HOA would have to run a great deal of extra dedicated power to account for worst case scenarios in charging that are unlikely to actually happen.
+
 ## Charging hardware
 The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
 
 ## Theoretical charging speed
-The charger itself is capable of charging at 240V/30A. It's connected to a 40A breaker.
-
-Evercharge has referenced a 24A charging rate in some communications to me.
+The charger itself is capable of charging at 240V/30A. It's connected to a 40A breaker. However, Evercharge has referenced a 24A charging rate in some communications to me.
 
 Tesla has a useful charging speed chart on their [Wall Connector page](https://www.tesla.com/support/home-charging-installation/wall-connector). 
 
-Putting together all of that, we can work out some theoretical charging rates in miles of range per hour for the Tesla Model Y as follows.
+Putting together all of that, we can work out some theoretical charging rates in miles of range per hour for the Tesla Model Y.
 
 | Voltage | Amps | Miles of range per hour |
 | ------- | ---- | ----------------------- |
@@ -70,9 +75,7 @@ Starting around 5PM, I see the negotiated amps drop from the typical 29A to arou
 | 200 | 22 | 17.2 |
 
 ## Putting Evercharge charging speed in context
-Keep in mind that the entire point of Evercharge is to centrally manage the total charging capacity across all vehicles. If too many EV's try to charge at the same time, it will limit the power going to each EV to avoid exceeding the total available power. Therefore, at any particular time, it's likely that you'll hit max charging speed, but there isn't any guarantee of it.
-
-For context, 240V/30A is a good speed on par with dedicated chargers in most homes.  Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
+200V/30A is on the lower end of what you would see in a garage. However, as far as EV charging goes, it's perfectly convenient for the vast majority of drivers, allowing you to recover 180 miles of range in an 8 hour charging stint. Unless you are coming home with a nearly empty charge frequently (requiring around 4 hours of continuous driving), you will be more than fine.
 
 ## Charging cost
 
@@ -80,9 +83,13 @@ The current rate from Evercharge as of Jan 2023 is 24 cents per kWh.
 
 Rough math comparing cost with a gas powered car.
 
-Average compact suv MPG = 30 mpg, Dollars per gallon = 4.5, Cents per mile = 15
+| Compact SUV - Miles Per Gallon | Dollars per gallon | Cents per mile |
+| --- | --- | --- |
+| 30 | 4.5 | 15 |
 
-Tesla Model Y = 3.5 miles per kWh, Dollars per kWh = 0.24, Cents per mile = 6.9
+| Tesla Model Y - Miles Per kWh | Dollars per gallon | Cents per mile |
+| --- | --- | --- |
+| 3.5 | 0.24| 6.9 |
 
 ## Charging connector
 The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the charging near the charging port in order to open it).
