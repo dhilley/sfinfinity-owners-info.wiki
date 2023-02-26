@@ -89,7 +89,7 @@ Rough math comparing cost with a gas powered car.
 | --- | --- | --- |
 | 30 | 4.5 | 15 |
 
-| Tesla Model Y - Miles Per kWh | Dollars per gallon | Cents per mile |
+| Tesla Model Y - Miles Per kWh | Dollars per kWh | Cents per mile |
 | --- | --- | --- |
 | 3.5 | 0.24| 6.9 |
 
