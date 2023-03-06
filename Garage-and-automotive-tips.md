@@ -109,7 +109,7 @@ The Evercharge site is notoriously vague about what happens when you leave a car
 4. Plug the charger into your car.
 5. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
 
-## After the initial charge
+### After the initial charge
 Once you plug your car in and it finishes charging, the charger turns off charging to the car. However, if you leave it plugged in, the charger will check in 24 hours after the charging stopped to top off the car again ... and so and so forth. This means you can indeed leave the charger plugged in and your car will stay charged.
 
 Note that it is possible to ask Evercharge to change the "top off interval" to something quicker ... I have it set to 4 hours, but lower intervals are possible. My use case was to be able to raise the maximum charge overnight for a day trip without having to go down to the car, so 4 hours seemed fine for that ... whereas 24 hours would obviously not do the job.
