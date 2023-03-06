@@ -40,7 +40,20 @@ The entire point of Evercharge is to centrally manage the total charging capacit
 Without these controls in place, the HOA would have to run a great deal of extra dedicated power to account for worst case EV charging scenarios that are unlikely to actually happen.
 
 ## Charging hardware
+
+***
+
 The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EverCharge-press-1.jpg" width="512">
+
+***
+
+The second generation chargers look very custom to me, although I haven't done a lot of research in this area.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EV02_Desktop_Product-Page_Image-2.jpeg" width="512">
+
+***
 
 Cost to install is variable, depending on the mounting points available at your location, distance from power and the associated length of a conduit run, and the charger itself.
 
