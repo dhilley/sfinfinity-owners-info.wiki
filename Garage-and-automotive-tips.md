@@ -42,6 +42,10 @@ Without these controls in place, the HOA would have to run a great deal of extra
 ## Charging hardware
 The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
 
+Cost to install is variable, depending on the mounting points available at your location, distance from power and the associated length of a conduit run, and the charger itself.
+
+As of Jan 2023, the charger is 1300 dollars and the other installation/labor costs are variable but let's say around 4000 dollars.
+
 ## Theoretical charging speed
 The charger itself is capable of charging at 240V/30A. It's connected to a 40A breaker. However, Evercharge has referenced a 24A charging rate in some communications to me.
 
