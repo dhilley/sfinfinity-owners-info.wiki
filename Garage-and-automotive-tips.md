@@ -43,7 +43,7 @@ Without these controls in place, the HOA would have to run a great deal of extra
 
 ***
 
-The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
+The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  The following sections beyond this point describe first gen charging station behavior with a 2023 Tesla Model Y, since that's what I have for a reference.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EverCharge-press-1.jpg" width="512">
 
