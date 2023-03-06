@@ -128,7 +128,7 @@ Once you plug your car in and it finishes charging, the charger turns off chargi
 Note that it is possible to ask Evercharge to change the "top off interval" to something quicker ... I have it set to 4 hours, but lower intervals are possible. My use case was to be able to raise the maximum charge overnight for a day trip without having to go down to the car, so 4 hours between check-ins seemed fine for that ... whereas 24 hours would obviously not do the job.
 
 ## Charging connector
-The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the charging near the charging port in order to open it).
+The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the nozzle near the charging port in order to open it).
 
 ## Using the J1772 charging connector with a Tesla
 
