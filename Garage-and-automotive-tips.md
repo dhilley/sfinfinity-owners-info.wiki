@@ -37,7 +37,7 @@ Ironically, although I have an electric car charger installed at my parking spot
 
 The entire point of Evercharge is to centrally manage the total charging capacity across all vehicles and also balance that load with the rest of the building's power consumption.  If too many EV's try to charge at the same time, it will limit the power going to each EV to avoid exceeding the programmed limits.
 
-Without these controls in place, the HOA would have to run a great deal of extra dedicated power to account for worst case scenarios in charging that are unlikely to actually happen.
+Without these controls in place, the HOA would have to run a great deal of extra dedicated power to account for worst case EV charging scenarios that are unlikely to actually happen.
 
 ## Charging hardware
 The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.
