@@ -119,7 +119,7 @@ The Evercharge site is notoriously vague about what happens when you leave a car
 1. You wave your Evercharge NFC card over the charger's designated reader area.
 2. It will sound a quick double beep to indicate it read the card.
 3. After a few seconds, it will sound another quick double beep to indicate that the charger is now ready to be used. The light on the charger should now be flashing between green and amber.
-4. Plug the charger into your car.
+4. Plug the charger into your car. Charging should begin within seconds and the light on the charging station should begin blinking green.
 5. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
 
 ### After the initial charge
