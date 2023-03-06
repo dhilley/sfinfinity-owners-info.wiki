@@ -81,7 +81,7 @@ I've seen the negotiated amps drop as low as 15A for brief periods.
 
 ## Charging cost
 
-The current rate from Evercharge as of Jan 2023 is 24 cents per kWh.
+The current rate from Evercharge as of Jan 2023 is 24 cents per kWh, plus a 15 dollar per month fee if any charging activity takes place during the month. There is no charge whatsoever if no charging occurs during the month.
 
 Rough math comparing cost with a gas powered car.
 
@@ -92,6 +92,23 @@ Rough math comparing cost with a gas powered car.
 | Tesla Model Y - Miles Per kWh | Dollars per kWh | Cents per mile |
 | --- | --- | --- |
 | 3.5 | 0.24| 6.9 |
+
+## Charging behavior
+
+The Evercharge site is notoriously vague about what happens when you leave a car on the charge for an extended period of time. Here's what actually happens (on the first gen charger ... if you know how the second gen charger behaves, add notes here!)
+
+### Initial charge
+
+1. You wave your Evercharge NFC card over the charger's designated reader area.
+2. It will sound a quick double beep to indicate it read the card.
+3. After a few seconds, it will sound another quick double beep to indicate that the charger is now ready to be used. The light on the charger should now be flashing between green and amber.
+4. Plug the charger into your car.
+5. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
+
+## After the initial charge
+Once you plug your car in and it finishes charging, the charger turns off charging to the car. However, if you leave it plugged in, the charger will check in 24 hours after the charging stopped to top off the car again ... and so and so forth. This means you can indeed leave the charger plugged in and your car will stay charged.
+
+Note that it is possible to ask Evercharge to change the "top off interval" to something quicker ... I have it set to 4 hours, but lower intervals are possible. My use case was to be able to raise the maximum charge overnight for a day trip without having to go down to the car, so 4 hours seemed fine for that ... whereas 24 hours would obviously not do the job.
 
 ## Charging connector
 The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the charging near the charging port in order to open it).
