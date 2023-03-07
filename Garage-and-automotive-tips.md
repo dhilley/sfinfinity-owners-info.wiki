@@ -49,7 +49,7 @@ The first generation EverCharge charging stations appear to be white label or cu
 
 ***
 
-The second generation chargers look very custom to me, although I haven't done a lot of research in this area.
+The second generation chargers look very custom to me, although I haven't done a lot of research in this area. According to Evercharge, these are capable of 48A and 80A charging ... above the 30A of the first gen chargers. It's unclear to me if this capability is utilized at the Infinity.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EV02_Desktop_Product-Page_Image-2.jpeg" width="512">
 
