@@ -32,6 +32,7 @@ Ironically, although I have an electric car charger installed at my parking spot
 
 # Evercharge and Tesla charging
 
+This section describes first gen charging station behavior with a 2023 Tesla Model Y (unless explicitly noted otherwise), since that's what I have for a reference.
 
 ## Why Evercharge?
 
@@ -43,13 +44,13 @@ Without these controls in place, the HOA would have to run a great deal of extra
 
 ***
 
-The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  The following sections beyond this point describe first gen charging station behavior with a 2023 Tesla Model Y, since that's what I have for a reference.
+The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  They are capable of charging at up to 240V/30A.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EverCharge-press-1.jpg" width="512">
 
 ***
 
-The second generation chargers look very custom to me, although I haven't done a lot of research in this area. According to Evercharge, these are capable of 48A and 80A charging ... above the 30A of the first gen chargers. It's unclear to me if this capability is utilized at the Infinity.
+The second generation chargers look very custom to me, although I haven't done a lot of research in this area. According to Evercharge, there are both 48A and 80A capable models ... above the 30A of the first gen chargers. It's unclear to me if this extra amperage is utilized at the Infinity.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EV02_Desktop_Product-Page_Image-2.jpeg" width="512">
 
