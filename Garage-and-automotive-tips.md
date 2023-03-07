@@ -57,7 +57,7 @@ The second generation chargers look very custom to me, although I haven't done a
 
 Cost to install is variable, depending on the mounting points available at your location, distance from power and the associated length of a conduit run, and the charger itself.
 
-As of Jan 2023, the charger is 1300 dollars and the other installation/labor costs are variable but let's say around 4000 dollars.
+As of Jan 2023, the charger is 1300 dollars. The other installation/labor costs are variable but 4000 dollars is around the range we've seen.
 
 ## Theoretical charging speed
 The charger itself is capable of charging at 240V/30A. It's connected to a 40A breaker. However, Evercharge has referenced a 24A charging rate in some communications to me.
