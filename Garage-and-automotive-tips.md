@@ -121,7 +121,8 @@ The Evercharge site is oddly vague about what happens when you leave a car on th
 2. It will sound a quick double beep to indicate it read the card.
 3. After a few seconds, it will sound another quick double beep to indicate that the charger is now ready to be used. The light on the charger should now be flashing between green and amber.
 4. Plug the charger into your car. Charging should begin within seconds and the light on the charging station should begin blinking green.
-5. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
+5.1. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
+5.2. If you don't unplug manually and the car finishes charging, the charging station light will flash green and amber again.
 
 ### After the initial charge
 Once you plug your car in and it finishes charging, the charger turns off charging to the car. However, if you leave it plugged in, the charger will check in 24 hours after charging stopped to top off the car again ... and so on and so forth. This means you can indeed leave the charger plugged in and your car will stay charged.
