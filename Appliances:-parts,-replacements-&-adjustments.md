@@ -45,6 +45,8 @@ B16H installed the Miele TWI180WP dryer and the Miele WWH660WCS washer.
 
 **1. Where is the ice maker water valve behind the refrigerator?**<br>
 There are actually (2) valves and (2) water supply lines.  One valve is a “T” handle valve in-between the two water supply lines which can be shut off to stop water flow to the ice maker.  The 2nd is at the wall in a small open box at the bottom of the wall directly behind the fridge.  The ones I have seen are brass 90 degree valves.
+
+<img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/fridge_t_valve.png" alt="fridge T valve" width="40%" height="40%"/>
  
 **2. What to do and who to contact if there is an ice maker waterline leak**<br>
 There are (2) ice maker lines.  So if the leak is in the one from the inline “T” handle valve and the fridge, you just turn the T handle clockwise until it stops turning and the water supply would be cut off.  If it’s the water supply line in between the wall valve and “T” handle valve, the only way to currently stop that water flow would be to contact Engineering to perform a zone floor shutdown in the Towers or they would locate the water shutoff valve feeding that line in the mid-rises,  Neither of these are ideal but is how the building was designed.
