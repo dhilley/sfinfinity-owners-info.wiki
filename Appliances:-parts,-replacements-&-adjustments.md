@@ -42,6 +42,7 @@ C7F installed _"the Miele TWI180WP heat pump dryer, the Miele WWF060WCS washer, 
 B16H installed the Miele TWI180WP dryer and the Miele WWH660WCS washer.
 
 ### Refrigerator: Icemaker Water Supply Line Questions
+<span style="color:#a2a9b1">Unless otherwise noted this information is from Rick Dibble</span>
 
 **1. Where is the ice maker water valve behind the refrigerator?**<br>
 There are actually (2) valves and (2) water supply lines.  One valve is a “T” handle valve in-between the two water supply lines which can be shut off to stop water flow to the ice maker.  The 2nd is at the wall in a small open box at the bottom of the wall directly behind the fridge.  The ones I have seen are brass 90 degree valves.
@@ -55,7 +56,7 @@ There are (2) ice maker lines.  So if the leak is in the one from the inline “
 The only way to fully guarantee water shut off to the fridge is to have the built-in fridge moved by a team of (2) qualified appliance tech’s who can undo the finish plates and using an air sled, pull out the fridge to gain access to the rear, shut off the water valve, remove the water supply lines and cap the water supply at the valve. Then the tech’s could place the fridge back into the opening and replace all of the finish trim.<br>
 
 _Rick>_ The only company I know who has pulled the fridge in the past was Igor at A-plus appliance.   Advanced Restoration has used a company in the past Appliance Installation Specialists (925)455.1800 when a fridge has to be moved out due to a water intrusion event.<br>
-_Simon>_ All State Appliance: I spoke with Igor (technician) and he was pretty adamant that after having to pull out refrigerator units twice at the Infinity he would never do it again based on how difficult it was without doing damage to the floors ("even if the floors are covered, with a 600 lbs refrigerator indentation is still very possible . . . "), and/or other damage to wall/ceiling. To him, it's basically not worth the risk ("Even if I charged over $1K it would still be too risky from my end").<br>
+_Simon>_ All State Appliance: I spoke with Igor (technician) and he was pretty adamant that after having to pull out refrigerator units twice at the Infinity he would never do it again based on how difficult it was without doing damage to the floors/ wall/ ceiling ("even if the floors are covered, with a 600 lbs refrigerator indentation is still very possible...") To him, it's basically not worth the risk ("Even if I charged over $1K it would still be too risky from my end").<br>
 _Steve>_ Prior to redoing my wood floors in January 2023, I called All State Appliance, City Appliance, and A-Plus- none would move our refrigerator.  The original refrigerator is a built-in refrigerator, not a free-standing refrigerator, so is not trivial to move. Given timing of the project I ended up flooring around the refrigerator despite my desire not to.  Incidentally the refrigerator was still standing on a couple boards of the old bamboo flooring from the developer’s design firm.
  
 **4. For those residents that want to replace their refrigerator, what can be done to improve the access to this water line valve?**<br>
