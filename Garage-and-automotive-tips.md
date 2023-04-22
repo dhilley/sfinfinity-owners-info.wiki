@@ -46,11 +46,17 @@ Without these controls in place, the HOA would have to run a great deal of extra
 
 The first generation EverCharge charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  They are capable of charging at up to 240V/30A.
 
+At the Infinity, these chargers run off a 200V circuit and up to 30A, subject to load management.
+
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EverCharge-press-1.jpg" width="512">
 
 ***
 
-The second generation chargers look very custom to me, although I haven't done a lot of research in this area. According to Evercharge, there are both 48A and 80A capable models ... above the 30A of the first gen chargers. It's unclear to me if this extra amperage is utilized at the Infinity.
+The second generation chargers look very custom to me, although I haven't done a lot of research in this area. There are two 240V capable models ... 48A and 80A. So quite a bit above the 30A of the first gen chargers.
+
+At the Infinity, these again run off a 200V circuit, and up to 48A (subject to load management). It would appear there is no point to installed the 80A model, and I'm not sure anyone has done that at the Infinity.
+
+Are there practical benefits of moving from 30A to 48A charging? Probably very little for most. Both 30A and 48A are more than enough to refill overnight. If you do have a real need to refill at home as quickly as possible during the day, then of course 48A will be useful.  The other way in which 48A is useful is just for getting cars on and off the charger as quickly as possible.  When cars can charge faster, it improves the overall availability/throughput of the overall circuit.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EV02_Desktop_Product-Page_Image-2.jpeg" width="512">
 
