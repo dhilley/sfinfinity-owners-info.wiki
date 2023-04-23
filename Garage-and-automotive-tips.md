@@ -64,7 +64,7 @@ Are there practical benefits of moving from 30A to 48A charging? Probably very l
 
 If you do have a real need to refill at home as quickly as possible during the day, then of course 48A will be useful.  This would mean you are draining a lot of range during the day, coming home to charge, and then going out for another long trip.
 
-The other way in which 48A is useful is just for getting cars off the charger as quickly as possible.  When cars can charge faster, it improves the overall availability/throughput of the whole system ... allowing more cars to be supported by the maximum load.
+The other way in which 48A is useful is just for getting cars off the charger as quickly as possible.  A faster "race to idle" means better shared utilization of the maximum load.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EV02_Desktop_Product-Page_Image-2.jpeg" width="512">
 
