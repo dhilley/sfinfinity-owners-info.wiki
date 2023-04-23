@@ -139,15 +139,24 @@ The Evercharge site is oddly vague about what happens when you leave a car on th
 4. Plug the charger into your car. Charging should begin within seconds and the light on the charging station should begin blinking green.
 5. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
 6. If you don't unplug manually and the car finishes charging, the charging station light will flash green and amber again.
-7. Typically, EV's will slow their charging rate after passing 80%.Evercharge ratchets down the available current in lockstep when this occurs.
-    1. For example, if the car reduces its actual charging amps to 15A out of an available 30A, the system will soon respond to simply clamp the available amps to 15A, so that your car sees it's pulling 15A of 15A.
+7. Typically, EV's will slow their charging rate after passing 80%. Evercharge ratchets down the available current in lockstep when this occurs.
+    1. For example, if the car reduces its actual charging amps to 15A out of an available 30A, the system will soon respond to simply clamp the available amps to 15A. It will then appear to your car as if it's pulling 15A of 15A.
     2. This behavior makes sense as it frees capacity for other cars immediately.
     3. It does leave open a tiny edge case where if you were charging slowly for some reason and suddenly decided you needed to charge a lot more quickly, you would have to manually unplug and replug to reset charging behavior.
 
 ### After the initial charge
 Once you plug your car in and it finishes charging, the charger turns off charging to the car. However, if you leave it plugged in, the charger will check in 24 hours after charging stopped to top off the car again ... and so on and so forth. This means you can indeed leave the charger plugged in and your car will stay charged.
 
-Note that it is possible to ask Evercharge to change the "top off interval" to something quicker ... I have it set to 4 hours, but lower intervals are possible. My use case was to be able to raise the maximum charge overnight for a day trip without having to go down to the car, so 4 hours between check-ins seemed fine for that ... whereas 24 hours would obviously not do the job.
+Note that it is possible to ask Evercharge to change the "top off interval" to something quicker. Why would you want to do this? Well, for the best battery life, most EV's should be kept a lower state of charge long term. Charging to 100% should really only be done for long trips. So my use case is:
+
+1. Charge the car to 70% most of the time.
+2. Be able to raise the maximum charge to 90% overnight for a day trip without having to go down to the car.
+
+The original Evercharge behavior for this was buggy.  I had the check-in interval set to 4 hours. Regardless of what the check-in interval was (I tried 2, 4 and 24 hours), the charging would cut off after approximately 90 minutes, and then wait the full check-in interval before trying to charge again.
+
+I worked with Evercharge on this issue and now it is working the way I expect ... it checks in as often as specified, and once charging start up again, it charges to the amount specified by the car without stopping unexpectedly. Big win!  A 2 hour check-in interval with this improved behavior is just about perfect for me.
+
+I'm not sure this behavior has been rolled out to other chargers besides mine yet.
 
 ## Charging connector
 The J1772 standard connector used by Evercharge is the universal charging standard used here in the United States, so it makes sense that it's being used with EverCharge's chargers. Note that Evercharge did at one point offer a Tesla connector option for their chargers, but they no longer do this. In addition, I don't believe that connector had any integration associated with a native Tesla charging system (such as simply bringing the nozzle near the charging port in order to open it).
