@@ -139,7 +139,10 @@ The Evercharge site is oddly vague about what happens when you leave a car on th
 4. Plug the charger into your car. Charging should begin within seconds and the light on the charging station should begin blinking green.
 5. At any point after this, you may press the release button on the charging nozzle to remove the nozzle. This will trigger a disconnect event on the charger, which means to use the charger again, the NFC card will need to be swiped again. This prevents a rogue actor from taking the nozzle out of your car and charging their own car with it on your dime.
 6. If you don't unplug manually and the car finishes charging, the charging station light will flash green and amber again.
-7. Typically, EV's will slow their charging rate after passing 80%. It appears to me that Evercharge ratchets down the available current in lockstep when this occurs. For example, if the car reduces its actual charging amps to 15A out of an available 30A, the system will soon respond to simply clamp the available amps to 15A, so that your car sees it's pulling 15A of 15A. This makes sense as it frees capacity for other cars immediately.  It does leave open a tiny edge case where if you were charging slowly for some reason and suddenly decided you needed to charge a lot more quickly, you might have to manually unplug and replug to reset
+7. Typically, EV's will slow their charging rate after passing 80%.Evercharge ratchets down the available current in lockstep when this occurs.
+    1. For example, if the car reduces its actual charging amps to 15A out of an available 30A, the system will soon respond to simply clamp the available amps to 15A, so that your car sees it's pulling 15A of 15A.
+    2. This behavior makes sense as it frees capacity for other cars immediately.
+    3. It does leave open a tiny edge case where if you were charging slowly for some reason and suddenly decided you needed to charge a lot more quickly, you would have to manually unplug and replug to reset charging behavior.
 
 ### After the initial charge
 Once you plug your car in and it finishes charging, the charger turns off charging to the car. However, if you leave it plugged in, the charger will check in 24 hours after charging stopped to top off the car again ... and so on and so forth. This means you can indeed leave the charger plugged in and your car will stay charged.
@@ -175,7 +178,9 @@ Steps are as follows:
 5. Drill pilot holes for the wood screws.
 6. Mount the wood adapter to the EverCharge charger. I purchased a [M4 screw kit](https://www.amazon.com/gp/product/B0B6HZ7CCF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) and used the 20mm screws with the included lock washers and washers to do this.
 7. Verify that your pilot holes are over the recessed part of the mounting area and not over actual plastic. You don't want your wood screws going into plastic in the next step!
-8. Use two flat head #8 1-1/2" wood screws to mount the Grizzl-E holster to the wood adapter plate. For your information, the Grizzl-E holster has about 1" of depth internally for the screws, and since the wood adapter itself is about 1/2" thick, you want to use 1 1/2" length screws.  Note that there is a significant recess behind the mounting area where our wood screw pilot holes should be, so even if our screws poke thru the wood a little bit, we're totally fine.
+8. Use two flat head #8 1-1/2" wood screws to mount the Grizzl-E holster to the wood adapter plate.
+    1. For your information, the Grizzl-E holster has about 1" of depth internally for the screws, and since the wood adapter itself is about 1/2" thick, you want to use 1 1/2" length screws.
+    2. Note that there is a significant recess behind the mounting area where our wood screw pilot holes should be, so even if our screws poke thru the wood a little bit, we're totally fine.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/tesla_adapter_plate/evercharge_mounting_area.jpeg" width="512">
 
