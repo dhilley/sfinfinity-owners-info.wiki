@@ -113,7 +113,9 @@ I've seen the negotiated amps drop as low as 15A for brief periods.
 
 ## Charging cost
 
-The current rate from Evercharge as of Jan 2023 is 24 cents per kWh, plus a 15 dollar per month fee if any charging activity takes place during the month. There is no charge whatsoever if no charging occurs during the month.
+The current rate from Evercharge as of Jan 2023 is 24 cents per kWh, plus a 15 dollar per month fee if any charging activity takes place during the month. This compares favorably with PG&E residential rates, but looks to be a 20% surcharge per kWh over the building's commercial rate.
+
+There is no charge whatsoever if no charging occurs during the month.
 
 Rough math comparing cost with a gas powered car.
 
