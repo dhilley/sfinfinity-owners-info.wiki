@@ -152,9 +152,9 @@ Note that it is possible to ask Evercharge to change the "top off interval" to s
 1. Charge the car to 70% most of the time.
 2. Be able to raise the maximum charge to 90% overnight for a day trip without having to go down to the car.
 
-The original Evercharge behavior for this was buggy.  I had the check-in interval set to 4 hours. Regardless of what the check-in interval was (I tried 2, 4 and 24 hours), the charging would cut off after approximately 90 minutes, and then wait the full check-in interval before trying to charge again.
+The original Evercharge behavior for this was buggy.  I had the check-in interval set to 4 hours. Regardless of what the check-in interval was (I tried 2, 4 and 24 hours), the charging would cut off after approximately 90 minutes, and then wait the full check-in interval before trying to charge again.  Worst case in an 8 hour period ... you could wait for 4 hours, charge 90 minutes, and then wait another 4 hours ... only getting 90 minutes of charge total.
 
-I worked with Evercharge on this issue and now it is working the way I expect ... it checks in as often as specified, and once charging start up again, it charges to the amount specified by the car without stopping unexpectedly. Big win!  A 2 hour check-in interval with this improved behavior is just about perfect for me.
+I worked with Evercharge on this issue and now it is behaving the way I expect ... it checks in as often as specified, and once charging starts up again, it charges to the amount specified by the car without stopping unexpectedly. Big win!  A 2 hour check-in interval with this improved behavior is just about perfect for me.
 
 I'm not sure this behavior has been rolled out to other chargers besides mine yet.
 
