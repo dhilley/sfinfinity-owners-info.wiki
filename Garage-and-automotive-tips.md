@@ -58,13 +58,13 @@ At the Infinity, these chargers run off a 200V circuit and up to 30A, subject to
 
 These look custom to me as opposed to the 1st generation chargers, although I haven't done a lot of research in this area. There are two 240V capable models ... 48A and 80A. So quite a bit above the 30A of the first gen chargers.
 
-At the Infinity, these again run off a 200V circuit, and up to 48A (subject to load management). It would appear there is no point to installing the 80A model here.  And I'm not sure anyone has done that.
+At the Infinity, these again run off a 208V circuit, and up to 48A (subject to load management). It would appear there is no point to installing the 80A model here.  And I'm not sure anyone has done that.
 
-Are there practical benefits of moving from 30A to 48A charging? Probably very little for most. Both 30A and 48A are more than enough to refill overnight.
+Are there practical benefits if we move from 30A to 48A charging? On an individual basis, probably very little for most. Both 30A and 48A are more than enough to add a great deal of range overnight.
 
 If you do have a real need to refill at home as quickly as possible during the day, then of course 48A will be useful.  This would mean you are draining a lot of range during the day, coming home to charge, and then going out for another long trip.
 
-The other way in which 48A is useful is just for getting cars off the charger as quickly as possible.  A faster "race to idle" means better shared utilization of the maximum load.
+On an aggregate basis, howeer, 48A is useful is just for getting cars off the charger as quickly as possible.  A faster "race to idle" means better shared utilization of the maximum load.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EV02_Desktop_Product-Page_Image-2.jpeg" width="512">
 
