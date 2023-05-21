@@ -48,7 +48,7 @@ Without these controls in place, the HOA would have to run a great deal of extra
 
 These charging stations appear to be white label or customized [Bosch EV200](https://www.boschevsolutions.com/en-ca/charging-stations/ev200-series?sku=EL-51245-B) chargers.  They are capable of charging at up to 240V/30A.
 
-At the Infinity, these chargers run off a 200V circuit and up to 30A, subject to load management.
+At the Infinity, these chargers run off a 208V circuit and up to 30A, subject to load management.
 
 <img src="https://github.com/dhilley/sfinfinity-owners-info/raw/main/images/evercharge/EverCharge-press-1.jpg" width="512">
 
