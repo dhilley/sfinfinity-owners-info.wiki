@@ -124,8 +124,9 @@ Rough math comparing cost with a gas powered car.
 | Porsche Macan | 21 | 4.5 | 21 |
 | Honda CR-V | 28 | 4.5 | 16 |
 | Lexus GX 460 | 16 | 4.5 | 28 |
-| Toyota Prius | 52 | 4.5 | 8 |
+| Toyota Prius (hybrid) | 52 | 4.5 | 8 |
 | Volvo XC40 | 26 | 4.5 | 17 |
+| Lexus UX 250h (hybrid) | 42 | 4.5 | 10 |
 
 | Electric SUV | Miles Per kWh | Dollars per kWh | Cents per mile |
 | --- | --- | --- | --- |
