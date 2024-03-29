@@ -32,8 +32,8 @@ The HOA has a list of suggestions for most categories here (except general contr
 
 ### Who are some recommended painters?
 
-* Several owners have used and recommend [John Molloy Painting](https://johnmolloypainting.com/).  [Although recently some owners have noted that John Molloy is not happy with Infinity's strict loading dock and parking restrictions.]
-* Mary B. recommends [Love Painting](https://lovepainting.net/).
+* Several owners have used and recommend [John Molloy Painting](https://johnmolloypainting.com/).  [That said, recently some owners have noted that John Molloy is not happy with The Infinity's strict loading dock and parking restrictions.]
+* When Mary B. lived here, she recommended [Love Painting](https://lovepainting.net/).
 
 ### Who can repair the Infinity HVAC?
 
