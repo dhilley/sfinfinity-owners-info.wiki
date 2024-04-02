@@ -10,18 +10,20 @@ Tower D has a different Bosch oven.
 
 #### "My oven temperature is off"
 
-If your oven seems to be too hot or too cold for the set temperature, buy a [metal oven thermometer from Amazon](https://www.amazon.com/gp/product/B000095RC5/) and find out the difference between the displayed temperature and actual measured temperature.  
+If your oven seems to be too hot or too cold for the set temperature, buy a [metal oven thermometer from Amazon](https://www.amazon.com/gp/product/B000095RC5/) and find out the difference between the displayed temperature and actual measured temperature.
 
 You can then adjust the oven's controls using the following instructions for buildings A-C developer-installed Bosch ovens (h/t to Pierre for originally sending these instructions to the owners list):<br><br>
 <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/Bosch_oven_temperature_calibration.gif" alt="bosch instructions" width="40%" height="40%"/>
 
 ### Microwave
 
-In buildings A, B and C, replacing the microwave is a challenge.  Bosch microwaves sold today are taller than the model installed by the developer and installing would require drilling new mounting holes through the glass backsplash (with a high risk of destroying it).  
+In buildings A, B and C, replacing the microwave is a challenge.  Bosch microwaves sold today are taller than the model installed by the developer and installing would require drilling new mounting holes through the glass backsplash (with a high risk of destroying it).
 
 In Sept 2022, Mae Braña Reyes reported that the GE Cafe Convection Over-the-Range Microwave with Air Fry Model:CVM517P2RS1 (SKU:6497207) fits the existing backsplash clearance in Building B.  Soon after Pauline Seeto reported the same model will fit in Building C.
 
-In building D, reportedly the mounting holes match the height of Bosch's new microwave models sold today. Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave. 
+In building D, reportedly the mounting holes match the height of Bosch's new microwave models sold today. Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave.
+
+In April 2024, Vahid in Building B reported that the 1.6-ft³ Bosch 300 Series HMV3053U microwave fits perfectly as a replacement.
 
 ### Washer & Dryer
 
