@@ -154,8 +154,9 @@ Once you plug your car in and it finishes charging, the charger turns off chargi
 
 Note that it is possible to ask Evercharge to change the "top off interval" to something quicker. Why would you want to do this? Well, for the best battery life, most EV's should not be kept at a high state of charge for very long. Charging to 100% should really only be done for long trips. So my use case is:
 
-1. Charge the car to 70% and keep it there most of the time.
-2. Before a day trip, raise the maximum charge to 90% overnight if needed. I want to do this without having to go down to the car.
+1. Charge the car to 50% and keep it there most of the time. (this reduces "calendar aging" on the battery), I actually find 50% to be more than sufficient for day trips around the Bay Area.
+2. Charge to 80% for a long road trip.  I don't charge to 100% for an actual road trip as 80% -> 20% is long enough a drive for us as is without a break, and gets us to a supercharger easily.
+3. I may charge to 90% or 100% if we have a long distance day trip ... say, Gilroy or Yountville. This is quite infrequent.
 
 The original Evercharge behavior for this was buggy.  I had the check-in interval set to 4 hours. Regardless of what the check-in interval was (I tried 2, 4 and 24 hours), the charging would cut off after approximately 90 minutes, and then wait the full check-in interval before trying to charge again.  Worst case in an 8 hour period ... you could wait for 4 hours, charge 90 minutes, and then wait another 4 hours ... only getting 90 minutes of charge total.
 
