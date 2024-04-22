@@ -5,8 +5,17 @@ The HOA has a list of suggestions for most categories here (except general contr
 ### What are good vendors for window treatments?
 
 * Budget Blinds:
-  * If you had orders at the [SF Central franchise](https://budgetblinds.com/sanfranciscocentral/) that used to service our area, they can be transferred to [the new franchise (San Francisco North)](https://budgetblinds.com/san-francisco-north-ca/).
+  * The franchise now servicing our area is:  
+    Budget Blinds of SF North, San Mateo & Burlingame  
+    O: (415) 320-6738  
+    C: (415) 857-2133  
+    https://budgetblinds.com/san-francisco-north-ca  
+    https://budgetblinds.com/san-mateo-ca
+  * If you had orders at the [SF Central franchise](https://budgetblinds.com/sanfranciscocentral/) that used to service our area, they can be transferred to the new franchise.
   * Lorraine Wallock is "excellent," "very helpful," "very responsive and knowledgeable." "She used to work for National Blinds and is familiar with our shades." She provided one owner with two replacement battery tubes for battery-powered shades. (Tip: alkaline batteries corrode in the tube, so use lithium batteries instead.)
+  * Lorraine Wallock  
+    Window Treatment Professional  
+    Lorraine.Wallock@BudgetBlinds.com
 * [National Blinds](https://www.yelp.com/biz/national-blinds-san-francisco-3) and its owner Israel had the most positive feedback for years, but Israel "passed away a few years ago" and service seems to have suffered.
 * Some owners have used Blinds and Designs in the past, but their Showplace Square location at 68 Division Street has closed.
 
