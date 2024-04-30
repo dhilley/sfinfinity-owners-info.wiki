@@ -9,11 +9,12 @@ The Infinity HVAC units use hot water to generate heat (hydronic heating) and tr
 ### Which HVAC units are in use at The Infinity?
 
 * Mammoth made the original HVAC units, but they stopped making new units several years ago.
-* Bulldog makes HVAC units that can be installed new today.
+* Bulldog SpaceKeeper Vertical units (SKV) can be installed new today.
+* Climate Masters Tranquility 16 (TC) Compact Series can also be installed new today.
 
 ### Do these units work with Nest thermostats?
 
-Yes, both Bulldog and Mammoth units work with Nest.
+Yes, all of the above units work with Nest.
 
 ### What are some common reasons why the AC wouldn't cool?
 
@@ -63,7 +64,7 @@ Not necessarily. If you set your thermostat high (e.g., 80ºF) and then come hom
 
 ### Is it possible to put in a higher-capacity HVAC unit?  Is it a good idea?
 
-The developer outfitted the common 2br "signature" curved floorplan layout with two 1.5 ton capacity Mammoth units.  Depending on the size of the HVAC closet, it may be possible to fit a 2 ton Bulldog unit in the same space (since the Bulldog units are smaller, apples-to-apples).  If you are willing to have a contractor change the size of the HVAC wall sleeve, you can replace with any kind of unit that's compatible with Infinity's water loop.
+The developer outfitted the common 2br "signature" curved floorplan layout with two 1.5 ton capacity Mammoth units.  Depending on the size of the HVAC closet, it may be possible to fit a 2 ton Bulldog unit in the same space (since the Bulldog units are smaller, apples-to-apples).  If you are willing to get HOA approval and have a contractor change the size of the HVAC wall sleeve, you could replace with any kind of water-source unit that's compatible with Infinity's water loop, but otherwise the space constraints narrow down the options.
 
 On the hottest days, you may be wishing your AC had a bit more "oomph".  While it may be possible to replace some Mammoth units with higher capacity Bulldog units, increasing the cooling capacity of the HVAC can have practical downsides.  
 
