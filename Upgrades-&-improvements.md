@@ -47,6 +47,14 @@ _We also shrunk the size of the kitchen sink and fridge as they were too big and
 
 _We are so glad we replaced the original 36” wide fridge with a narrower 30” model. We’ve never missed the refrigerator space that we gave up, but we do treasure the extra counter space that a smaller (and deeper) kitchen sink and narrower fridge gave us.  That change also allowed us to add another stack of drawers under the countertop."_
 
+#### D39E kitchen remodel
+
+Nick Firth also did a kitchen remodel in B39E.
+
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D39E_kitchen_1.jpg|alt=D39E kitchen remodel]]
+[[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/D39E_kitchen_2.jpg|alt=D39E kitchen remodel]]
+
+
 ## Bathroom enhancement examples
 
 #### C7F bathroom vanity
