@@ -39,6 +39,14 @@ Nick Firth did a complete remodel of the kitchen in B16H.
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/B16H_kitchen_remodel.jpg|alt=B16H kitchen remodel]]
 
+Martin explained his design choices on the mailing list:
+
+_"A key goal of our remodel was to make the kitchen fade away since it’s so prominent in the living / dining areas of most units in the Infinity.  We accomplished this with a minimal streamlined design, an induction cooktop, cabinets and appliances sheathed with the same painted wood panels, and repetitive circular patterns (tulip table, rounded island, rounded bar stools, round light fixtures to echo the soft curve of exterior curtain wall._
+
+_We also shrunk the size of the kitchen sink and fridge as they were too big and out of proportion with the size and scale of Infinity jewel-box kitchens._
+
+_We are so glad we replaced the original 36” wide fridge with a narrower 30” model. We’ve never missed the refrigerator space that we gave up, but we do treasure the extra counter space that a smaller (and deeper) kitchen sink and narrower fridge gave us.  That change also allowed us to add another stack of drawers under the countertop."_
+
 ## Bathroom enhancement examples
 
 #### C7F bathroom vanity
