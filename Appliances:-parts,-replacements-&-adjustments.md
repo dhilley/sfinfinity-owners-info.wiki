@@ -42,3 +42,5 @@ The following are the original Bosch washers and dryers installed by the develop
 C7F installed _"the Miele TWI180WP heat pump dryer, the Miele WWF060WCS washer, and the Miele WTV512 pull-out drawer — an optional add-on that gets stacked between the washer and the dryer."_  For the detail-oriented, the owner notes the following appliance coordination caveat: _"the TWI180WP dryer has a satin silver door frame whereas the WWF060WCS washer has a chrome door frame."_
 
 B16H installed the Miele TWI180WP dryer and the Miele WWH660WCS washer.
+
+B15E, B35C, and B9C all installed the LG DLHC1455W dryer and the LG WM1455HWA washer. "They fit perfectly."
