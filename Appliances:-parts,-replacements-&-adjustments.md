@@ -43,4 +43,4 @@ C7F installed _"the Miele TWI180WP heat pump dryer, the Miele WWF060WCS washer, 
 
 B16H installed the Miele TWI180WP dryer and the Miele WWH660WCS washer.
 
-B15E, B35C, and B9C all installed the LG DLHC1455W dryer and the LG WM1455HWA washer. "They fit perfectly."
+B15E, B35C, and B9C all installed the LG DLHC1455W dryer and the LG WM1455HWA washer. _"They fit perfectly."_
