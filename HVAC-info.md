@@ -11,6 +11,7 @@ The Infinity HVAC units use hot water to generate heat (hydronic heating) and tr
 * Mammoth made the original HVAC units, but they stopped making new units several years ago.
 * Bulldog SpaceKeeper Vertical units (SKV) can be installed new today.
 * ClimateMaster Tranquility 16 (TC) Compact Series can also be installed new today.
+* Daikin SmartSource Compact Vertica (GCV) can also be installed new today.
 
 ### Do these units work with Nest thermostats?
 
