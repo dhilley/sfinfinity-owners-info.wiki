@@ -23,7 +23,7 @@ In Sept 2022, Mae Braña Reyes reported that the GE Cafe Convection Over-the-Ran
 
 In building D, reportedly the mounting holes match the height of Bosch's new microwave models sold today. Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave.
 
-In April 2024, Vahid in Building B reported that the 1.6-ft³ Bosch 300 Series HMV3053U microwave fits perfectly as a replacement. However, in March 2021, Gerard had reported that the HMV3053U "did actually not work out for the same reason I mentioned, the backsplash. That's an A building unit." In any case, as of December 2024, the HMV3053U is discontinued.
+In April 2024, Vahid in Building B reported that the 1.6-ft³ Bosch 300 Series HMV3053U microwave fits perfectly as a replacement. However, in March 2021, Gerard had reported that the HMV3053U _"did actually not work out for the same reason I mentioned, the backsplash. That's an A building unit."_ In any case, as of December 2024, the HMV3053U is discontinued.
 
 ### Washer & Dryer
 
