@@ -27,9 +27,15 @@ Some bathroom light fixtures use GX24q fluorescent bulbs. Note that the fixture 
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/recessed_bathroom_lights_small.jpg|alt=recessed GX24q lights]]
 
-The following GE LED bulb (3000K, other color temperatures available) was found by Pierre and is compatible with the existing ballast and socket. Pierre and Richard have been using it for a while without problems. Recommended. 
+The following GE LED bulb (3000K, other color temperatures available) was found by Pierre and is compatible with the existing ballast and socket. Pierre and Richard have been using it for years without problems. Recommended, but now discontinued and hard to find.
 
-[[https://www.lampline.com/ge-led19gx24q-v-830-39277]]
+[[https://led.com/catalog/led-plugin-4-pin-replacement-lamps-39277]]
+
+[[https://ebay.com/itm/335738277694]]
+
+[[https://ebay.com/itm/404395935401]]
+
+[[https://lightbulbs.com/product/ge-39277]]
 
 #### Vanity horizontal fixtures
 
