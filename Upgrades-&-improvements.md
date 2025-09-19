@@ -6,7 +6,7 @@ This page covers some targeted improvements that owners have done, like changing
 
 ### What can you do with the living room column?
 
-The living room column is a challenge for customization.  It's structural and the architectural guidelines state, _"Columns when visible from outside of the must also appear as solid white or neutral color."_  The following is a painted example from designer [Cindy Bayon](https://bayondesignstudio.com/):
+The living room column is a challenge for customization.  It's structural and the architectural guidelines state, _"Columns when visible from outside […] must also appear as solid white or neutral color."_  The following is a painted example from designer [Cindy Bayon](https://bayondesignstudio.com/):
 
 [[https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/bayon_painted_column.jpg|alt=painted column]]
 
