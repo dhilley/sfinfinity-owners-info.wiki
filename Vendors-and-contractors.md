@@ -22,7 +22,7 @@ The HOA has a list of suggestions for most categories here (except general contr
 ### Who are some recommended electricians?
 
 * <strike>Richard K has had good experiences with Pauric Electric.</strike>.
-** RK: I do not recommend Pauric any more due to a "cut first, ask questions later" approach and sketchy billing behavior when the on site work does not match the request.
+  * RK: I do not recommend Pauric any more due to a "cut first, ask questions later" approach and sketchy billing behavior when the on site work does not match the request.
 * Pierre had a good experience with BV Electric.
 * David H, Celeste C, and Pierre have had good experiences with Diluzio Inc.
 
