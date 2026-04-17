@@ -1,4 +1,4 @@
-## Window treatments
+## DFY (Done For You) Window treatments
 
 ### What are some brands for motorized roller shades?
 
