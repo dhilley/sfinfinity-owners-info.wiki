@@ -1,5 +1,5 @@
 # Summary
-Yes, it's possible to retrofit your existing roller shades to be motorized and automated without involving a contractor. The potential savings? Probably anywhere from 10K to 20K for a typical Infinity corner living room with 7 window shades.
+Yes, it's possible to retrofit your existing roller shades to be motorized and automated without involving a contractor. The potential savings? For a typical Infinity corner living room with 7 window shades, this runs about 1600 with some elbow grease. Paying someone else to do it? Could be 10K to 20K!
 
 # What you get
 
@@ -26,22 +26,37 @@ You need:
 - A 3 step ladder typically ... you need to be able to reach the ceiling!
 - A flathead screwdriver or hex head.
 
-Overview
-- For each shade, we're going to:
-  - Get the Motionblinds kit ready
-    - Unpack
-    - Connect to USB-C to charge
-    - Connect to Homekit
-    - Upgrade the firmware in Homekit
-  - Remove the existing roller shade
-  - Mark the position of each bracket and the associated mounting holes
-  - Remove each bracket and eyeball the desired placement of the new Motionblinds bracket in its place
-  - Dremel out a bit of the new bracket to allow the bracket to fit
-  - Mount roller shade to the new brackets
-  - Calibrate the raised and lowered position of each shade
+# Overview per shade
+- Get the Motionblinds kit ready
+  - Unpack
+  - Connect to USB-C to charge
+  - Attach parts to the pull rod
+  - Connect to Homekit (scan the QR code under the cover in the pull rod
+  - Upgrade the firmware in Homekit
+- Remove the existing roller shade
+  - While slightly tricky to do with one person, it is still perfectly doable.
+  - Ensure the shade is rolled up.
+  - Move your ladder next to the right bracket. It has a small hook that can be pushed on the bottom end to uncover the slot which the roller shade drops into. After opening the slot, leave the shade in place.
+  - Move the ladder over to the left bracket. It actually just slides off the side of the bracket when you're ready, but may be a bit wedged after a few years. I found that using a flathead screwdriver to pry the tube away from the bracket just slightly helped to get i moving.
+  - Move your ladder to the middle of the shade. Now lift the right side of the shade out of the bracket slot and a bit to the side of the bracket. Then pull the left side of the shade away from the left bracket.
+  - Voila, the shade is loose!
+- Mark the position of each bracket and the associated mounting holes
+  - Our goal is to reuse the existing mounting holes and be aware of the current bracket alignment, so I recommend using a pencil to outline the current position of each bracket
+- Remove each bracket and eyeball the desired placement of the new Motionblinds bracket in its place
+  - Again, the goal is to re-use the holes.
+  - Make sure to note which TapCon screw went into which hole. It can sometimes make a difference!
+  - While general advice is often to not reuse these kinds of holes in concrete, these shades are relatively light in the grand scheme and reusing them is perfectly fine.
+  - The contractors who installed the original shades were not incredibly consistent about spacing ... surprise! With that said, you should simply bring the new brackets up and try to align the holes of the new bracket with the existing holes ... for us, the new bracket hole spacing was narrower, so the Dremel in the next step will be for expanding the through holes outwards.
+- Dremel out a bit of the new bracket to allow the bracket to fit
+  - Use eye protection, wear a mask, but while a bit time consuming it doesn't take more than a few minutes per bracket!
+- Mount the new brackets
+- Mount roller shade to the new brackets
+  - This is relatively easy. Just slide the right side of the tube over the right bracket's mounting peg, then align the left side's motor and push it upwards to clip into place on the left side bracket.  The wires in the motor should be pointing up, and you should take special care not to catch the wires in the bracket, as that can cut them off (ask me how I know).
+- Calibrate the raised and lowered position of each shade
+  - Really you just go into the Eve Home app and do it. It can be tricky to get perfect alignment as moving the shades up and down has a bit of lag and the shades move up and down when idling in the programming mode (which ironically obviously makes it hard to set the position).  But if you just back off a few inches and hold and release to try and get the perfect position, you'll get it.
 
 # Glitches
-  - There are some glitches with this setup that I ought to mention. None are dealbreakers but could be improved.
+There are some glitches with this setup that I ought to mention. None are dealbreakers but could be improved.
   - List
     - Slight rhythmic stutter when lowering the shade
       - This can be mitigated by adding more weight to the shade, but I can't find a clean way to mount more weight given my particular shades.
@@ -53,6 +68,8 @@ Overview
       - Our curtains will occasionally lose connectivity to the Matter hub controlling them.
       - This is slightly more annoying, but can be resolved by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
       - My next items to look into here are some sort of automated health check, scheduled reboot, or a different Matter hub that is more stable.
+    - Imperfect synchronization when raising and lowering
+      - This is sort of an obvious side effect of coordinating a bunch of motors wirelessly, but worth mentioning.  They generally do not raise or lower in perfect sync ... being a split second off between them. I consider this a pretty minor issue.
 
 # Summary
 Overall, we're very happy with this solution. It's no longer a chore to raise or lower the shades, and we do it frequently now. We generally keep the shades down in the morning when the sun is most intrusive. In the afternoon and evenings, we had gotten tired of raising and lowering the shades constantly ... but now we have our view back! And in the very early morning, we've automated the shades to lower so that the day starts off with the shades lowered just how we like them.
