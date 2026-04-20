@@ -47,7 +47,7 @@ Notably, the design for this HVAC does not use a start / run capacitor for the f
 
 # Slow leak fix / recharge refrigerant
 
-Introduction
+## Introduction
 
 HVAC's are a closed loop system ... meaning under normal circumstances, it never needs a "refill" or "recharge" of refrigerant.
 
