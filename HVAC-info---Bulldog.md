@@ -47,9 +47,9 @@ Notably, the design for this HVAC does not use a start or run capacitor for the 
 
 # Slow leak fix / recharge refrigerant
 
-HVAC's are be a closed loop system ... meaning under normal circumstances, it never needs a "refill" or "recharge" of refrigerant.
+HVAC's are a closed loop system ... meaning under normal circumstances, it never needs a "refill" or "recharge" of refrigerant.
 
-Due to the newer design of this HVAC, it uses R410A refrigerant, which is purported to be more eco-friendly ... although it has now been superseded by other designs. In the meantime, R410 refrigerant is still available.  Now unfortunately R410A runs at approximately twice the pressure of previous R22 based equipment. The practical outcome of this is a higher incidence of leaks.  In particular, slow leaks!
+Due to the newer design of the Bulldog HVAC, it uses R410A refrigerant, which is purported to be more eco-friendly ... although it has now been superseded by other designs. In the meantime, R410 refrigerant is still available.  Now unfortunately R410A runs at approximately twice the pressure of previous R22 based equipment. The practical outcome of this is a higher incidence of leaks.  In particular, slow leaks!
 
 We define as "slow" the type of leak that might be referred to as seasonal ... wherein a recharge might last for a few months, or at least long enough to get you through the balmy season. Signs you have a slow leak ... everything seems to run on startup, but there is no cooling. When you check the recharge valve there is some pressure. If you hook up a gauge, the low side operating pressure is below 110 psi.
 
@@ -68,7 +68,7 @@ The steps to use this stuff are simple.
 5. Wait for the compressor to actually kick in. The pressure in the gauge should drop significantly.
 6. Invert the canister and intermittently press the button on the gauge to feed the refrigerant and leakstop mix into the system. 
   1. You are shooting for 110 to 130 psi on the gauge while the HVAC is running.
-  2. You have about 5 minutes to feed the refrigerant in before the safety cutoff of the HVAC may cut off operation if the pressure is too low. If this happen, just turn the whole system off and repeat.
+  2. You have about 5 minutes to feed the refrigerant in before the safety cutoff of the HVAC may cut off operation if the pressure is too low. If this happens, just turn the whole system off and repeat.
   3. The tubing will get a bit chilly when this is happening, so don't aggressively feed it in continuously.
 7. Once the low side pressure is at the target, simply unscrew the gauge from the recharge valve quickly. Let the system run a bit to circulate everything.
 
