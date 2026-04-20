@@ -42,3 +42,34 @@ Another simple AmRad replacement got the HVAC back up and running in a jiffy.  A
 ***
 
 Notably, the design for this HVAC does not use a start or run capacitor for the fan.  So you can cross that off your list of things to check.
+
+***
+
+# Slow leak fix / recharge refrigerant
+
+HVAC's are be a closed loop system ... meaning under normal circumstances, it never needs a "refill" or "recharge" of refrigerant.
+
+Due to the newer design of this HVAC, it uses R410A refrigerant, which is purported to be more eco-friendly ... although it has now been superseded by other designs. In the meantime, R410 refrigerant is still available.  Now unfortunately R410A runs at approximately twice the pressure of previous R22 based equipment. The practical outcome of this is a higher incidence of leaks.  In particular, slow leaks!
+
+We define as "slow" the type of leak that might be referred to as seasonal ... wherein a recharge might last for a few months, or at least long enough to get you through the balmy season. Signs you have a slow leak ... everything seems to run on startup, but there is no cooling. When you check the recharge valve there is some pressure. If you hook up a gauge, the low side operating pressure is below 110 psi.
+
+What can you do about such a leak? Well, you could try to repair it, but the cost to repair is probably just as much to replace due to all the labor costs of having to pull the unit, search for the leak, weld it in one spot, then try to bring it back up.  You could also just recharge once a year as long as it's tolerable. This is somewhat expensive if you are calling in a tech to do it. It's probably not that expensive if you DIY it.
+
+The third option, and the one I went with, was to try a leak stop product. A lot of notes online and your HVAC repair guy will probably tell you not to use this stuff. The makers of this stuff say it circulates without harming the system and only interacts in a way that plugs the micro cracks or leaks in the system. The detractors say it eventually clogs and breaks your compressor. Who can say what is true? What I can say is that if the alternative is just replacing the entire unit anyway, what's the harm in trying it?
+
+[R410a Recharge Kit with Leak Stop](https://www.refrigerantguys.com/product-p/411078c.htm) - $124.99
+
+The steps to use this stuff are simple.
+
+1. Turn off the HVAC at the switch.
+2. Screw the gauge into the low side recharge valve at the bottom right of the unit.
+3. Shake up the canister and screw it into the other side of the gauge.
+4. Turn on the HVAC and set it to cool.
+5. Wait for the compressor to actually kick in. The pressure in the gauge should drop significantly.
+6. Invert the canister and intermittently press the button on the gauge to feed the refrigerant and leakstop mix into the system. 
+  1. You are shooting for 110 to 130 psi on the gauge while the HVAC is running.
+  2. You have about 5 minutes to feed the refrigerant in before the safety cutoff of the HVAC may cut off operation if the pressure is too low. If this happen, just turn the whole system off and repeat.
+  3. The tubing will get a bit chilly when this is happening, so don't aggressively feed it in continuously.
+7. Once the low side pressure is at the target, simply unscrew the gauge from the recharge valve quickly. Let the system run a bit to circulate everything.
+
+Does it work? Yes, in the short term. Because I have a "seasonal" leak, I don't know if the long term fix is in, and I will report back on that.  But in the mean time, it's extended the life of by at least one season, so that's a pretty big win on its own. More to come!
