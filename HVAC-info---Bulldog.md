@@ -41,11 +41,13 @@ Another simple AmRad replacement got the HVAC back up and running in a jiffy.  A
 
 ***
 
-Notably, the design for this HVAC does not use a start or run capacitor for the fan.  So you can cross that off your list of things to check.
+Notably, the design for this HVAC does not use a start / run capacitor for the fan.  So you can cross that off your list of things to check.
 
 ***
 
 # Slow leak fix / recharge refrigerant
+
+Introduction
 
 HVAC's are a closed loop system ... meaning under normal circumstances, it never needs a "refill" or "recharge" of refrigerant.
 
@@ -58,6 +60,8 @@ What can you do about such a leak? Well, you could try to repair it, but the cos
 The third option, and the one I went with, was to try a leak stop product. A lot of notes online and your HVAC repair guy will probably tell you not to use this stuff. The makers of this stuff say it circulates without harming the system and only interacts in a way that plugs the micro cracks or leaks in the system. The detractors say it eventually clogs and breaks your compressor. Who can say what is true? What I can say is that if the alternative is just replacing the entire unit anyway, what's the harm in trying it?
 
 [R410a Recharge Kit with Leak Stop](https://www.refrigerantguys.com/product-p/411078c.htm) - $124.99
+
+## Instructions
 
 The steps to use this stuff are simple.
 
@@ -72,4 +76,5 @@ The steps to use this stuff are simple.
   3. The tubing will get a bit chilly when this is happening, so don't aggressively feed it in continuously.
 7. Once the low side pressure is at the target, simply unscrew the gauge from the recharge valve quickly. Let the system run a bit to circulate everything.
 
+## Wrap up
 Does it work? Yes, in the short term. Because I have a "seasonal" leak, I don't know if the long term fix is in, and I will report back on that.  But in the mean time, it's extended the life of my HVAC by at least one season, so that's a pretty big win on its own. More to come!
