@@ -72,4 +72,4 @@ The steps to use this stuff are simple.
   3. The tubing will get a bit chilly when this is happening, so don't aggressively feed it in continuously.
 7. Once the low side pressure is at the target, simply unscrew the gauge from the recharge valve quickly. Let the system run a bit to circulate everything.
 
-Does it work? Yes, in the short term. Because I have a "seasonal" leak, I don't know if the long term fix is in, and I will report back on that.  But in the mean time, it's extended the life of by at least one season, so that's a pretty big win on its own. More to come!
+Does it work? Yes, in the short term. Because I have a "seasonal" leak, I don't know if the long term fix is in, and I will report back on that.  But in the mean time, it's extended the life of my HVAC by at least one season, so that's a pretty big win on its own. More to come!
