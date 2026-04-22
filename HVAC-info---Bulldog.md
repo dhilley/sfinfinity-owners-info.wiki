@@ -73,7 +73,7 @@ The steps to use this stuff are simple.
 2. Screw the gauge into the low side recharge valve at the bottom right of the unit.
 3. Shake up the canister and screw it into the other side of the gauge.
 4. Turn on the HVAC and set it to cool.
-5. Wait for the compressor to actually kick in. The pressure in the gauge should drop significantly.
+5. Wait for the compressor to actually kick in. This may take a couple of minutes as HVAC always have a safety delay built in after hard powering on the system. After that, the pressure in the gauge should drop significantly.
 6. Invert the canister and intermittently press the button on the gauge to feed the refrigerant and leakstop mix into the system. 
   1. You are shooting for 110 to 130 psi on the gauge while the HVAC is running.
   2. You have about 5 minutes to feed the refrigerant in before the safety cutoff of the HVAC may cut off operation if the pressure is too low. If this happens, just turn the whole system off and repeat.
