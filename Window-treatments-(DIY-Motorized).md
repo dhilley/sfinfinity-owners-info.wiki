@@ -7,6 +7,8 @@ Yes, it's possible to retrofit your existing roller shades to be motorized and a
 - Controllable and automated via Homekit or other smart home apps
 - Important features
   - Any shade can be programmed with a raised, lowered, and favorite position.
+  - 5 selectable speeds, trading off noise vs speed.
+  - Selectable orientation (motor on right or left side of tube)
   - Automations can be set to bring any set of shades into any combination of positions.
   - Shades can be operated manually via a motorized pull cord.
 - Most frequent use cases
@@ -90,7 +92,7 @@ There are some glitches with this setup that I ought to mention. None are dealbr
       - Obviously sitting there and watching the shades go down isn't something very important, so not a deal breaker.
     - Homekit / Matter hub crashes
       - Our curtains will occasionally lose connectivity to the Matter hub controlling them.
-      - This is pretty annoying / imperfect, but I'm pretty confident I can resolve it long term. In the short term you can fix it by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
+      - This is pretty annoying / imperfect, but I'm pretty confident I can resolve it long term. In the short term it's fixable it by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
       - My next items to look into here are some sort of automated health check, scheduled reboot, or a different Matter hub that is more stable.
     - Imperfect synchronization when raising and lowering
       - This is sort of an obvious side effect of coordinating a bunch of motors wirelessly, but worth mentioning.  They generally do not raise or lower in perfect sync ... being a split second off between them. I consider this a pretty minor issue.
