@@ -59,6 +59,10 @@ You need:
 - Dremel out a bit of the new bracket to allow the bracket to fit
   - Use eye protection, wear a mask, but while a bit time consuming it doesn't take more than a few minutes per bracket!
 - Mount the new brackets
+  - Left bracket - mounted
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_left_new_mounted.jpeg?raw=true" width="512">
+  - Right bracket - mounted
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_new_mounted.jpeg?raw=true" width="512">
 - Install the motor into the roller shade tube.
   - Mostly you'll be following the manual, but some tips follow.
     - Manual: [User Manual Roller Blind Motor CM-03-E](https://www.evehome.com/sites/default/files/inline-files/Manual_User_MOTION_CM-03-E-Matter_44.pdf)
@@ -85,7 +89,7 @@ There are some glitches with this setup that I ought to mention. None are dealbr
       - Obviously sitting there and watching the shades go down isn't something very important, so not a deal breaker.
     - Homekit / Matter hub crashes
       - Our curtains will occasionally lose connectivity to the Matter hub controlling them.
-      - This is slightly more annoying, but can be resolved by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
+      - This is pretty annoying / imperfect, but I'm pretty confident I can resolve it long term. In the short term you can fix it by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
       - My next items to look into here are some sort of automated health check, scheduled reboot, or a different Matter hub that is more stable.
     - Imperfect synchronization when raising and lowering
       - This is sort of an obvious side effect of coordinating a bunch of motors wirelessly, but worth mentioning.  They generally do not raise or lower in perfect sync ... being a split second off between them. I consider this a pretty minor issue.
