@@ -31,7 +31,8 @@ You need:
   - Unpack
   - Connect to USB-C to charge
   - Attach parts to the pull rod
-  - Connect to Homekit (scan the QR code under the cover in the pull rod
+  - Connect to Homekit (scan the QR code under the cover in the pull rod)
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/motionblinds_pull_cord_retracted.jpeg?raw=true" width="512">
   - Upgrade the firmware in Homekit
 - Remove the existing roller shade
   - While slightly tricky to do with one person, it is still perfectly doable.
