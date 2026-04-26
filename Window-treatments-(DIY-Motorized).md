@@ -36,10 +36,11 @@ You need:
   - Attach parts to the pull rod
   - Connect to Homekit (scan the QR code under the cover in the pull rod)
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/motionblinds_pull_cord_retracted.jpeg?raw=true" width="512">
+    - One of our shades had to be factory reset to connect ... the manual does not account for this possibility. Look it up online.
   - Upgrade the firmware in Homekit
 - Remove the existing roller shade
-  - While slightly tricky to do with one person, it is still perfectly doable.
-  - Ensure the shade is rolled up.
+  - NOTE: While slightly tricky to do with one person, it is still perfectly doable.
+  - First, ensure the shade is rolled up.
   - Move your ladder next to the right bracket. It has a small hook that can be pushed on the bottom end to uncover the slot which the roller shade drops into. After opening the slot, leave the shade in place.
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_original.jpeg?raw=true" width="512">
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_original_released.jpeg?raw=true" width="512">
@@ -68,12 +69,13 @@ You need:
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_new_mounted.jpeg?raw=true" width="512">
 - Install the motor into the roller shade tube.
   - Mostly you'll be following the manual, but some tips follow.
-    - Manual: [User Manual Roller Blind Motor CM-03-E](https://www.evehome.com/sites/default/files/inline-files/Manual_User_MOTION_CM-03-E-Matter_44.pdf)
+    - Installation manual for CM-03-E: [Link](https://publications.motionblinds.com/installation-guide-cm-03-e-retrofit/page/1)
+    - Setup/User manual for CM-03-E: [Link](https://www.evehome.com/sites/default/files/inline-files/Manual_User_MOTION_CM-03-E-Matter_44.pdf)
     - These upgrade kits come with various spacers to put on the motor to adapt it to various size tubes.
       - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/motionblinds_motor_spacer.jpeg?raw=true" width="512">
     - The instructions for the spacer to use are in my experience incorrect. It wants to to measure against the outer diameter of the tube to figure out what spacer to use ... but this makes no sense because the inner tube diameter is what matters.
-    - In our experience, after struggling with the instructions and trying unsuccesfully to force the motor + spacer in, we used the orange spacer and simply felt it out so that the motor with the spacer would fit with just a bit of tightness and scraper of the spacer plastic at the end.
-    - Our existing roller shade tube has 4 raised indentations inside the tube. It's important to align the internal "grips" of the motor and opposite tube insert around these indentations. They seem to be there to help the motor grab the inside of the tube while operating.
+    - In our experience, after struggling with the instructions and trying unsuccesfully to force the motor + spacer in, we used the orange spacer and simply felt it out so that the motor with the spacer would fit with just a bit of tightness and scraper of the spacer plastic at the end. In our case we placed the orange spacer such that 3 dots were visible.
+    - Our existing roller shade tube has 4 raised indentations inside the tube. It's important to align the internal "grips" of the motor spacer and opposite tube insert around these indentations. They seem to be there to help the motor grab the inside of the tube while operating.
       - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/roller_shade_interior.jpeg?raw=true" width="512">
       - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/motionblinds_spacer_right.jpeg?raw=true" width="512">
 - Mount roller shade to the new brackets
