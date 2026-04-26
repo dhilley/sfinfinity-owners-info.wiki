@@ -1,5 +1,5 @@
 # Summary
-Yes, it's possible to retrofit your existing roller shades to be motorized and automated without involving a contractor. The potential savings? For a typical Infinity corner living room with 7 window shades, this runs about 1600 with some elbow grease. Paying someone else to do it? Could be 10K to 20K! Pretty sure they won't just let you use your existing treatments, which just adds the cost.
+Yes, it's possible to retrofit your existing roller shades to be motorized and automated without involving a contractor. The potential savings? For a typical Infinity corner living room with 7 window shades, this runs about 1600 with some elbow grease. Paying someone else to do it? Could be 10K to 20K! Pretty sure they won't just let you use your existing treatments, which just adds to the cost.
 
 # What you get
 
