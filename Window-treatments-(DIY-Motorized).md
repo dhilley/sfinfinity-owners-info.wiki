@@ -59,8 +59,8 @@ You need:
 - Dremel out a bit of the new bracket to allow the bracket to fit
   - Use eye protection, wear a mask, but while a bit time consuming it doesn't take more than a few minutes per bracket!
 - Mount the new brackets
-  - Left bracket - mounted
-    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_left_new_mounted.jpeg?raw=true" width="512">
+  - Left bracket - Halfway mounted
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_left_new_mid_mount.jpeg?raw=true" width="512">
   - Right bracket - mounted
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_new_mounted.jpeg?raw=true" width="512">
 - Install the motor into the roller shade tube.
