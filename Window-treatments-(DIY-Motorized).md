@@ -12,6 +12,8 @@ Yes, it's possible to retrofit your existing roller shades to be motorized and a
   - Automations can be set to bring any set of shades into any combination of positions.
   - Shades can be operated manually via a motorized pull cord.
 - Most frequent use cases
+  - Manually raise or lower any shade independently with a single pull instead of repeatedly pulling a chain up and down.
+  - If you're worried about the safety implications of low hanging pull chains around children, the pulls for these are at adult height and are just rods ... i.e. not possible to get tangled in.
   - Raise or lower all shades with a single smart switch
   - Automatically raise or lower the shades at specific times
   - Automatically raise or lower shades depending on if you're in or out of the unit
