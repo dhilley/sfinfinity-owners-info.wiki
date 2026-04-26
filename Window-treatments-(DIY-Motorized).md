@@ -38,16 +38,19 @@ You need:
   - While slightly tricky to do with one person, it is still perfectly doable.
   - Ensure the shade is rolled up.
   - Move your ladder next to the right bracket. It has a small hook that can be pushed on the bottom end to uncover the slot which the roller shade drops into. After opening the slot, leave the shade in place.
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_original.jpeg?raw=true" width="512">
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_original_released.jpeg?raw=true" width="512">
   - Move the ladder over to the left bracket. It actually just slides off the side of the bracket when you're ready, but may be a bit wedged after a few years. I found that using a flathead screwdriver to pry the tube away from the bracket just slightly helped to get i moving.
   - Move your ladder to the middle of the shade. Now lift the right side of the shade out of the bracket slot and a bit to the side of the bracket. Then pull the left side of the shade away from the left bracket.
   - Voila, the shade is loose!
 - Mark the position of each bracket and the associated mounting holes
   - Our goal is to reuse the existing mounting holes and be aware of the current bracket alignment, so I recommend using a pencil to outline the current position of each bracket
 - Remove each bracket and eyeball the desired placement of the new Motionblinds bracket in its place
-  - Again, the goal is to re-use the holes.
+  - Again, the goal is to re-use the holes. In our experience, the mounting holes of the newer brackets are narrower than the existing holes, so our goal will be to widen out the bracket holes a bit.
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_old_vs_new.jpeg?raw=true" width="512">
   - Make sure to note which TapCon screw went into which hole. It can sometimes make a difference!
   - While general advice is often to not reuse these kinds of holes in concrete, these shades are relatively light in the grand scheme and reusing them is perfectly fine.
-  - The contractors who installed the original shades were not incredibly consistent about spacing ... surprise! With that said, you should simply bring the new brackets up and try to align the holes of the new bracket with the existing holes ... for us, the new bracket hole spacing was narrower, so the Dremel in the next step will be for expanding the through holes outwards.
+  - The contractors who installed the original shades were not incredibly consistent about spacing ... surprise! With that said, you should simply bring the new brackets up and try to align the holes of the new bracket with the existing holes to judge what you need to Dremel out.
 - Dremel out a bit of the new bracket to allow the bracket to fit
   - Use eye protection, wear a mask, but while a bit time consuming it doesn't take more than a few minutes per bracket!
 - Mount the new brackets
