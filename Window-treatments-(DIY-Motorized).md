@@ -22,6 +22,7 @@ You keep:
 You need:
 - Eve MotionBlinds (Matter) Upgrade Kit for Roller Blinds ([amazon.com](https://www.amazon.com/Eve-MotionBlinds-Upgrade-Roller-Blinds/dp/B0D54KR9W7)) ([evehome.com](https://www.evehome.com/en-us/eve-motionblinds))
   - One per shade, about 220 USD as of April 2026.
+  - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/Retrofit-Thumbnail-CM-03-E__FocusFillWyIwLjAwIiwiMC4wMCIsMTYwMCw5MDBd_jpg.webp?raw=true" width="512">
 - A Dremel
 - A 3 step ladder typically ... you need to be able to reach the ceiling!
 - A flathead screwdriver or hex head.
