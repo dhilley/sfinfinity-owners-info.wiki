@@ -54,6 +54,13 @@ You need:
 - Dremel out a bit of the new bracket to allow the bracket to fit
   - Use eye protection, wear a mask, but while a bit time consuming it doesn't take more than a few minutes per bracket!
 - Mount the new brackets
+- Install the motor into the roller shade tube.
+  - Mostly you'll be following the manual, but some tips follow.
+    - Manual: [User Manual Roller Blind Motor CM-03-E](https://www.evehome.com/sites/default/files/inline-files/Manual_User_MOTION_CM-03-E-Matter_44.pdf)
+    - The instructions for the spacer to use are in my experience incorrect. It wants to to measure against the outer diameter of the tube to figure out what spacer to use ... but this makes no sense because the inner tube diameter is what matters
+    - In our experience, after struggling with the instructions and trying unsuccesfully to force the motor + spacer in, we used the orange spacer and simply felt it out so that the motor with the spacer would fit with just a bit of tightness and scraper of the spacer plastic at the end.
+    - Our existing roller shade tube has 4 raised indentations inside the tube. It's important to align the internal "grips" of the motor and opposite tube insert around these indentations. They seem to be there to help the motor grab the inside of the tube while operating.
+      -  <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/roller_shade_interior.jpeg?raw=true" width="512">
 - Mount roller shade to the new brackets
   - This is relatively easy. Just slide the right side of the tube over the right bracket's mounting peg, then align the left side's motor and push it upwards to clip into place on the left side bracket.  The wires in the motor should be pointing up, and you should take special care not to catch the wires in the bracket, as that can cut them off (ask me how I know).
 - Calibrate the raised and lowered position of each shade
