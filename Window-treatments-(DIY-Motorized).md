@@ -44,7 +44,8 @@ You need:
   - Move your ladder next to the right bracket. It has a small hook that can be pushed on the bottom end to uncover the slot which the roller shade drops into. After opening the slot, leave the shade in place.
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_original.jpeg?raw=true" width="512">
     - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_right_original_released.jpeg?raw=true" width="512">
-  - Move the ladder over to the left bracket. It actually just slides off the side of the bracket when you're ready, but may be a bit wedged after a few years. I found that using a flathead screwdriver to pry the tube away from the bracket just slightly helped to get i moving.
+  - Move the ladder over to the left bracket. The tube actually just slides to the side and off of the bracket when you're ready, but may be a bit wedged after a few years. I found that using a flathead screwdriver to pry the tube away from the bracket just slightly helped to get it moving.
+    - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/bracket_left_original_mounted.jpeg?raw=true" width="512">
   - Move your ladder to the middle of the shade. Now lift the right side of the shade out of the bracket slot and a bit to the side of the bracket. Then pull the left side of the shade away from the left bracket.
   - Voila, the shade is loose!
   - Both original tube inserts can be removed by prying them loose with a flathead screwdriver. You don't need them any more.
