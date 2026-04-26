@@ -75,6 +75,7 @@ You need:
       - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/motionblinds_motor_spacer.jpeg?raw=true" width="512">
     - The instructions for the spacer to use are in my experience incorrect. It wants to to measure against the outer diameter of the tube to figure out what spacer to use ... but this makes no sense because the inner tube diameter is what matters.
     - In our experience, after struggling with the instructions and trying unsuccesfully to force the motor + spacer in, we used the orange spacer and simply felt it out so that the motor with the spacer would fit with just a bit of tightness and scraper of the spacer plastic at the end. In our case we placed the orange spacer such that 3 dots were visible.
+      - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/orange_spacer_placement.png?raw=true" width="512">
     - Our existing roller shade tube has 4 raised indentations inside the tube. It's important to align the internal "grips" of the motor spacer and opposite tube insert around these indentations. They seem to be there to help the motor grab the inside of the tube while operating.
       - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/roller_shade_interior.jpeg?raw=true" width="512">
       - <img src="https://github.com/dhilley/sfinfinity-owners-info/blob/main/images/window_treatments_diy/motionblinds_spacer_right.jpeg?raw=true" width="512">
