@@ -85,6 +85,10 @@ You need:
 - Calibrate the raised and lowered position of each shade
   - Really you just go into the Eve Home app and do it. It can be tricky to get perfect alignment as moving the shades up and down has a bit of lag and the shades move up and down when idling in the programming mode (which ironically obviously makes it hard to set the position).  But if you just back off a few inches and hold and release to try and get the perfect position, you'll get it.
 
+# The End Result
+
+[YouTube - Eve Motionblinds Retrofit](https://youtube.com/shorts/fOHj_bvU8UU?si=TfFNQsW4UmrjYaFR)
+
 # Glitches
 There are some glitches with this setup that I ought to mention. None are dealbreakers but could be improved.
   - List
@@ -95,14 +99,16 @@ There are some glitches with this setup that I ought to mention. None are dealbr
       - It's possible a motor firmware upgrade might also help with this, but I'm not counting on that.
       - Obviously sitting there and watching the shades go down isn't something very important, so not a deal breaker.
     - Homekit / Matter hub crashes
-      - Our curtains will occasionally lose connectivity to the Matter hub controlling them.
-      - This is pretty annoying / imperfect, but I'm pretty confident I can resolve it long term. In the short term it's fixable it by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
+      - Our curtains will occasionally lose connectivity to the Matter hub controlling them, meaning the smart switch and automations we have stop working.
+      - This is pretty annoying / imperfect, but I'm pretty confident I can resolve it long term.
+      - The curtains are still strictly better than the manual shades we had before, since the manual operation is still just a single pull and that never stops working.
+      - In the short term it's fixable it by rebooting the Homekit hub controlling them (usually a particular Apple TV in our case)
       - My next items to look into here are some sort of automated health check, scheduled reboot, or a different Matter hub that is more stable.
     - Imperfect synchronization when raising and lowering
-      - This is sort of an obvious side effect of coordinating a bunch of motors wirelessly, but worth mentioning.  They generally do not raise or lower in perfect sync ... being a split second off between them. I consider this a pretty minor issue.
+      - The shades generally do not raise or lower in perfect sync ... being a split second off between them. I consider this a pretty minor issue. This feels like a nearly unavoidable side effect of coordinating a bunch of motors wirelessly, but worth mentioning.
 
 # Summary
-Overall, we're very happy with this solution. It's no longer a chore to raise or lower the shades, and we do it frequently now. We generally keep the shades down in the morning when the sun is most intrusive. In the afternoon and evenings, we had gotten tired of raising and lowering the shades constantly ... but now we have our view back! And in the very early morning, we've automated the shades to lower so that the day starts off with the shades lowered just how we like them.
+Overall, we're very happy with this solution. It's no longer a chore to raise or lower the shades, and we are doing it frequently now. We generally keep the shades down in the morning when the sun is most intrusive. In the afternoon and evenings, we had gotten tired of raising and lowering the shades constantly ... but now we have our view back! And in the very early morning, we've automated the shades to lower so that the day starts off with the shades lowered just how we like them.
 
 While we've encountered a couple of glitches and imperfections, none are even remotely large enough to make us want to deal with "professional" installers ... both in terms of cost and time wasted, which can be its own special form of hell. Even the more traditional solutions are not permanent or perfect ... whereas if any of these break, they are easily replaceable and reasonably low cost.
 
