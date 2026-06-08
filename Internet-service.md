@@ -8,4 +8,6 @@
   - They will need the MAC address of your WAN interface. Presumably they lock the internet service to this MAC.
   - They will typically get you on the phone as they swap your connection so that they can confirm they are moving the correct cable.
 - My ping to 8.8.8.8 went up from 2.8ms to 5.8ms. Technically worse but basically a wash.
-- My speed test averages around 500 - 650 mbps.
+- My speed test averages around 860 mbps down, 930 mbps up.
+
+<img width="416" height="132" alt="image" src="https://github.com/user-attachments/assets/497b8b37-1968-4ce4-b116-0aa97c36bf86" />
