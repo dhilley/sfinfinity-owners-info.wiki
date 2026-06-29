@@ -1,5 +1,15 @@
+# Google Fiber (formerly Webpass)
+- Gigabit speed
+- Reliable service. Slightly prone to outages during rain (the building uplink is wireless) ... but very infrequently an issue in my experience.
+- 70 per month, amortized to 63 / month if you prepay for a year.
+- The first gigabit provider at the Infinity.
+- Great for a while, but tech support has gone completely to hell. If you never interact with them, you'll probably be fine, but I had the displeasure of dealing with them at another internet property, and it was so incompetently bad that I voted with my wallet and switched away regardless.
+- More expensive than the other providers, so there's also a financial incentive to switch.
+- Mostly acquired by private equity [Ars Technica link](https://arstechnica.com/tech-policy/2026/03/google-fiber-will-be-sold-to-private-equity-firm-and-merge-with-cable-company/) so there's a high likelihood of price increases in the future.
+
 # Sail Internet
 
+- Gigabit speed
 - Currently running a promotion for 40 / month (price is guaranteed for 5 years, no contract required).
 - 5 / month extra if you use their router (Eero).
 - CGNAT by default, which can be a bit surprising. A simple form can be requested to opt out and get a dynamic IP if you are a more advanced user that needs to be able to game or VPN back to your IP, etc. (That's me!).
