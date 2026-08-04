@@ -24,7 +24,7 @@ According to original building spec sheets (specifically for Building D, though 
 
 1. **No need to replace the entire handle:** If the handle itself isn't damaged, you only need to perform a **partial replacement** by changing out the internal lock mechanism/chassis (the portion containing the broken spring).
 2. **Reuse original exterior parts:** Keep your original door rose plate and lever to maintain an exact design match.
-3. **Compatibility:** Newer commercial cylindrical sets (such as the **Yale / Accentra AU 5300LN** or **YR21 AU 626** series) feature compatible internal spring mechanisms.
+3. **Compatibility:** Newer commercial cylindrical sets (such as the **Yale / Accentra AU 5300LN** or **YR21 AU 626** series) feature compatible internal spring mechanisms. Note that for bathrooms doors the button from the new handle will be visible, so ensure you get correct color (Satin Chrome).
 4. **5-Minute Swap:** Internal components swap over quickly using basic hand tools.
 
 ---
