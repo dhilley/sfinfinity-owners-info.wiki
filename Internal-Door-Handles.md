@@ -51,7 +51,6 @@ This eBay listing worked for me: [eBay listing](https://www.ebay.com/itm/2648124
 
 ### What to Avoid:
 * **Generic Residential Locks (Amazon):** Standard home-grade cylindrical locks feature flat rose plates and incompatible internal dimensions.
-* **Yale YH Collection / Pacific Beach Handles:** Light-duty residential lines that do not match the heavy-duty commercial chassis footprint.
 
 ---
 
