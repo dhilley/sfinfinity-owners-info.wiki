@@ -64,7 +64,9 @@ The third option, and the one I went with, was to try a leak stop product. A lot
 I went with a product that has the leakstop mixed in with the refrigerant. There are products there that shoot in a whole dose of the stuff, but I figured going with the all in one would probably be better as I can just recharge initially and watch to see if I need more.  Technically, you should be a licensed HVAC tech to handle refrigerant ... but in practice, as you can see below, there's really not much to it if you just follow instructions.
 
 [R410a Recharge Kit with Leak Stop](https://www.refrigerantguys.com/product-p/411078c.htm) - $124.99
+
 [Nu-Calgon 4050-05 EasySeal Ultimate SS (0.1 oz. Vessel)](https://www.amazon.com/Nu-Calgon-4050-05-EasySeal-SS-Refrigerant-Fractional/dp/B014T2K8WO/ref=sr_1_3) - 55.95
+
 ## Instructions
 
 The steps to use this stuff are simple.
