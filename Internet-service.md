@@ -1,7 +1,7 @@
 # Google Fiber (formerly Webpass)
 - Gigabit speed
 - Reliable service. Slightly prone to outages during rain (the building uplink is wireless) ... but very infrequently an issue in my experience.
-- 70 per month, amortized to 63 / month if you prepay for a year.
+- $70 per month, amortized to $63 / month if you prepay for a year.
 - The first gigabit provider at the Infinity.
 - Great for a while, but tech support has gone completely to hell. If you never interact with them, you'll probably be fine, but I had the displeasure of dealing with them at another internet property, and it was so incompetently bad that I voted with my wallet and switched away regardless.
 - More expensive than the other providers, so there's also a financial incentive to switch.
@@ -10,8 +10,8 @@
 # Sail Internet
 
 - Gigabit speed
-- Currently running a promotion for 40 / month (price is guaranteed for 5 years, no contract required).
-- 5 / month extra if you use their router (Eero).
+- Currently running a promotion for $40 / month (price is guaranteed for 5 years, no contract required).
+- $5 / month extra if you use their router (Eero).
 - CGNAT by default, which can be a bit surprising. A simple form can be requested to opt out and get a dynamic IP if you are a more advanced user that needs to be able to game or VPN back to your IP, etc. (That's me!).
   - You will need to restart your router to pick up the new CGNAT setting, it won't happen on its own.
   - Supposedly it takes a few days to get your IP settings changed over. I can confirm I didn't get official notification until after a week had passed and I nagged them.  I did not try to reboot my router until I got confirmation, so it's possible they had changed the setting earlier and I never noticed.
