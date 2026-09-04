@@ -5,7 +5,7 @@
 - The first gigabit provider at the Infinity.
 - Great for a while, but tech support has gone completely to hell. If you never interact with them, you'll probably be fine, but I had the displeasure of dealing with them at another internet property, and it was so incompetently bad that I voted with my wallet and switched away regardless.
 - More expensive than the other providers, so there's also a financial incentive to switch.
-- Mostly acquired by private equity [Ars Technica link](https://arstechnica.com/tech-policy/2026/03/google-fiber-will-be-sold-to-private-equity-firm-and-merge-with-cable-company/) so there's a high likelihood of price increases in the future.
+- Mostly acquired by private equity [Ars Technica](https://arstechnica.com/tech-policy/2026/03/google-fiber-will-be-sold-to-private-equity-firm-and-merge-with-cable-company/) so there's a high likelihood of price increases in the future.
 
 # Sail Internet
 
