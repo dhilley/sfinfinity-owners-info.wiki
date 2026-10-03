@@ -12,6 +12,8 @@ Note that the textured white cabinet finish used in buildings B and C is no long
 
 Most plumbing fixtures are made by Watermark.
 
+One owner looking to replace her bathroom sink stopper found success with the [Kohler Stopper Assembly with Adjustable Stem # K-78172-BN in Vibrant Brushed Nickel](https://www.kohler.com/en/support/find-a-service-part/shop-parts/stopper-assembly-with-adjustable-stem-78172?skuId=78172-BN). "Other than having the word 'Kohler' stamped on it and a plastic instead of metal stem, it is a virtually identical replacement and the finish is indistinguishable from the original stopper."
+
 ### Toilets
 
 The developer-installed toilets are Kohler. Replaceable parts:
