@@ -17,6 +17,8 @@ You can then adjust the oven's controls using the following instructions for bui
 
 ### Microwave
 
+In November 2026, Ryan in Building D reported replacing his microwave with the Bosch HMV5053U, from Cherin's Appliance. He wrote "Its dimensions are slightly different from the original, but it fits just fine."
+
 In June 2025, Jenny in Building B reported that the metal bar above the vent of her microwave fell off. Bruce confirmed that this is a known issue: the plastic tabs tend to break off. Bruce further explained that while this is a Bosch part, it is no longer made—so if this happens to you, your options are to:
 * find it on eBay (where it's becoming rare);
 * get the part from someone replacing their microwave;
@@ -26,7 +28,7 @@ In Buildings A, B, and C, replacing the microwave is a challenge. Bosch microwav
 
 In Sept 2022, Mae Braña Reyes reported that the GE Cafe Convection Over-the-Range Microwave with Air Fry model CVM517P2RS1 (SKU: 6497207) fits the existing backsplash clearance in Building B. Soon after, Pauline Seeto reported the same model will fit in Building C.
 
-In Building D, reportedly the mounting holes match the height of Bosch's new microwave models sold today. Lars Larson reports that the "Bosch HMV8052U" is a drop-in replacement for the original Bosch microwave.
+In Building D, reportedly the mounting holes match the height of Bosch's new microwave models sold today. Lars Larson had reported that the Bosch HMV8052U was a drop-in replacement for the original Bosch microwave, but this model is no longer available.
 
 In April 2024, Vahid in Building B reported that the 1.6-ft³ Bosch 300 Series HMV3053U microwave fits perfectly as a replacement. However, in March 2021, Gerard had reported that the HMV3053U _"did actually not work out for the same reason I mentioned, the backsplash. That's an A building unit."_ In any case, as of December 2024, the HMV3053U is discontinued.
 
