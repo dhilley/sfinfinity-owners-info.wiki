@@ -1,10 +1,10 @@
 ## Appliances: parts, replacements & adjustments
 
-This page contains some info about the developer-installed appliances and drop-in replacement info.  There's another page with info about the [developer-installed fixtures, like plumbing, lighting, sinks, cabinets, etc.](Fixtures)
+This page contains some info about the developer-installed appliances and drop-in replacement info. There's another page with info about the [developer-installed fixtures, like plumbing, lighting, sinks, cabinets, etc.](Fixtures)
 
 ### Oven
 
-Buildings A, B and C have a Bosch branded oven, but many newer Bosch ovens won't fit the old model's dimensions without modifying the cabinets.  Multiple owners have installed the Fulgor Milano oven as a drop-in replacement.
+Buildings A, B and C have a Bosch branded oven, but many newer Bosch ovens won't fit the old model's dimensions without modifying the cabinets. Multiple owners have installed Fulgor Milano ovens as drop-in replacements.
 
 Tower D has a different Bosch oven.
 
@@ -46,7 +46,7 @@ The following are the original Bosch washers and dryers installed by the develop
   * [Bosch WAS20160UC/18 washer](https://www.bosch-home.com/us/supportdetail/product/WAS20160UC/18)
   * [Bosch WTE86300US/05 dryer](https://www.bosch-home.com/us/supportdetail/product/WTE86300US/05)
 
-C7F installed _"the Miele TWI180WP heat pump dryer, the Miele WWF060WCS washer, and the Miele WTV512 pull-out drawer — an optional add-on that gets stacked between the washer and the dryer."_  For the detail-oriented, the owner notes the following appliance coordination caveat: _"the TWI180WP dryer has a satin silver door frame whereas the WWF060WCS washer has a chrome door frame."_
+C7F installed _"the Miele TWI180WP heat pump dryer, the Miele WWF060WCS washer, and the Miele WTV512 pull-out drawer — an optional add-on that gets stacked between the washer and the dryer."_ For the detail-oriented, the owner notes the following appliance coordination caveat: _"the TWI180WP dryer has a satin silver door frame whereas the WWF060WCS washer has a chrome door frame."_
 
 B16H installed the Miele TWI180WP dryer and the Miele WWH660WCS washer.
 
